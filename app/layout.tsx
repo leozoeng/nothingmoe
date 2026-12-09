@@ -22,6 +22,7 @@ export const metadata: Metadata = {
   },
   description,
   applicationName: "NothingMoe",
+  appleWebApp: { capable: true, title: "NothingMoe", statusBarStyle: "black-translucent" },
   icons: {
     icon: [
       { url: "/mark-64.png", type: "image/png", sizes: "64x64" },
@@ -68,6 +69,7 @@ export const viewport: Viewport = {
   colorScheme: "dark",
   width: "device-width",
   initialScale: 1,
+  viewportFit: "cover",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

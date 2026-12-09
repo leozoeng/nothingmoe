@@ -13,6 +13,7 @@ import { playSound } from "@/lib/win7-sound";
 import { isSoftwareRendering } from "@/lib/low-gpu";
 import { AsciiBoot } from "./ascii-boot";
 import { PowerIcon, SpeakerIcon } from "./speaker-icon";
+import { enterFullscreen } from "@/lib/fullscreen";
 import { RotatePrompt } from "./rotate-prompt";
 import { AsciiSkyCanvas } from "./ascii-sky-canvas";
 import { CrtDesktopOs } from "./crt-desktop-os";
@@ -280,6 +281,7 @@ export function RetroComputer({
 
   const zoomIn = useCallback(() => {
     playClick();
+    void enterFullscreen();
     if (!powered) {
       playPowerOn();
       setPowered(true);

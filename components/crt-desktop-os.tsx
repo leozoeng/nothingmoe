@@ -20,6 +20,7 @@ import { AsciiIcon } from "./ascii-icon";
 import { AsciiSkyCanvas } from "./ascii-sky-canvas";
 import { DesktopDotIcon } from "./desktop-dot-icons";
 import { DesktopIcons } from "./desktop-icons";
+import { FullscreenButton } from "./fullscreen-button";
 import { SITE_GALLERY } from "./site-gallery";
 import { SpeakerIcon } from "./speaker-icon";
 import { WeatherMiniGlyph, Win7WeatherGadget } from "./win7-weather-gadget";
@@ -2101,6 +2102,7 @@ export function CrtDesktopOs({
 
         {/* Authentic Windows 7 System Tray + Show Desktop Sliver */}
         <div className="flex h-full shrink-0 items-center gap-1 pl-2">
+          <FullscreenButton />
           <button
             type="button"
             onClick={(e) => {

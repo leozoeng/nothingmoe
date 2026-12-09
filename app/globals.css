@@ -4136,7 +4136,8 @@ html[data-low-gpu] *::after {
   }
 
   .crt-zoomed-layer {
-    padding: 0;
+    padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+    background: #000;
   }
 
   .crt-zoomed-shell {
@@ -4157,7 +4158,7 @@ html[data-low-gpu] *::after {
   }
 
   .crt-zoomed-shell .crt-screen {
-    height: 100dvh;
+    height: calc(100dvh - env(safe-area-inset-bottom));
     border-radius: 0;
   }
 
