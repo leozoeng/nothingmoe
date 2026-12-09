@@ -1,0 +1,351 @@
+[
+  {
+    "slug": "livechart",
+    "rank": 1,
+    "name": "Livechart",
+    "url": "https://www.livechart.me/",
+    "domain": "livechart.me",
+    "icon_url": "https://static.everythingmoe.com/icons/livechart.png",
+    "is_new": false,
+    "pros": [
+      "Has more extra information and details",
+      "Provides links to other tracker sites",
+      "Provides links to official site & social media",
+      "Has more settings & Filters"
+    ],
+    "cons": [
+      "Visual has a bit of excess information"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Timetable",
+        "url": "https://www.livechart.me/timetable"
+      },
+      {
+        "label": "Weekly",
+        "url": "https://www.livechart.me/schedule/all?sortby=airdate&layout=full"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anichart",
+    "rank": 2,
+    "name": "Anichart",
+    "url": "https://anichart.net/",
+    "domain": "anichart.net",
+    "icon_url": "https://static.everythingmoe.com/icons/anichart.png",
+    "is_new": false,
+    "pros": [
+      "Clean interface",
+      "Integrated with AniList",
+      "Countdown easily seen"
+    ],
+    "cons": [
+      "Barebone supporting information",
+      "Need interact to reveal more info"
+    ],
+    "note": "note: Made by same people who made <a href=\"/s/anilist\">Anilist</a>.",
+    "alt_links": [],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "syoboi",
+    "rank": 3,
+    "name": "Syoboi Calendar",
+    "url": "https://cal.syoboi.jp/",
+    "domain": "cal.syoboi.jp",
+    "icon_url": "https://static.everythingmoe.com/icons/syoboi.png",
+    "is_new": false,
+    "pros": [
+      "Shows which channels anime episodes are airing on Japanese TV",
+      "Detailed schedule"
+    ],
+    "cons": [
+      "Original language is japanese",
+      "Hard to use interface"
+    ],
+    "note": "note: Kansou is different but similar website",
+    "alt_links": [
+      {
+        "label": "Translated",
+        "url": "https://cal-syoboi-jp.translate.goog/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en-US"
+      },
+      {
+        "label": "Kansou",
+        "url": "https://www.kansou.me/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animeschedule",
+    "rank": 4,
+    "name": "AnimeSchedule",
+    "url": "https://animeschedule.net/",
+    "domain": "animeschedule.net",
+    "icon_url": "https://static.everythingmoe.com/icons/anischedule.png",
+    "is_new": false,
+    "pros": [
+      "Has more extra information and details",
+      "Links to other tracker & streaming sites",
+      "Also provides dub schedule"
+    ],
+    "cons": [
+      "A bit outdated interface"
+    ],
+    "note": "note: airukan is different site that use AnimeSchedule data",
+    "alt_links": [
+      {
+        "label": "airukan",
+        "url": "https://airukan.net/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "upcomingdubanime",
+    "rank": 5,
+    "name": "Upcoming Dubbed Anime",
+    "url": "https://myanimelist.net/forum/?topicid=1692966",
+    "domain": "myanimelist.net",
+    "icon_url": "https://static.everythingmoe.com/icons/mal.png",
+    "is_new": false,
+    "pros": [
+      "Reliable dub schedules",
+      "Continously maintained & updated"
+    ],
+    "cons": [
+      "Only a forum post by 1 person"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "englishdubbed",
+    "rank": 6,
+    "name": "English Dubbed",
+    "url": "https://english-dubbed.com/anime-industry/english-dub-anime-calendar/",
+    "domain": "english-dubbed.com",
+    "icon_url": "https://static.everythingmoe.com/icons/englishdubbed.png",
+    "is_new": false,
+    "pros": [
+      "Dubbed anime calendar",
+      "Dub checker and finder"
+    ],
+    "cons": [],
+    "note": "note: This site also provide several english dub related features and articles",
+    "alt_links": [
+      {
+        "label": "homepage",
+        "url": "https://english-dubbed.com/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "teamupdubschedule",
+    "rank": 7,
+    "name": "Dubs Release Calendar",
+    "url": "https://teamup.com/kskkeo3eumor21p2hu",
+    "domain": "teamup.com",
+    "icon_url": "https://static.everythingmoe.com/icons/teamup.png",
+    "is_new": false,
+    "pros": [
+      "Teamup calendar format",
+      "Continously maintained & updated"
+    ],
+    "cons": [
+      "Only a calendar maintained by 1 person"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "other ver",
+        "url": "https://teamup.com/ksdhpfjcouprnauwda"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "otakucalendar",
+    "rank": 8,
+    "name": "Otaku Calendar",
+    "url": "https://otakucalendar.com/",
+    "domain": "otakucalendar.com",
+    "icon_url": "https://static.everythingmoe.com/icons/otakucalendar.png",
+    "is_new": false,
+    "pros": [
+      "Track events and release dates that'll interest otaku fans (Mostly manga releases)",
+      "Provides some extra details"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "lnrelease",
+    "rank": 9,
+    "name": "LNRelease",
+    "url": "https://lnrelease.github.io/",
+    "domain": "lnrelease.github.io",
+    "icon_url": "https://static.everythingmoe.com/icons/lnrelease.png",
+    "is_new": false,
+    "pros": [
+      "Simple upcoming LN release schedule",
+      "Link directly to shop pages"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "yattatachi",
+    "rank": 10,
+    "name": "Yattatachi",
+    "url": "https://yattatachi.com/tag/releases",
+    "domain": "yattatachi.com",
+    "icon_url": "https://static.everythingmoe.com/icons/yattatachi.png",
+    "is_new": false,
+    "pros": [
+      "Monthly Manga / LN release"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animeairing",
+    "rank": 11,
+    "name": "AnimeAiring",
+    "url": "https://animeairing.com/",
+    "domain": "animeairing.com",
+    "icon_url": "https://static.everythingmoe.com/icons/animeairing.png",
+    "is_new": false,
+    "pros": [
+      "Nice interface",
+      "Focus on countdown"
+    ],
+    "cons": [
+      "Lack features (Only countdown)"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anicountdown",
+    "rank": 12,
+    "name": "AnimeCountdown",
+    "url": "https://animecountdown.com/",
+    "domain": "animecountdown.com",
+    "icon_url": "https://static.everythingmoe.com/icons/anicountdown.png",
+    "is_new": false,
+    "pros": [
+      "Simple interface",
+      "Focus on countdown"
+    ],
+    "cons": [
+      "No supporting information",
+      "Lack features"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "dubmorrow",
+    "rank": 13,
+    "name": "DubMorrow",
+    "url": "https://dubmorrow.com/",
+    "domain": "dubmorrow.com",
+    "icon_url": "https://static.everythingmoe.com/icons/dubmorrow.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: No review yet.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "weeklyanime",
+    "rank": 14,
+    "name": "Weekly Anime",
+    "url": "https://weeklyanime.com/",
+    "domain": "weeklyanime.com",
+    "icon_url": "https://static.everythingmoe.com/icons/weeklyanime.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: No review yet.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "senpaimoe",
+    "rank": 15,
+    "name": "Senpai.moe",
+    "url": "https://www.senpai.moe/?mode=table",
+    "domain": "senpai.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/senpaimoe.png",
+    "is_new": false,
+    "pros": [
+      "Simple overview table",
+      "Easily see what platform simulcast what anime"
+    ],
+    "cons": [
+      "Simulcast overlap aren't visualized",
+      "Simulcast only data for US region",
+      "No supporting anime information",
+      "No longer updated"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Season Stats",
+        "url": "https://www.senpai.moe/stats.php"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anicajp",
+    "rank": 16,
+    "name": "anica.jp",
+    "url": "https://anica.jp/",
+    "domain": "anica.jp",
+    "icon_url": "https://static.everythingmoe.com/icons/anicajp.png",
+    "is_new": false,
+    "pros": [
+      "Simple full year calendar"
+    ],
+    "cons": [
+      "Barebone information",
+      "Most features locked behind login"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]

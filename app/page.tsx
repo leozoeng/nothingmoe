@@ -1,8 +1,10 @@
-import { Experience } from "@/components/experience";
-import { Hero } from "@/components/hero";
-import { MusicToggle } from "@/components/music-toggle";
-import { SiteFooter } from "@/components/site-footer";
-import { SiteIndex } from "@/components/site-index";
+import { RetroComputer } from "@/components/retro-computer";
+import {
+  mergeSitesWithEverythingMoe,
+  readLocalEmSites,
+  readLocalGraveyardSites,
+  readLocalRankHistory,
+} from "@/lib/everythingmoe";
 import { fetchAllSites } from "@/lib/sites-server";
 import { checkAllSitesHealth } from "@/lib/site-health";
 
@@ -14,22 +16,31 @@ const jsonLd = {
   description: "nothing here is dog shit — that shady corner of the internet where the UI actually feels good.",
 };
 
-export default async function Home() {
-  const sites = await fetchAllSites();
-  const healthMap = await checkAllSitesHealth(sites);
+export default async function Home({
+  searchParams,
+}: {
+  searchParams: Promise<{ view?: string }>;
+}) {
+  const [{ view }, localSites] = await Promise.all([searchParams, fetchAllSites()]);
+  const emSites = readLocalEmSites();
+  const graveyardSites = readLocalGraveyardSites();
+  const rankHistory = readLocalRankHistory();
+  const sites = mergeSitesWithEverythingMoe(localSites, emSites);
+  const healthMap = await checkAllSitesHealth(sites.slice(0, 15));
 
   return (
-    <Experience>
+    <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <main className="flex-1">
-        <Hero />
-        <SiteIndex initialSites={sites} healthMap={healthMap} />
-      </main>
-      <SiteFooter />
-      <MusicToggle />
-    </Experience>
+      <RetroComputer
+        sites={sites}
+        graveyardSites={graveyardSites}
+        healthMap={healthMap}
+        rankHistory={rankHistory}
+        initialOpen={view === "arena"}
+      />
+    </>
   );
 }

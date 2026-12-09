@@ -35,8 +35,14 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 
 export default async function SitePage({ params }: Params) {
   const { slug } = await params;
-  const site = await fetchSiteBySlug(slug);
+  const [site, allSites] = await Promise.all([
+    fetchSiteBySlug(slug),
+    fetchAllSites(),
+  ]);
   if (!site) notFound();
+
+  const rankIndex = allSites.findIndex((s) => s.slug === site.slug);
+  const rank = rankIndex >= 0 ? rankIndex + 1 : undefined;
 
   const [page, health] = await Promise.all([
     fetchSitePage(site.domain),
@@ -44,5 +50,12 @@ export default async function SitePage({ params }: Params) {
   ]);
   const merged = mergeSiteWithPage(site, page);
 
-  return <SiteDetail site={merged} health={health} />;
+  return (
+    <SiteDetail
+      site={merged}
+      health={health}
+      rank={rank}
+      totalSites={allSites.length}
+    />
+  );
 }

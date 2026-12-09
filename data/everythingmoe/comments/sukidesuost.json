@@ -1,0 +1,80 @@
+[
+  {
+    "external_id": "200081308",
+    "site_slug": "sukidesuost",
+    "parent_id": null,
+    "username": "g:dabarera23",
+    "avatar_url": null,
+    "message": "Hmmm… the website cannot be reached at the moment",
+    "votes": 0,
+    "created_at": "2026-02-10T15:06:12.000Z",
+    "first_seen_at": "2026-12-09T00:31:26.547Z",
+    "last_seen_at": "2026-12-09T00:31:26.547Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "793256658",
+    "site_slug": "sukidesuost",
+    "parent_id": null,
+    "username": "Castera",
+    "avatar_url": null,
+    "message": "database error? :(",
+    "votes": 0,
+    "created_at": "2026-02-01T15:56:23.000Z",
+    "first_seen_at": "2026-12-09T00:31:26.547Z",
+    "last_seen_at": "2026-12-09T00:31:26.547Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "483325523",
+    "site_slug": "sukidesuost",
+    "parent_id": null,
+    "username": "TechH3X4",
+    "avatar_url": "71GHVJKURT",
+    "message": "is it just me or they're actually having database errors",
+    "votes": 0,
+    "created_at": "2026-01-28T04:35:34.000Z",
+    "first_seen_at": "2026-12-09T00:31:26.547Z",
+    "last_seen_at": "2026-12-09T00:31:26.547Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "704259510",
+    "site_slug": "sukidesuost",
+    "parent_id": null,
+    "username": "g:tylerboley246",
+    "avatar_url": null,
+    "message": "how to report broken links/deleted files on this site?",
+    "votes": 0,
+    "created_at": "2025-07-10T12:59:59.000Z",
+    "first_seen_at": "2026-12-09T00:31:26.547Z",
+    "last_seen_at": "2026-12-09T00:31:26.547Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "6549282968",
+    "site_slug": "sukidesuost",
+    "parent_id": "6548941617",
+    "username": "everythingmoe",
+    "avatar_url": "D3FPE9SH9Y",
+    "message": "<p>i just checked, it working fine. probably was temporary issue</p>",
+    "votes": 0,
+    "created_at": "2024-09-14T02:45:51.000Z",
+    "first_seen_at": "2026-12-09T00:31:26.547Z",
+    "last_seen_at": "2026-12-09T00:31:26.547Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "6548941617",
+    "site_slug": "sukidesuost",
+    "parent_id": null,
+    "username": "-",
+    "avatar_url": null,
+    "message": "<p>Sukidesuost is experiencing a 504 Gateway Time-out error right now</p>",
+    "votes": 0,
+    "created_at": "2024-09-13T16:44:24.000Z",
+    "first_seen_at": "2026-12-09T00:31:26.547Z",
+    "last_seen_at": "2026-12-09T00:31:26.547Z",
+    "deleted_upstream": false
+  }
+]

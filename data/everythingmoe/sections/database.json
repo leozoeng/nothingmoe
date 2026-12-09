@@ -1,0 +1,1065 @@
+[
+  {
+    "slug": "myanimelist",
+    "rank": 1,
+    "name": "MyAnimeList",
+    "url": "https://myanimelist.net/",
+    "domain": "myanimelist.net",
+    "icon_url": "https://static.everythingmoe.com/icons/mal.png",
+    "is_new": false,
+    "pros": [
+      "Anime, Manga, LN Tracker + DB",
+      "Large community",
+      "Widely supported by other web & apps",
+      "Complete database & forum features",
+      "Very popular"
+    ],
+    "cons": [
+      "A bit old interface"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Redesign Ext",
+        "url": "https://github.com/HritikVaishnav/Myanimelist-Redesigned"
+      }
+    ],
+    "comment_count": 5,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anilist",
+    "rank": 2,
+    "name": "Anilist",
+    "url": "https://anilist.co/",
+    "domain": "anilist.co",
+    "icon_url": "https://static.everythingmoe.com/icons/anilist.png",
+    "is_new": false,
+    "pros": [
+      "Anime & Manga Tracker + DB",
+      "Nice modern interface",
+      "Great tags system",
+      "Widely supported by other web & apps",
+      "Easy to use website"
+    ],
+    "cons": [
+      "Less detailed information presented",
+      "Simplistic features"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 8,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangabaka",
+    "rank": 3,
+    "name": "MangaBaka",
+    "url": "https://mangabaka.org/",
+    "domain": "mangabaka.org",
+    "icon_url": "https://static.everythingmoe.com/icons/mangabaka.png",
+    "is_new": true,
+    "pros": [
+      "Manga & LN Tracker + Database",
+      "Aggregate from multiple data sources",
+      "Largest manga database"
+    ],
+    "cons": [],
+    "note": "note: Primarily about being central database that merge everything",
+    "alt_links": [],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "comicktracker",
+    "rank": 4,
+    "name": "ComicK",
+    "url": "https://comick.dev/",
+    "domain": "comick.dev",
+    "icon_url": "https://static.everythingmoe.com/icons/comick.png",
+    "is_new": false,
+    "pros": [
+      "Manga & Anime Tracker + Database",
+      "Detailed tags categories",
+      "Scanlator and release information"
+    ],
+    "cons": [],
+    "note": "note: <a href=\"/s/comick\">Originally</a> manga reading site, but now doesn't have reading feature. Recently also add anime database.",
+    "alt_links": [],
+    "comment_count": 18,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mupdates",
+    "rank": 5,
+    "name": "Baka-Updates",
+    "url": "https://www.mangaupdates.com/",
+    "domain": "mangaupdates.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mupdates.png",
+    "is_new": false,
+    "pros": [
+      "Manga Database",
+      "Largest manga database (without agregate)",
+      "Detailed tags categories",
+      "Scanlator information"
+    ],
+    "cons": [
+      "Old user interface"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Index",
+        "url": "https://www.mangaupdates.com/series.html?letter=A"
+      },
+      {
+        "label": "Forum",
+        "url": "https://www.mangaupdates.com/forums.php"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anidb",
+    "rank": 6,
+    "name": "AniDB",
+    "url": "https://anidb.net/",
+    "domain": "anidb.net",
+    "icon_url": "https://static.everythingmoe.com/icons/anidb.png",
+    "is_new": false,
+    "pros": [
+      "Anime Tracker + Database",
+      "Detailed anime database",
+      "Provides fansub status info",
+      "No ads",
+      "Transparent cost & donation system"
+    ],
+    "cons": [
+      "Very old UI"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 8,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kuroiru",
+    "rank": 7,
+    "name": "Kuroiru",
+    "url": "https://kuroiru.co/app",
+    "domain": "kuroiru.co",
+    "icon_url": "https://static.everythingmoe.com/icons/kuroiru.png",
+    "is_new": false,
+    "pros": [
+      "Anime & Manga Tracker + DB",
+      "Nice interface",
+      "Track new episode releases from multiple websites",
+      "Provides many useful links for each anime"
+    ],
+    "cons": [
+      "Only aggregate data",
+      "Manga still basic features"
+    ],
+    "note": "note: This is our website (EverythingMoe)",
+    "alt_links": [],
+    "comment_count": 66,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "myfigurecollection",
+    "rank": 8,
+    "name": "MyFigureCollection",
+    "url": "https://myfigurecollection.net/",
+    "domain": "myfigurecollection.net",
+    "icon_url": "https://static.everythingmoe.com/icons/myfigurecollection.png",
+    "is_new": false,
+    "pros": [
+      "Figures, artbooks, CDs, collectibles, dakimakura Tracker + DB",
+      "Release calendar"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "vndbwiki",
+    "rank": 9,
+    "name": "Visual Novel DB",
+    "url": "https://vndb.org/",
+    "domain": "vndb.org",
+    "icon_url": "https://static.everythingmoe.com/icons/vndborg.png",
+    "is_new": false,
+    "pros": [
+      "Visual Novel Database",
+      "Detailed information & tags filtering",
+      "Provides links to download page / official store"
+    ],
+    "cons": [
+      "Very old UI",
+      "Hard to use"
+    ],
+    "note": "note: VNDB Lite is an unofficial android app",
+    "alt_links": [
+      {
+        "label": "VN index",
+        "url": "https://vndb.org/v"
+      },
+      {
+        "label": "VNDB Lite App",
+        "url": "https://daniel-c-j.github.io/vndb-lite/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "vnclubdb",
+    "rank": 10,
+    "name": "VN Club",
+    "url": "https://vnclub.figamin.net/",
+    "domain": "vnclub.figamin.net",
+    "icon_url": "https://static.everythingmoe.com/icons/vnclub.png",
+    "is_new": false,
+    "pros": [
+      "Visual Novel Database",
+      "Modern interface",
+      "Provides guides to learn Japanese through VN, eroge, and other games"
+    ],
+    "cons": [
+      "Doesn't own the database"
+    ],
+    "note": "note: use <a href=\"/s/vndbwiki\">VNDB</a> as the database source",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "ranobedb",
+    "rank": 11,
+    "name": "RanobeDB",
+    "url": "https://ranobedb.org/",
+    "domain": "ranobedb.org",
+    "icon_url": "https://static.everythingmoe.com/icons/ranobedb.png",
+    "is_new": false,
+    "pros": [
+      "Light Novel database + Tracker",
+      "Release schedule",
+      "Advanced info & filtering"
+    ],
+    "cons": [
+      "JP Light Novel only"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "vocadb",
+    "rank": 12,
+    "name": "VocaDB",
+    "url": "https://vocadb.net/",
+    "domain": "vocadb.net",
+    "icon_url": "https://static.everythingmoe.com/icons/vocadb.png",
+    "is_new": false,
+    "pros": [
+      "Vocaloid, UTAU and other singing synthesizers Database",
+      "Detailed information & links",
+      "Embed playable MV from YT, niconico, etc"
+    ],
+    "cons": [
+      "Old user interface"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "touhoudb",
+        "url": "https://touhoudb.com/"
+      },
+      {
+        "label": "utaitedb",
+        "url": "https://utaitedb.net/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "aplanet",
+    "rank": 13,
+    "name": "AnimePlanet",
+    "url": "https://www.anime-planet.com/",
+    "domain": "anime-planet.com",
+    "icon_url": "https://static.everythingmoe.com/icons/aplanet.png",
+    "is_new": false,
+    "pros": [
+      "Anime & Manga Tracker",
+      "Simple interface",
+      "Good for recommend / discover new anime"
+    ],
+    "cons": [
+      "Lack of detailed information"
+    ],
+    "note": "note: Have good tags / filtering system, and it's been around for long time.",
+    "alt_links": [],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "aniworks",
+    "rank": 14,
+    "name": "Aniworks",
+    "url": "https://aniworks.net/",
+    "domain": "aniworks.net",
+    "icon_url": "https://static.everythingmoe.com/icons/aniworks.png",
+    "is_new": true,
+    "pros": [
+      "Anime & Manga Tracker + DB",
+      "Nice interface",
+      "Provides many useful links for each anime"
+    ],
+    "cons": [
+      "Only aggregate data",
+      "New site"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "noveldb",
+    "rank": 15,
+    "name": "NovelDB",
+    "url": "https://noveldb.pages.dev/",
+    "domain": "noveldb.pages.dev",
+    "icon_url": "https://static.everythingmoe.com/icons/noveldb.png",
+    "is_new": true,
+    "pros": [
+      "Light Novel database",
+      "Very large database",
+      "ai translated titles, tags, synopsis"
+    ],
+    "cons": [
+      "Titles aren't synced to the official translation"
+    ],
+    "note": "note: Data from Novelpia, Kakao Page, SFACG, Naver, Munpia, Joara, Ridibooks",
+    "alt_links": [
+      {
+        "label": "alternative viewer",
+        "url": "https://shirochi-stack.github.io/NovelDB/"
+      },
+      {
+        "label": "DB repo",
+        "url": "https://github.com/Shirochi-stack/NovelDB"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "daosearch",
+    "rank": 16,
+    "name": "DaoSearch",
+    "url": "https://daosearch.io/",
+    "domain": "daosearch.io",
+    "icon_url": "https://static.everythingmoe.com/icons/daosearch.png",
+    "is_new": true,
+    "pros": [
+      "Chinese Novel database",
+      "Very large database",
+      "Provide link where to read"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "novilist",
+    "rank": 17,
+    "name": "NoviList",
+    "url": "https://novilist.co/",
+    "domain": "novilist.co",
+    "icon_url": "https://static.everythingmoe.com/icons/novilist.png",
+    "is_new": false,
+    "pros": [
+      "Light Novel database + Tracker",
+      "Advanced info & filtering"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "novelupdates",
+    "rank": 18,
+    "name": "NovelUpdates",
+    "url": "https://www.novelupdates.com/",
+    "domain": "novelupdates.com",
+    "icon_url": "https://static.everythingmoe.com/icons/nupdates.png",
+    "is_new": false,
+    "pros": [
+      "Light Novel database",
+      "Easy to find & filter fan translation groups",
+      "Long track record"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Listing",
+        "url": "https://www.novelupdates.com/novelslisting/"
+      },
+      {
+        "label": "Recommendations",
+        "url": "https://www.novelupdates.com/recommendation-lists/"
+      }
+    ],
+    "comment_count": 29,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "simkl",
+    "rank": 19,
+    "name": "SIMKL",
+    "url": "https://simkl.com/anime/",
+    "domain": "simkl.com",
+    "icon_url": "https://static.everythingmoe.com/icons/simkl.png",
+    "is_new": false,
+    "pros": [
+      "Anime Tracker",
+      "Nice modern interface",
+      "Link & aggregate info from other databases"
+    ],
+    "cons": [
+      "Small community",
+      "Only focus being tracker not info database",
+      "Not focus on anime content"
+    ],
+    "note": "note: Nice for tracking shows, all in one if you also watch western TV & movies",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mydramalist",
+    "rank": 20,
+    "name": "MyDramaList",
+    "url": "https://mydramalist.com/",
+    "domain": "mydramalist.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mydramalist.png",
+    "is_new": false,
+    "pros": [
+      "Asian drama tracker + Database",
+      "Large community"
+    ],
+    "cons": [
+      "Only contain asian drama"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kenmei",
+    "rank": 21,
+    "name": "Kenmei",
+    "url": "https://kenmei.co/",
+    "domain": "kenmei.co",
+    "icon_url": "https://static.everythingmoe.com/icons/kenmei.png",
+    "is_new": false,
+    "pros": [
+      "Manga Tracker",
+      "Simple interface",
+      "Track new chapter release from multiple websites"
+    ],
+    "cons": [
+      "Only basic info database",
+      "Require login",
+      "Some features locked behind paywall"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangadb",
+    "rank": 22,
+    "name": "MangaDB",
+    "url": "https://mangadb.org/",
+    "domain": "mangadb.org",
+    "icon_url": "https://static.everythingmoe.com/icons/mangadb.png",
+    "is_new": true,
+    "pros": [
+      "Manga Tracker + Database",
+      "Track Releases versions & volumes"
+    ],
+    "cons": [
+      "New site",
+      "Smaller library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "vgmdb",
+    "rank": 23,
+    "name": "VGMdb",
+    "url": "https://vgmdb.net/",
+    "domain": "vgmdb.net",
+    "icon_url": "https://static.everythingmoe.com/icons/vgmdb.png",
+    "is_new": false,
+    "pros": [
+      "Video game music database",
+      "Game albums, composers, tracklists, cover scans, etc"
+    ],
+    "cons": [],
+    "note": "note: Although general, it mostly only contain japanese / otaku games.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kitsu",
+    "rank": 24,
+    "name": "Kitsu",
+    "url": "https://kitsu.app/",
+    "domain": "kitsu.app",
+    "icon_url": "https://static.everythingmoe.com/icons/kitsu.png",
+    "is_new": false,
+    "pros": [
+      "Anime Tracker",
+      "Focus more on Community (like social media)",
+      "Good for finding out overall community reactions for each anime"
+    ],
+    "cons": [
+      "Less popular",
+      "Lack of detailed anime information",
+      "As a database/tracker, its features are lacking"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "pornhwadb",
+    "rank": 25,
+    "name": "Pornhwa Database",
+    "url": "https://pornhwadb.com/",
+    "domain": "pornhwadb.com",
+    "icon_url": "https://static.everythingmoe.com/icons/pornhwadb.png",
+    "is_new": true,
+    "pros": [
+      "Pornwha Tracker + Database"
+    ],
+    "cons": [
+      "Pornwha only"
+    ],
+    "note": "note: This site display NSFW cover & images!",
+    "alt_links": [
+      {
+        "label": "reader",
+        "url": "https://pornhwareader.com/"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mymangaindex",
+    "rank": 26,
+    "name": "MyMangaIndex",
+    "url": "https://mymangaindex.com/",
+    "domain": "mymangaindex.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mymangaindex.png",
+    "is_new": true,
+    "pros": [
+      "Manga Tracker + Database"
+    ],
+    "cons": [
+      "Relatively new"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "konsumr",
+    "rank": 27,
+    "name": "konsumr",
+    "url": "https://www.konsumr.com/",
+    "domain": "konsumr.com",
+    "icon_url": "https://static.everythingmoe.com/icons/konsumr.png",
+    "is_new": false,
+    "pros": [
+      "Anime & Manga Tracker",
+      "Nice modern interface"
+    ],
+    "cons": [
+      "Relatively new"
+    ],
+    "note": "note: Detailed physical manga collection tracking editions, cover variants, etc.",
+    "alt_links": [
+      {
+        "label": "iOS",
+        "url": "https://apps.apple.com/app/id6777552181"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mywaifulist",
+    "rank": 28,
+    "name": "MyWaifuList",
+    "url": "https://mywaifulist.moe/",
+    "domain": "mywaifulist.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/mywaifulist.png",
+    "is_new": false,
+    "pros": [
+      "Anime/manga characters database",
+      "Specialized wiki for characters",
+      "Community focused"
+    ],
+    "cons": [
+      "characters only"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mudae",
+    "rank": 29,
+    "name": "Mudae",
+    "url": "https://mudae.net/",
+    "domain": "mudae.net",
+    "icon_url": "https://static.everythingmoe.com/icons/mudae.png",
+    "is_new": false,
+    "pros": [
+      "Anime/manga characters database",
+      "Specialized wiki for characters",
+      "Open contribution"
+    ],
+    "cons": [
+      "characters only"
+    ],
+    "note": "note: This is primarily a discord bot",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animeoshi",
+    "rank": 30,
+    "name": "AnimeOshi",
+    "url": "https://www.animeoshi.com/",
+    "domain": "animeoshi.com",
+    "icon_url": "https://static.everythingmoe.com/icons/animeoshi.png",
+    "is_new": true,
+    "pros": [
+      "Anime Tracker site",
+      "Nice modern interface"
+    ],
+    "cons": [
+      "Relatively new"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kaguya",
+    "rank": 31,
+    "name": "Kaguya",
+    "url": "https://kaguya.io/",
+    "domain": "kaguya.io",
+    "icon_url": "https://static.everythingmoe.com/icons/kaguya.png",
+    "is_new": false,
+    "pros": [
+      "Visual Novel Tracker + DB",
+      "Nice interface"
+    ],
+    "cons": [
+      "Less detailed information compared with VNDB"
+    ],
+    "note": "note: use <a href=\"/s/vndbwiki\">VNDB</a> as the database source",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "novellistdb",
+    "rank": 32,
+    "name": "NovelList",
+    "url": "https://www.novellist.co/",
+    "domain": "novellist.co",
+    "icon_url": "https://static.everythingmoe.com/icons/novellist.png",
+    "is_new": false,
+    "pros": [
+      "Novel & Manhwa Tracker + DB"
+    ],
+    "cons": [],
+    "note": "note: Previously this site link to where you can read, now only tracker & DB.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hoshika",
+    "rank": 33,
+    "name": "Hoshika",
+    "url": "https://hoshika.app/",
+    "domain": "hoshika.app",
+    "icon_url": "https://static.everythingmoe.com/icons/hoshika.png",
+    "is_new": true,
+    "pros": [
+      "Anime, Manga, LN Tracker + DB",
+      "Nice interface"
+    ],
+    "cons": [
+      "New site"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "shikimori",
+    "rank": 34,
+    "name": "Шикимори",
+    "url": "https://shikimori.one/",
+    "domain": "shikimori.one",
+    "icon_url": "https://static.everythingmoe.com/icons/shikimori.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: use same database with MyAnimeList. Decent community.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anibasenet",
+    "rank": 35,
+    "name": "Anime Wiki",
+    "url": "https://anibase.net/",
+    "domain": "anibase.net",
+    "icon_url": "https://static.everythingmoe.com/icons/anibasenet.png",
+    "is_new": false,
+    "pros": [
+      "Anime Database",
+      "Unique anime description",
+      "Detailed plot summary"
+    ],
+    "cons": [
+      "Small library",
+      "Barebone features"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "novelcodex",
+    "rank": 36,
+    "name": "NovelCodex",
+    "url": "https://www.novelcodex.com/",
+    "domain": "novelcodex.com",
+    "icon_url": "https://static.everythingmoe.com/icons/novelcodex.png",
+    "is_new": false,
+    "pros": [
+      "Light Novel database + Tracker"
+    ],
+    "cons": [
+      "Short track record",
+      "Minimal information"
+    ],
+    "note": "note: Made by <a href=\"/s/lightnovelpub\">LightNovelWorld</a>, comments are transferred.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "wholesomelist",
+    "rank": 37,
+    "name": "WholesomeList",
+    "url": "https://wholesomelist.com/list",
+    "domain": "wholesomelist.com",
+    "icon_url": "https://static.everythingmoe.com/icons/wholesomelist.png",
+    "is_new": false,
+    "pros": [
+      "Wholesome hentai comics Database",
+      "Links to where you can read them",
+      "Provides Tier, genres, notes, etc"
+    ],
+    "cons": [
+      "Wholesome hentai only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Homepage",
+        "url": "https://wholesomelist.com/"
+      },
+      {
+        "label": "Subreddit",
+        "url": "https://www.reddit.com/r/wholesomehentai/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "doujinshiinfo",
+    "rank": 38,
+    "name": "Doujinshi.info",
+    "url": "https://www.doujinshi.info/",
+    "domain": "doujinshi.info",
+    "icon_url": "https://static.everythingmoe.com/icons/doujinshiinfo.png",
+    "is_new": false,
+    "pros": [
+      "Doujinshi Database",
+      "Very large doujin database"
+    ],
+    "cons": [
+      "Basic information"
+    ],
+    "note": "note: Doujinshi is self-published print works, such as magazines, manga, and novels",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "doujinshiwiki",
+    "rank": 39,
+    "name": "Doujinshi.wiki",
+    "url": "https://doujinshi.wiki/",
+    "domain": "doujinshi.wiki",
+    "icon_url": "https://static.everythingmoe.com/icons/doujinshiwiki.png",
+    "is_new": false,
+    "pros": [
+      "Doujinshi Database",
+      "Very large doujin database"
+    ],
+    "cons": [
+      "Not updated anymore (read-only)"
+    ],
+    "note": "note: This is backup / archived copy of doujinshi.org (site that shutdown on 2022). Torrent dump includes cover images (90 GB)",
+    "alt_links": [
+      {
+        "label": "Torrent dump",
+        "url": "https://sukebei.nyaa.si/view/3801626"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "keyframestaff",
+    "rank": 40,
+    "name": "KeyFrame Staff List",
+    "url": "https://keyframe-staff-list.com/",
+    "domain": "keyframe-staff-list.com",
+    "icon_url": "https://static.everythingmoe.com/icons/keyframestaff.png",
+    "is_new": false,
+    "pros": [
+      "Detailed anime staff positions database"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kurozora",
+    "rank": 41,
+    "name": "Kurozora",
+    "url": "https://kurozora.app/",
+    "domain": "kurozora.app",
+    "icon_url": "https://static.everythingmoe.com/icons/kurozoraapp.png",
+    "is_new": false,
+    "pros": [
+      "Anime & Manga Tracker + DB",
+      "Nice interface",
+      "iOS app available",
+      "Open source"
+    ],
+    "cons": [
+      "Unpopular",
+      "Incomplete & oudated data"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/Kurozora"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anisearch",
+    "rank": 42,
+    "name": "AniSearch",
+    "url": "https://anisearch.com/",
+    "domain": "anisearch.com",
+    "icon_url": "https://static.everythingmoe.com/icons/anisearch.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: no review yet",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "dubonly",
+    "rank": 43,
+    "name": "DubOnly",
+    "url": "https://dubonly.com/",
+    "domain": "dubonly.com",
+    "icon_url": "https://static.everythingmoe.com/icons/dubonly.png",
+    "is_new": false,
+    "pros": [
+      "Dub anime tracker + DB",
+      "Dub release schedule"
+    ],
+    "cons": [],
+    "note": "note: only display anime with dub. Data taken from various other places. anidub is unrelated site with similar function",
+    "alt_links": [
+      {
+        "label": "anidub",
+        "url": "https://www.anidub.moe/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anisonpreviews",
+    "rank": 44,
+    "name": "Anison Charts",
+    "url": "https://anisonpreviews.com/",
+    "domain": "anisonpreviews.com",
+    "icon_url": "https://static.everythingmoe.com/icons/anisonpreviews.png",
+    "is_new": false,
+    "pros": [
+      "Table info of anisong for each anime in every seasons",
+      "DDL link & more info in spreadsheet source"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "medialib",
+    "rank": 45,
+    "name": "MediaLib",
+    "url": "https://medialib.net/anime",
+    "domain": "medialib.net",
+    "icon_url": "https://static.everythingmoe.com/icons/medialib.png",
+    "is_new": false,
+    "pros": [
+      "Anime & Variety Tracker",
+      "Nice modern interface"
+    ],
+    "cons": [
+      "Barebone tracking features",
+      "Not focused on anime content",
+      "Still in beta"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "notify",
+    "rank": 46,
+    "name": "Notify.moe",
+    "url": "https://notify.moe/",
+    "domain": "notify.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/notify.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: no review yet",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "ann",
+    "rank": 47,
+    "name": "AnimeNewsNetwork",
+    "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?list=A",
+    "domain": "animenewsnetwork.com",
+    "icon_url": "https://static.everythingmoe.com/icons/ann.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: no review yet",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animecharactersdb",
+    "rank": 48,
+    "name": "Anime Characters DB",
+    "url": "https://www.animecharactersdatabase.com/",
+    "domain": "animecharactersdatabase.com",
+    "icon_url": "https://static.everythingmoe.com/icons/animecharactersdatabase.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: This is very old website. Have plenty of contents and used by some people. Very bad UI.",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "absoluteterritory",
+    "rank": 49,
+    "name": "Absolute Territory",
+    "url": "https://absoluteterritory.moe/",
+    "domain": "absoluteterritory.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/absoluteterritory.png",
+    "is_new": false,
+    "pros": [
+      "Database of Zettai Ryouiki in Anime"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "about",
+        "url": "https://absoluteterritory.moe/about-us/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]

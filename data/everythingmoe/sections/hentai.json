@@ -1,0 +1,1097 @@
+[
+  {
+    "slug": "hstreammoe",
+    "rank": 1,
+    "name": "HStream.moe",
+    "url": "https://hstream.moe/",
+    "domain": "hstream.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/hstreammoe.png",
+    "is_new": false,
+    "pros": [
+      "Provides optional 4k upscaled stream",
+      "Nice interface",
+      "Medium library"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 10,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaidb",
+    "rank": 2,
+    "name": "HentaiDB",
+    "url": "https://hentaidb.xyz/",
+    "domain": "hentaidb.xyz",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaidb.png",
+    "is_new": true,
+    "pros": [
+      "Large library",
+      "Advanced tags and filtering",
+      "Provide multi quality download"
+    ],
+    "cons": [
+      "Relatively new",
+      "Bad ads"
+    ],
+    "note": "note: hanimu contain original high quality encodes, different from HentaiDB.",
+    "alt_links": [
+      {
+        "label": "hanimu",
+        "url": "https://hanimu.tv/"
+      }
+    ],
+    "comment_count": 11,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaitv",
+    "rank": 3,
+    "name": "hentai.tv",
+    "url": "https://hentai.tv/",
+    "domain": "hentai.tv",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaitv.png",
+    "is_new": false,
+    "pros": [
+      "Nice interface",
+      "Simple .mp4 stream",
+      "Long track record",
+      "Large library"
+    ],
+    "cons": [
+      "Recent release is upscaled 60 FPS edit",
+      "No quality change",
+      "Low quality subs"
+    ],
+    "note": "note: Has many alternate domains and brands. The contents are exactly the same.",
+    "alt_links": [
+      {
+        "label": "animeidhentai",
+        "url": "https://animeidhentai.com"
+      },
+      {
+        "label": "Hanime.red",
+        "url": "https://hanime.red/"
+      },
+      {
+        "label": "hentaistream",
+        "url": "https://hentaistream.xxx/"
+      },
+      {
+        "label": "hentaiking",
+        "url": "https://hentaiking.com/"
+      },
+      {
+        "label": "uncensoredhentai.xxx",
+        "url": "https://uncensoredhentai.xxx/"
+      },
+      {
+        "label": "hentaila",
+        "url": "https://hentaila.io/"
+      },
+      {
+        "label": "hentaihaven.co",
+        "url": "https://hentaihaven.co/"
+      },
+      {
+        "label": "hentaihaven.wtf",
+        "url": "https://hentaihaven.wtf"
+      },
+      {
+        "label": "muchohentai.tv",
+        "url": "https://muchohentai.tv/"
+      },
+      {
+        "label": "hentaigasm.tv",
+        "url": "https://hentaigasm.tv/"
+      },
+      {
+        "label": "hentaibar.xxx",
+        "url": "https://hentaibar.xxx/"
+      },
+      {
+        "label": "others",
+        "url": "https://hentaigeek.com/"
+      }
+    ],
+    "comment_count": 9,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaish",
+    "rank": 4,
+    "name": "Hentai.SH",
+    "url": "https://hentai.sh/",
+    "domain": "hentai.sh",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaish.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Reliable video player",
+      "Simple and fast website"
+    ],
+    "cons": [
+      "Some videos are low quality"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 15,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaihaven",
+    "rank": 5,
+    "name": "hentaihaven",
+    "url": "https://hentaihaven.xxx/",
+    "domain": "hentaihaven.xxx",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaihaven.png",
+    "is_new": false,
+    "pros": [
+      "Reliable video player",
+      "Large library",
+      "Long track record"
+    ],
+    "cons": [
+      "Download require login"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": ".com",
+        "url": "https://hentaihaven.com/"
+      },
+      {
+        "label": "hanimehentai",
+        "url": "https://hanimehentai.tv"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaicity",
+    "rank": 6,
+    "name": "HentaiCity",
+    "url": "https://hentaicity.com/",
+    "domain": "hentaicity.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaicity.png",
+    "is_new": false,
+    "pros": [
+      "Reliable video player",
+      "Long track record",
+      "Easy to use interface",
+      "Large library"
+    ],
+    "cons": [
+      "Download require login",
+      "No quality select"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaiocean",
+    "rank": 7,
+    "name": "Hentai Ocean",
+    "url": "https://hentaiocean.com/",
+    "domain": "hentaiocean.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaiocean.png",
+    "is_new": false,
+    "pros": [
+      "Own encode & server",
+      "Fast release"
+    ],
+    "cons": [
+      "Medium-small library",
+      "Add watermark"
+    ],
+    "note": "note: Good for currently airing hentai",
+    "alt_links": [
+      {
+        "label": "hentaicheeks",
+        "url": "https://hentaicheeks.com/"
+      },
+      {
+        "label": "hentaihaven.li",
+        "url": "https://hentaihaven.li/"
+      },
+      {
+        "label": "hentaiporn.li",
+        "url": "https://hentaiporn.li/"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hanime",
+    "rank": 8,
+    "name": "Hanime.tv",
+    "url": "https://hanime.tv/",
+    "domain": "hanime.tv",
+    "icon_url": "https://static.everythingmoe.com/icons/hanime.png",
+    "is_new": false,
+    "pros": [
+      "Nice interface",
+      "Reliable video player",
+      "Large library",
+      "Long track record"
+    ],
+    "cons": [
+      "1080p stream require premium subscription",
+      "Remove some content category"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": ".net",
+        "url": "https://freeanimehentai.net/home"
+      }
+    ],
+    "comment_count": 15,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaverse",
+    "rank": 9,
+    "name": "Hentaverse",
+    "url": "https://hentaverse.com/",
+    "domain": "hentaverse.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaverse.png",
+    "is_new": false,
+    "pros": [
+      "Nice interface",
+      "Reliable video player",
+      "Decent contents"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 8,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "henvids",
+    "rank": 10,
+    "name": "HenVids",
+    "url": "https://henvids.com/",
+    "domain": "henvids.com",
+    "icon_url": "https://static.everythingmoe.com/icons/henvids.png",
+    "is_new": true,
+    "pros": [
+      "Nice interface",
+      "Fast stream"
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hahomoe",
+    "rank": 11,
+    "name": "haho.moe",
+    "url": "https://haho.moe/",
+    "domain": "haho.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/hahomoe.png",
+    "is_new": false,
+    "pros": [
+      "Provides original video / DVD quality",
+      "Provides several version (Censor / Sub / Raw)",
+      "Easy to use interface"
+    ],
+    "cons": [
+      "Not updated since 2025"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "watchhentai",
+    "rank": 12,
+    "name": "WatchHentai",
+    "url": "https://watchhentai.net/",
+    "domain": "watchhentai.net",
+    "icon_url": "https://static.everythingmoe.com/icons/watchhentai.png",
+    "is_new": false,
+    "pros": [
+      "Medium library",
+      "Reliable video player",
+      "Provide multi quality download"
+    ],
+    "cons": [
+      "Anti-adblock"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Fhentai",
+        "url": "https://fkhentai.com/"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "underhentai",
+    "rank": 13,
+    "name": "UnderHentai",
+    "url": "https://www.underhentai.net/",
+    "domain": "underhentai.net",
+    "icon_url": "https://static.everythingmoe.com/icons/underhentai.png",
+    "is_new": false,
+    "pros": [
+      "Very long track record",
+      "Provides own DVD encode with several sub & audio versions",
+      "Besides streaming also provides DDL & torrent"
+    ],
+    "cons": [
+      "DDL & streaming using third party host"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaiht",
+    "rank": 14,
+    "name": "Hentai.ht",
+    "url": "https://hentai.ht/",
+    "domain": "hentai.ht",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaiht.png",
+    "is_new": true,
+    "pros": [
+      "Nice modern interface",
+      "Advanced filtering"
+    ],
+    "cons": [
+      "No quality change",
+      "Relatively new site"
+    ],
+    "note": "note: Default sub is french, but english is available",
+    "alt_links": [
+      {
+        "label": "Index",
+        "url": "https://hentai.ht/catalog"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaistream",
+    "rank": 15,
+    "name": "HentaiStream",
+    "url": "https://tube.hentaistream.com/",
+    "domain": "tube.hentaistream.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaistream.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Provides custom toplists",
+      "Detailed genres"
+    ],
+    "cons": [
+      "Video server sometimes laggy"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Toplist",
+        "url": "https://tube.hentaistream.com/hentai-top-lists"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaiplay",
+    "rank": 16,
+    "name": "HentaiPlay",
+    "url": "https://hentaiplay.net/",
+    "domain": "hentaiplay.net",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaiplay.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Advanced tags filtering"
+    ],
+    "cons": [
+      "No quality change"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "A-Z list",
+        "url": "https://hentaiplay.net/hentai-index/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "onlyhentaistuff",
+    "rank": 17,
+    "name": "OnlyHentaiStuff",
+    "url": "https://www.onlyhentaistuff.com/",
+    "domain": "onlyhentaistuff.com",
+    "icon_url": "https://static.everythingmoe.com/icons/onlyhentaistuff.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Medium library",
+      "Reliable stream"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "zhentube",
+    "rank": 18,
+    "name": "Zhentube",
+    "url": "https://zhentube.com/",
+    "domain": "zhentube.com",
+    "icon_url": "https://static.everythingmoe.com/icons/zhentube.png",
+    "is_new": false,
+    "pros": [
+      "Reliable video player",
+      "Decent contents"
+    ],
+    "cons": [
+      "Messy tags system"
+    ],
+    "note": "note: Also provides download on some hentai",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "akihcom",
+    "rank": 19,
+    "name": "Aki-H",
+    "url": "https://aki-h.com/",
+    "domain": "aki-h.com",
+    "icon_url": "https://static.everythingmoe.com/icons/akihcom.png",
+    "is_new": false,
+    "pros": [
+      "Provides eng & thai sub",
+      "Decent library"
+    ],
+    "cons": [
+      "Buggy website interface"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 6,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "oceanveil",
+    "rank": 20,
+    "name": "OceanVeil",
+    "url": "https://oceanveil.net/",
+    "domain": "oceanveil.net",
+    "icon_url": "https://static.everythingmoe.com/icons/oceanveil.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Has some exclusive anime/hentai"
+    ],
+    "cons": [
+      "Expensive subscription",
+      "Small library"
+    ],
+    "note": "note: Mostly hentai, but also have some ecchi anime, uncensored",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hanime1me",
+    "rank": 21,
+    "name": "Hanime1.me",
+    "url": "https://hanime1.me/",
+    "domain": "hanime1.me",
+    "icon_url": "https://static.everythingmoe.com/icons/hanime1me.png",
+    "is_new": false,
+    "pros": [
+      "Modern interface",
+      "Large library of various hentai types",
+      "Reliable server",
+      "Fast release"
+    ],
+    "cons": [
+      "Chinese subtitles",
+      "Bad ads"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "myhentaimovie",
+    "rank": 22,
+    "name": "MyHentaiMovie",
+    "url": "https://myhentaimovie.com/",
+    "domain": "myhentaimovie.com",
+    "icon_url": "https://static.everythingmoe.com/icons/myhentaimovie.png",
+    "is_new": false,
+    "pros": [
+      "Reliable video player",
+      "Medium library",
+      "Decent track record"
+    ],
+    "cons": [
+      "No quality change",
+      "Last updated 2 years ago"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaibros",
+    "rank": 23,
+    "name": "Hentaibros",
+    "url": "https://hentaibros.net/",
+    "domain": "hentaibros.net",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaibros.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Decent stream server"
+    ],
+    "cons": [
+      "No quality change",
+      "Sometimes no subtitles"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaini",
+    "rank": 24,
+    "name": "Hentaini",
+    "url": "https://hentaini.com/",
+    "domain": "hentaini.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaini.png",
+    "is_new": false,
+    "pros": [
+      "Nice interface",
+      "Decent contents",
+      "Multiple server options"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "oppaistream",
+    "rank": 25,
+    "name": "oppai.stream",
+    "url": "https://oppai.stream/",
+    "domain": "oppai.stream",
+    "icon_url": "https://static.everythingmoe.com/icons/oppaistream.png",
+    "is_new": false,
+    "pros": [
+      "Provides 4k upscaled stream",
+      "Nice interface"
+    ],
+    "cons": [
+      "Medium-small library",
+      "Require login to view some hentai"
+    ],
+    "note": "note: Login requirement likely to hide sensitive content from public.",
+    "alt_links": [],
+    "comment_count": 5,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentai2w",
+    "rank": 26,
+    "name": "Hentai2W",
+    "url": "https://hentai2w.com/",
+    "domain": "hentai2w.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentai2w.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Simple & reliable mp4 stream"
+    ],
+    "cons": [
+      "Library mixed with JAV",
+      "No quality change"
+    ],
+    "note": "note: Recent contents mostly reupload hanime video",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentv",
+    "rank": 27,
+    "name": "Hent-tv",
+    "url": "https://hent-tv.com/",
+    "domain": "hent-tv.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentv.png",
+    "is_new": false,
+    "pros": [
+      "Medium library",
+      "Long track record",
+      "Reliable player"
+    ],
+    "cons": [
+      "Mostly lower resolution"
+    ],
+    "note": "note: Old website which shutdown and just came back",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaigasm",
+    "rank": 28,
+    "name": "Hentaigasm",
+    "url": "https://hentaigasm.com/",
+    "domain": "hentaigasm.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaigasm.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Reliable server"
+    ],
+    "cons": [
+      "Bad ads",
+      "No quality change"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaicab",
+    "rank": 29,
+    "name": "HentaiCab",
+    "url": "https://hentaicab.com/",
+    "domain": "hentaicab.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaicab.png",
+    "is_new": false,
+    "pros": [
+      "Nice interface",
+      "Fast stream"
+    ],
+    "cons": [
+      "Small library",
+      "No new uploads"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaimama",
+    "rank": 30,
+    "name": "HentaiMama",
+    "url": "https://hentaimama.io/",
+    "domain": "hentaimama.io",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaimama.png",
+    "is_new": false,
+    "pros": [
+      "Reliable video player",
+      "Medium library",
+      "Long track record"
+    ],
+    "cons": [
+      "No quality change"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hmvmania",
+    "rank": 31,
+    "name": "HMV Mania",
+    "url": "https://hmvmania.com/",
+    "domain": "hmvmania.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hmvmania.png",
+    "is_new": false,
+    "pros": [
+      "Host HMV"
+    ],
+    "cons": [],
+    "note": "note: HMV = Hentai Music Videos. Same as AMV but for hentai.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentai0",
+    "rank": 32,
+    "name": "Hentai0.com",
+    "url": "https://hentai0.com/",
+    "domain": "hentai0.com",
+    "icon_url": "https://static.everythingmoe.com/icons/doujins.png",
+    "is_new": false,
+    "pros": [
+      "Very long track record",
+      "Reliable video player"
+    ],
+    "cons": [
+      "Medium library",
+      "Some contents lock behind subscription"
+    ],
+    "note": "note: Made by same people who made Doujins.com",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "iwaratv",
+    "rank": 33,
+    "name": "Iwara",
+    "url": "https://www.iwara.tv/",
+    "domain": "iwara.tv",
+    "icon_url": "https://static.everythingmoe.com/icons/iwaratv.png",
+    "is_new": false,
+    "pros": [
+      "Best place to find MMD porn"
+    ],
+    "cons": [
+      "Only support this niche"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Filter",
+        "url": "https://www.iwara.tv/videos"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaifoxtv",
+    "rank": 34,
+    "name": "HentaiFox.tv",
+    "url": "https://hentaifox.tv/",
+    "domain": "hentaifox.tv",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaifoxtv.png",
+    "is_new": false,
+    "pros": [
+      "Provides quick download",
+      "Reliable video player"
+    ],
+    "cons": [
+      "Lot of video are in low resolution",
+      "Medium library"
+    ],
+    "note": "Site originally from HentaiFox.com manga/doujin site. Likely also related with Hentai.tv",
+    "alt_links": [
+      {
+        "label": "HentaiFox.com",
+        "url": "https://hentaifox.com/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaiser",
+    "rank": 35,
+    "name": "Hentaiser",
+    "url": "https://app.hentaiser.com/animes/hot",
+    "domain": "app.hentaiser.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaiser.png",
+    "is_new": false,
+    "pros": [
+      "Mobile optimized interface",
+      "Reilable server"
+    ],
+    "cons": [
+      "Hard to navigate",
+      "Bad ads",
+      "No quality change",
+      "Mobile interface only"
+    ],
+    "note": "note: also provides nsfw manga / doujin",
+    "alt_links": [
+      {
+        "label": "App",
+        "url": "https://hentaiser.com/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaiforme",
+    "rank": 36,
+    "name": "hentai-for.me",
+    "url": "https://hentai-for.net/",
+    "domain": "hentai-for.net",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaifor.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Decent library size",
+      "Obscure hentai types (example : compilation)"
+    ],
+    "cons": [
+      "Use third-party players",
+      "Sometimes streams is dead / broken",
+      "Old user interface"
+    ],
+    "note": "note: the site name is not the domain.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kisshentaiz",
+    "rank": 37,
+    "name": "KissHentaiz",
+    "url": "https://kisshentaiz.com/",
+    "domain": "kisshentaiz.com",
+    "icon_url": "https://static.everythingmoe.com/icons/default.png",
+    "is_new": false,
+    "pros": [
+      "Reliable server"
+    ],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "eshentai",
+    "rank": 38,
+    "name": "ESHentai",
+    "url": "https://eshentai.tv/",
+    "domain": "eshentai.tv",
+    "icon_url": "https://static.everythingmoe.com/icons/eshentai.png",
+    "is_new": false,
+    "pros": [
+      "Curated contents, mostly popular / high quality",
+      "Many server options"
+    ],
+    "cons": [
+      "Relatively small library"
+    ],
+    "note": "note: mainly this is spanish site, but they also provide english version.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "xanimeporn",
+    "rank": 39,
+    "name": "Xanimeporn",
+    "url": "https://www.xanimeporn.com/",
+    "domain": "xanimeporn.com",
+    "icon_url": "https://static.everythingmoe.com/icons/xanimeporn.png",
+    "is_new": false,
+    "pros": [
+      "Very long track record",
+      "Reliable self hosted server"
+    ],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "vidhentai",
+    "rank": 40,
+    "name": "VidHentai",
+    "url": "https://vidhentai.com/",
+    "domain": "vidhentai.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hanime.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: reupload videos from different sites",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaifreakorg",
+    "rank": 41,
+    "name": "HentaiFreak",
+    "url": "https://hentaifreak.org/",
+    "domain": "hentaifreak.org",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaifreakorg.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Reliable server"
+    ],
+    "cons": [
+      "Poor interface",
+      "No quality change",
+      "Medium-small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaimoon",
+    "rank": 42,
+    "name": "HentaiMoon",
+    "url": "https://hentai-moon.com/en/",
+    "domain": "hentai-moon.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaimoon.png",
+    "is_new": false,
+    "pros": [
+      "Decent library size",
+      "Reliable server"
+    ],
+    "cons": [
+      "Mixed with 3DCG hentai",
+      "Relatively short track record",
+      "Bad ads"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "muchohentai",
+    "rank": 43,
+    "name": "MuchoHentai",
+    "url": "https://muchohentai.com/",
+    "domain": "muchohentai.com",
+    "icon_url": "https://static.everythingmoe.com/icons/muchohentai.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Softsub & multi languages",
+      "Download available",
+      "Medium library"
+    ],
+    "cons": [
+      "Bad UI",
+      "Slow / limited download"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "A-Z list",
+        "url": "https://muchohentai.com/hentai-series-list/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaisea",
+    "rank": 44,
+    "name": "Hentaisea",
+    "url": "https://hentaisea.com/",
+    "domain": "hentaisea.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaisea.png",
+    "is_new": false,
+    "pros": [
+      "Medium library"
+    ],
+    "cons": [
+      "Mixed with 3DCG hentai"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentacc",
+    "rank": 45,
+    "name": "henta.cc",
+    "url": "https://henta.cc/",
+    "domain": "henta.cc",
+    "icon_url": "https://static.everythingmoe.com/icons/hentacc.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options"
+    ],
+    "cons": [
+      "Content depends on other websites"
+    ],
+    "note": "note: embed other site player & stream.",
+    "alt_links": [
+      {
+        "label": "read",
+        "url": "https://henta.cc/comics"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaicloud",
+    "rank": 46,
+    "name": "HentaiCloud",
+    "url": "https://www.hentaicloud.com/",
+    "domain": "hentaicloud.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaicloud.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [
+      "Small library",
+      "No new uploads"
+    ],
+    "note": "note: provides various content types (video, manga, pictures)",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentia",
+    "rank": 47,
+    "name": "Hentia",
+    "url": "https://hentia.xxx/",
+    "domain": "hentia.xxx",
+    "icon_url": "https://static.everythingmoe.com/icons/hentia.png",
+    "is_new": false,
+    "pros": [
+      "Reliable server"
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]

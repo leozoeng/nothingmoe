@@ -1,0 +1,124 @@
+[
+  {
+    "slug": "amvorg",
+    "rank": 1,
+    "name": "AnimeMusicVideos.org",
+    "url": "https://www.animemusicvideos.org/",
+    "domain": "animemusicvideos.org",
+    "icon_url": "https://static.everythingmoe.com/icons/amvorg.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Huge library of AMV archive, also provides AMV forum & guides with advanced AMV search",
+    "alt_links": [
+      {
+        "label": "Search",
+        "url": "https://www.animemusicvideos.org/search/"
+      },
+      {
+        "label": "Forum",
+        "url": "https://www.animemusicvideos.org/forum/"
+      },
+      {
+        "label": "Guides",
+        "url": "https://www.animemusicvideos.org/guides/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "ytamv",
+    "rank": 2,
+    "name": "YouTube",
+    "url": "https://youtube.com/",
+    "domain": "youtube.com",
+    "icon_url": "https://static.everythingmoe.com/icons/yt.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Most small AMV creator start on Youtube, there are many AMV can be found with good algorithm. Though this site not specialized on AMV and some AMV are taken down.",
+    "alt_links": [
+      {
+        "label": "BestAMV",
+        "url": "https://www.youtube.com/@TheBestAMVsOfAllTime"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "akross",
+    "rank": 3,
+    "name": "AKROSS",
+    "url": "https://www.akross.ru/index.cgi?l=e",
+    "domain": "akross.ru",
+    "icon_url": "https://static.everythingmoe.com/icons/akross.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Host thousands of high quality AMV easily browse & download. Formerly Association of Russian AMV Creators, now organize International AMV contest AKROSS Con.",
+    "alt_links": [
+      {
+        "label": "RU lang",
+        "url": "https://www.akross.ru/"
+      },
+      {
+        "label": "AMV Index",
+        "url": "https://www.akross.ru/index.cgi?act=ratings;sec=top;l=e"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "amvnews",
+    "rank": 4,
+    "name": "AMVnews",
+    "url": "https://amvnews.ru/",
+    "domain": "amvnews.ru",
+    "icon_url": "https://static.everythingmoe.com/icons/amvnews.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: despite the name this site host AMV similar like AKROSS, not a news site.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "amvhell",
+    "rank": 6,
+    "name": "AMV Hell",
+    "url": "https://www.amvhell.com/",
+    "domain": "amvhell.com",
+    "icon_url": "https://static.everythingmoe.com/icons/amvhell.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: Site of an AMV series",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animeclips",
+    "rank": 7,
+    "name": "animeclips.online",
+    "url": "https://animeclips.online/",
+    "domain": "animeclips.online",
+    "icon_url": "https://static.everythingmoe.com/icons/animeclips.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Provides easy access to search and download raw clips from many anime, created to facilitate easier editing of AMVs.",
+    "alt_links": [
+      {
+        "label": "YT",
+        "url": "https://www.youtube.com/@animeclipsonline"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]

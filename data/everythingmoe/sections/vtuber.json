@@ -1,0 +1,347 @@
+[
+  {
+    "slug": "holodex",
+    "rank": 1,
+    "name": "Holodex",
+    "url": "https://holodex.net/",
+    "domain": "holodex.net",
+    "icon_url": "https://static.everythingmoe.com/icons/holodex.png",
+    "is_new": false,
+    "pros": [
+      "VTuber streaming hub",
+      "MultiView support, watch multiple stream at once",
+      "MusicDex, All in one VTuber music player",
+      "Detailed channel & Subber Index",
+      "Custom playlist, favorites, and blocks"
+    ],
+    "cons": [],
+    "note": "Despite the name, this site supports any VTuber, not just Hololive.",
+    "alt_links": [
+      {
+        "label": "MusicDex",
+        "url": "https://music.holodex.net/"
+      },
+      {
+        "label": "MultiView",
+        "url": "https://holodex.net/multiview"
+      },
+      {
+        "label": "Channels Index",
+        "url": "https://holodex.net/channel?org=All%20Vtubers"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "amatsukaze",
+    "rank": 2,
+    "name": "Amatsukaze",
+    "url": "https://amatsukaze.rl404.com/statistics",
+    "domain": "amatsukaze.rl404.com",
+    "icon_url": "https://static.everythingmoe.com/icons/amatsukaze.png",
+    "is_new": false,
+    "pros": [
+      "Statistics / graph of VTuber landscape",
+      "Nice interface",
+      "Timeline schedule of various events",
+      "Supports all kind of VTubers"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "vtubie",
+    "rank": 3,
+    "name": "vTubie",
+    "url": "https://vtubie.com/",
+    "domain": "vtubie.com",
+    "icon_url": "https://static.everythingmoe.com/icons/vtubie.png",
+    "is_new": false,
+    "pros": [
+      "Index & Wiki of almost all VTubers",
+      "Easily filter by language",
+      "Live indicator"
+    ],
+    "cons": [
+      "Basic features"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hololist",
+    "rank": 4,
+    "name": "Hololist",
+    "url": "https://hololist.net/",
+    "domain": "hololist.net",
+    "icon_url": "https://static.everythingmoe.com/icons/hololist.png",
+    "is_new": false,
+    "pros": [
+      "Index & Wiki of almost all VTubers",
+      "Various filtering options"
+    ],
+    "cons": [
+      "Less popular",
+      "Basic features"
+    ],
+    "note": "Despite the name, this site supports all kind of VTuber, not just Hololive",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "ragtagmoe",
+    "rank": 5,
+    "name": "Ragtag Archive",
+    "url": "https://archive.ragtag.moe/",
+    "domain": "archive.ragtag.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/ragtagmoe.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Vtuber content archive (Full metadata, chat logs, thumbnail, etc)",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "asmrarchive",
+    "rank": 6,
+    "name": "ASMR Archive",
+    "url": "https://asmrchive.moe/",
+    "domain": "asmrchive.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/asmrarchive.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Vtuber ASMR archive (Only archive ASMR videos). frostedsakura is separate but similar archive",
+    "alt_links": [
+      {
+        "label": "frostedsakura",
+        "url": "https://stash.frostedsakura.my.id/"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "ovumoe",
+    "rank": 7,
+    "name": "VTuber Ovulation Tracker",
+    "url": "https://ovu.moe/",
+    "domain": "ovu.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/ovumoe.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Literally what the name says",
+    "alt_links": [],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "holofun",
+    "rank": 8,
+    "name": "HoloFun",
+    "url": "https://holofun.net/",
+    "domain": "holofun.net",
+    "icon_url": "https://static.everythingmoe.com/icons/holofun.png",
+    "is_new": false,
+    "pros": [
+      "Collection of personal fan projects related with Hololive community"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hololyzer",
+    "rank": 9,
+    "name": "hololyzer",
+    "url": "https://hololyzer.net/",
+    "domain": "hololyzer.net",
+    "icon_url": "https://static.everythingmoe.com/icons/hololyzer.png",
+    "is_new": false,
+    "pros": [
+      "Live streaming schedule",
+      "Detailed statistics for each video",
+      "SuperChat & ChatSpeed Ranking"
+    ],
+    "cons": [
+      "Bad user interface",
+      "English interface translation are incomplete"
+    ],
+    "note": "Despite the name, this site supports all kind of VTuber, not just Hololive",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mogu",
+    "rank": 10,
+    "name": "Mogu",
+    "url": "https://mogu.holopirates.moe/",
+    "domain": "mogu.holopirates.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/mogu.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Torrent site for VTuber contents. Have rare contents but low seeders.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "vrabi",
+    "rank": 11,
+    "name": "V-rabi",
+    "url": "https://vrabi.net/",
+    "domain": "vrabi.net",
+    "icon_url": "https://static.everythingmoe.com/icons/vrabi.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Live streaming schedule, Popularity ranking, Viewers stats, Group filtering. Original language is japanese",
+    "alt_links": [
+      {
+        "label": "Translated",
+        "url": "https://vrabi-net.translate.goog/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en-US&_x_tr_pto=wapp"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "patchwork",
+    "rank": 12,
+    "name": "Patchwork Archive",
+    "url": "https://patchwork.moekyun.me/",
+    "domain": "patchwork.moekyun.me",
+    "icon_url": "https://static.everythingmoe.com/icons/patchwork.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Vtuber MV archive (Only archive music video). Now frozen and only have very limited storage",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "holoclips",
+    "rank": 13,
+    "name": "HoloClips",
+    "url": "https://holoclips.net/",
+    "domain": "holoclips.net",
+    "icon_url": "https://static.everythingmoe.com/icons/holoclips.png",
+    "is_new": false,
+    "pros": [
+      "Browse clips for various VTuber"
+    ],
+    "cons": [
+      "Only provides basic clip index and nothing else",
+      "Hololive clips only",
+      "Often down"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "trackholo",
+    "rank": 14,
+    "name": "HoloTracker",
+    "url": "https://trackholo.live/en/",
+    "domain": "trackholo.live",
+    "icon_url": "https://static.everythingmoe.com/icons/trackholo.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Track subs, views, and followers of all hololive VTuber over time#Visualized custom graph and comparison. Hololive only",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "vtuberuserlocal",
+    "rank": 15,
+    "name": "UserLocal VTuber",
+    "url": "https://virtual-youtuber.userlocal.jp/",
+    "domain": "virtual-youtuber.userlocal.jp",
+    "icon_url": "https://static.everythingmoe.com/icons/vtuberuserlocal.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Live streaming schedule, Popularity ranking, Group filtering. Original language is japanese",
+    "alt_links": [
+      {
+        "label": "Translated",
+        "url": "https://virtual--youtuber-userlocal-jp.translate.goog/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en-US&_x_tr_pto=wapp"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "vtubernewsdrop",
+    "rank": 16,
+    "name": "VTuberNewsDrop",
+    "url": "https://vtubernewsdrop.com/",
+    "domain": "vtubernewsdrop.com",
+    "icon_url": "https://static.everythingmoe.com/icons/vtubernewsdrop.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "VTuber news site",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "goodvtubersubs",
+    "rank": 17,
+    "name": "GoodVTuberSubs",
+    "url": "https://goodvtubersubs.com/",
+    "domain": "goodvtubersubs.com",
+    "icon_url": "https://static.everythingmoe.com/icons/goodvtubersubs.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "List & filter good vTtuber subbers. Only small list and rarely maintained anymore",
+    "alt_links": [
+      {
+        "label": "resources",
+        "url": "https://goodvtubersubs.com/resources"
+      },
+      {
+        "label": "list",
+        "url": "https://goodvtubersubs.com/list"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "vtuberschedules",
+    "rank": 18,
+    "name": "VTuberSchedules",
+    "url": "https://vtuberschedules.com/",
+    "domain": "vtuberschedules.com",
+    "icon_url": "https://static.everythingmoe.com/icons/vtuberschedules.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Super simple live streaming schedule",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]

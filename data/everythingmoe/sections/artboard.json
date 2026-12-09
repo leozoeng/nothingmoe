@@ -1,0 +1,388 @@
+[
+  {
+    "slug": "safebooru",
+    "rank": 4,
+    "name": "Safebooru",
+    "url": "https://safebooru.org/",
+    "domain": "safebooru.org",
+    "icon_url": "https://static.everythingmoe.com/icons/safebooru.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Large SFW imageboard, similar with Gelbooru.",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "sakugabooru",
+    "rank": 5,
+    "name": "sakugabooru",
+    "url": "https://sakugabooru.com/post",
+    "domain": "sakugabooru.com",
+    "icon_url": "https://static.everythingmoe.com/icons/sakugabooru.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Imageboard for sakuga collection. (good animation, usually anime clip)",
+    "alt_links": [
+      {
+        "label": "wiki",
+        "url": "https://sakugabooru.com/wiki/show?title=help%3Ahome"
+      },
+      {
+        "label": "cheatsheet",
+        "url": "https://sakugabooru.com/help/cheatsheet"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "pixivpics",
+    "rank": 6,
+    "name": "Pixiv Viewer",
+    "url": "https://pixiv.pictures/",
+    "domain": "pixiv.pictures",
+    "icon_url": "https://static.everythingmoe.com/icons/pixivpics.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Better interface / viewer for Pixiv. Each are different projects.",
+    "alt_links": [
+      {
+        "label": "Pxer",
+        "url": "https://github.com/pea3nut/Pxer"
+      },
+      {
+        "label": "pixivfe",
+        "url": "https://pixivfe-docs.pages.dev/instance-list/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "pixiv",
+    "rank": 7,
+    "name": "Pixiv",
+    "url": "https://www.pixiv.net/en/",
+    "domain": "pixiv.net",
+    "icon_url": "https://static.everythingmoe.com/icons/pixiv.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Very large user generated art platform, mainly used by artists to publish their works.",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "artstreet",
+    "rank": 8,
+    "name": "ARTstreet",
+    "url": "https://medibang.com/",
+    "domain": "medibang.com",
+    "icon_url": "https://static.everythingmoe.com/icons/artstreet.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "User generated art platform, mainly used by artists to publish their works. Managed by Medibang.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "gsbooru",
+    "rank": 11,
+    "name": "Gsbooru",
+    "url": "https://safe.gsbooru.org/",
+    "domain": "safe.gsbooru.org",
+    "icon_url": "https://static.everythingmoe.com/icons/gsbooru.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "New curated imageboard, alternative to Danbooru & Safebooru",
+    "alt_links": [
+      {
+        "label": "NSFW",
+        "url": "https://gsbooru.org/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "setteidreams",
+    "rank": 14,
+    "name": "Settei Dreams",
+    "url": "https://setteidreams.net/",
+    "domain": "setteidreams.net",
+    "icon_url": "https://static.everythingmoe.com/icons/setteidreams.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Anime production materials, model sheets, cel sketches, storyboards, etc.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "booruwf",
+    "rank": 15,
+    "name": "booruwf",
+    "url": "https://booru.cocomi.eu.org/",
+    "domain": "booru.cocomi.eu.org",
+    "icon_url": "https://static.everythingmoe.com/icons/booruwf.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "All in one imageboard scraper.",
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/asadahimeka/booruwf-web"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "pawchive",
+    "rank": 16,
+    "name": "Pawchive",
+    "url": "https://pawchive.pw/",
+    "domain": "pawchive.pw",
+    "icon_url": "https://static.everythingmoe.com/icons/pawchive.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Public bypass / archive for Patreon, and Pixiv Fanbox. pawstash is alternative client / app.",
+    "alt_links": [
+      {
+        "label": ".st",
+        "url": "https://pawchive.st/"
+      },
+      {
+        "label": "pawstash",
+        "url": "https://github.com/pawstash/pawstash"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kemono",
+    "rank": 17,
+    "name": "Kemono",
+    "url": "https://kemono.cr/",
+    "domain": "kemono.cr",
+    "icon_url": "https://static.everythingmoe.com/icons/kemono.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Public bypass / archive for Patreon, Pixiv Fanbox, Fantia, etc.",
+    "alt_links": [],
+    "comment_count": 7,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "pixbooru",
+    "rank": 18,
+    "name": "Pixbooru",
+    "url": "https://www.pixbooru.com/",
+    "domain": "pixbooru.com",
+    "icon_url": "https://static.everythingmoe.com/icons/default.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "All in one imageboard scraper.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "shuushuu",
+    "rank": 19,
+    "name": "E-Shuushuu",
+    "url": "https://e-shuushuu.net/",
+    "domain": "e-shuushuu.net",
+    "icon_url": "https://static.everythingmoe.com/icons/shuushuu.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Old traditional SFW imageboard, with small & dedicated community.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "sankakucomplex",
+    "rank": 29,
+    "name": "Sankaku Complex",
+    "url": "https://sankakucomplex.com/",
+    "domain": "sankakucomplex.com",
+    "icon_url": "https://static.everythingmoe.com/icons/sankakucomplex.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Popualr ACG art platform. Mostly feature AI content & tools. Also take images from various imagebaord.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mikubooru",
+    "rank": 30,
+    "name": "Mikubooru",
+    "url": "https://booru.funmaker.moe/",
+    "domain": "booru.funmaker.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/hybooru.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note : Miku imageboard. HyBooru instance.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "swfchan",
+    "rank": 31,
+    "name": "swfchan",
+    "url": "https://swfchan.com/",
+    "domain": "swfchan.com",
+    "icon_url": "https://static.everythingmoe.com/icons/default.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: Flash (.swf) imageboard",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "tsundora",
+    "rank": 32,
+    "name": "Tsundora",
+    "url": "https://tsundora.com/",
+    "domain": "tsundora.com",
+    "icon_url": "https://static.everythingmoe.com/icons/tsundora.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note : Anime wallaper imageboard",
+    "alt_links": [
+      {
+        "label": "Translated",
+        "url": "https://tsundora-com.translate.goog/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en-US"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animepic",
+    "rank": 33,
+    "name": "anime-pictures.net",
+    "url": "https://anime-pictures.net/",
+    "domain": "anime-pictures.net",
+    "icon_url": "https://static.everythingmoe.com/icons/animepic.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: no review yet",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "zerochan",
+    "rank": 34,
+    "name": "Zerochan",
+    "url": "https://www.zerochan.net/",
+    "domain": "zerochan.net",
+    "icon_url": "https://static.everythingmoe.com/icons/zerochan.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: no review yet",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "booruorg",
+    "rank": 35,
+    "name": "Booru Project",
+    "url": "https://booru.org/",
+    "domain": "booru.org",
+    "icon_url": "https://static.everythingmoe.com/icons/booruorg.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: no review yet",
+    "alt_links": [
+      {
+        "label": "top list",
+        "url": "https://booru.org/top"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "serika",
+    "rank": 36,
+    "name": "Serika Booru",
+    "url": "https://serika.art/",
+    "domain": "serika.art",
+    "icon_url": "https://static.everythingmoe.com/icons/serika.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: no review yet",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "twitterart",
+    "rank": 38,
+    "name": "Twitter",
+    "url": "https://twitter.com/",
+    "domain": "twitter.com",
+    "icon_url": "https://static.everythingmoe.com/icons/twitter.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "General social media, but also often used by artists to publish their works. twoucan is twitter mirror / viewer.",
+    "alt_links": [
+      {
+        "label": "Bluesky",
+        "url": "https://bsky.app/"
+      },
+      {
+        "label": "twoucan",
+        "url": "https://twoucan.com/"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "minitokyo",
+    "rank": 39,
+    "name": "Minitokyo",
+    "url": "http://www.minitokyo.net/",
+    "domain": "minitokyo.net",
+    "icon_url": "https://static.everythingmoe.com/icons/minitokyo.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: no review yet",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]

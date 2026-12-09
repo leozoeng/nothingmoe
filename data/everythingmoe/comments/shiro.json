@@ -1,0 +1,80 @@
+[
+  {
+    "external_id": "770042761",
+    "site_slug": "shiro",
+    "parent_id": null,
+    "username": "g:vonowens61",
+    "avatar_url": null,
+    "message": "Didn't like it made me turn off ad blockers",
+    "votes": 2,
+    "created_at": "2026-11-28T10:19:58.000Z",
+    "first_seen_at": "2026-12-08T23:47:29.531Z",
+    "last_seen_at": "2026-12-09T00:45:25.824Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "436881739",
+    "site_slug": "shiro",
+    "parent_id": null,
+    "username": "d:shadowsirer65",
+    "avatar_url": null,
+    "message": "What happened? Why has the servers stopped working?",
+    "votes": 0,
+    "created_at": "2026-11-13T13:25:16.000Z",
+    "first_seen_at": "2026-12-08T23:47:29.531Z",
+    "last_seen_at": "2026-12-09T00:45:25.824Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "438323908",
+    "site_slug": "shiro",
+    "parent_id": null,
+    "username": "Quinblade",
+    "avatar_url": "0XQZT7GCX3",
+    "message": "Can this site download video?",
+    "votes": 0,
+    "created_at": "2026-10-19T15:51:48.000Z",
+    "first_seen_at": "2026-12-08T23:47:29.531Z",
+    "last_seen_at": "2026-12-09T00:45:25.824Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "873056904",
+    "site_slug": "shiro",
+    "parent_id": "846677599",
+    "username": "Feles",
+    "avatar_url": null,
+    "message": "how? they do not even look similar",
+    "votes": 1,
+    "created_at": "2026-10-08T20:58:48.000Z",
+    "first_seen_at": "2026-12-08T23:47:29.531Z",
+    "last_seen_at": "2026-12-09T00:45:25.824Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "513659006",
+    "site_slug": "shiro",
+    "parent_id": null,
+    "username": "g:garcimau000",
+    "avatar_url": null,
+    "message": "CAn I get a link to all the working one for school Chromebook please bruh and and sum game links that work thanks bruh",
+    "votes": 0,
+    "created_at": "2026-10-07T18:02:56.000Z",
+    "first_seen_at": "2026-12-08T23:47:29.531Z",
+    "last_seen_at": "2026-12-09T00:45:25.824Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "846677599",
+    "site_slug": "shiro",
+    "parent_id": null,
+    "username": "Nimoh",
+    "avatar_url": null,
+    "message": "seems like a clone of reanime",
+    "votes": 0,
+    "created_at": "2026-10-06T03:56:59.000Z",
+    "first_seen_at": "2026-12-08T23:47:29.531Z",
+    "last_seen_at": "2026-12-09T00:45:25.824Z",
+    "deleted_upstream": false
+  }
+]

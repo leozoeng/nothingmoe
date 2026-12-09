@@ -1,0 +1,621 @@
+[
+  {
+    "slug": "japanesewithanimewiki",
+    "rank": 1,
+    "name": "Japanese with Anime",
+    "url": "https://www.japanesewithanime.com/2017/01/anime-words-japanese-meanings.html",
+    "domain": "japanesewithanime.com",
+    "icon_url": "https://static.everythingmoe.com/icons/japanesewithanime.png",
+    "is_new": false,
+    "pros": [
+      "Detailed breakdown anime's japanese terms, visual language, poses, character types, etc",
+      "Provides nice text formatting and graphic example"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "anime",
+        "url": "https://www.japanesewithanime.com/2016/08/anime.html"
+      },
+      {
+        "label": "manga",
+        "url": "https://www.japanesewithanime.com/2016/10/manga.html"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "wotaku",
+    "rank": 2,
+    "name": "Wotaku",
+    "url": "https://wotaku.wiki/glossary/general/",
+    "domain": "wotaku.wiki",
+    "icon_url": "https://static.everythingmoe.com/icons/wotaku.png",
+    "is_new": false,
+    "pros": [
+      "All in one resources for otaku culture",
+      "Provides list of best sites, terms glossary, and tutorial",
+      "Quick start guide for your needs"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Home",
+        "url": "https://wotaku.wiki/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anifillerlist",
+    "rank": 3,
+    "name": "AnimeFillerList",
+    "url": "https://www.animefillerlist.com/",
+    "domain": "animefillerlist.com",
+    "icon_url": "https://static.everythingmoe.com/icons/anifiller.png",
+    "is_new": false,
+    "pros": [
+      "Provides quick list of filler eps",
+      "Easy to understand interface",
+      "More anime available"
+    ],
+    "cons": [
+      "Less detailed information provided"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "A-Z list",
+        "url": "https://www.animefillerlist.com/shows"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animefillerguide",
+    "rank": 4,
+    "name": "AnimeFillerGuide",
+    "url": "https://www.animefillerguide.com/",
+    "domain": "animefillerguide.com",
+    "icon_url": "https://static.everythingmoe.com/icons/animefillerguide.png",
+    "is_new": false,
+    "pros": [
+      "Detailed filler guide with notes & explanation",
+      "Divide by arcs & adaptation info"
+    ],
+    "cons": [
+      "A bit cluterred interface",
+      "Less anime available"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "A-Z list",
+        "url": "https://www.animefillerguide.com/p/anime-list.html"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animeartacademy",
+    "rank": 5,
+    "name": "Anime Art Academy",
+    "url": "https://animeartacademy.com/",
+    "domain": "animeartacademy.com",
+    "icon_url": "https://static.everythingmoe.com/icons/animeartacademy.png",
+    "is_new": false,
+    "pros": [
+      "Anime / manga drawing courses",
+      "Personal corrections from pros"
+    ],
+    "cons": [
+      "Require payment for most of the courses"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "vnclub",
+    "rank": 6,
+    "name": "VN Club",
+    "url": "https://vnclub.figamin.net/guide/",
+    "domain": "vnclub.figamin.net",
+    "icon_url": "https://static.everythingmoe.com/icons/vnclub.png",
+    "is_new": false,
+    "pros": [
+      "Curated hub for guides of learning Japanese through VN, eroge, and other games."
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animechrono",
+    "rank": 7,
+    "name": "AnimeChrono",
+    "url": "https://www.animechrono.com/",
+    "domain": "animechrono.com",
+    "icon_url": "https://static.everythingmoe.com/icons/animechrono.png",
+    "is_new": false,
+    "pros": [
+      "List anime series in chronological order"
+    ],
+    "cons": [],
+    "note": "note: Hakori is different website, same function.",
+    "alt_links": [
+      {
+        "label": "Hakori",
+        "url": "https://hakori.vercel.app/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "yomoru",
+    "rank": 8,
+    "name": "Yomoru",
+    "url": "https://yomoru.com/",
+    "domain": "yomoru.com",
+    "icon_url": "https://static.everythingmoe.com/icons/yomoru.png",
+    "is_new": false,
+    "pros": [
+      "Find manga or novel volume, and the edition to buy based on anime progress",
+      "Nice interface"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "miyomi",
+    "rank": 9,
+    "name": "Miyomi",
+    "url": "https://miyomi.app/",
+    "domain": "miyomi.app",
+    "icon_url": "https://static.everythingmoe.com/icons/miyomi.png",
+    "is_new": false,
+    "pros": [
+      "Anime/manga apps & extensions catalogue",
+      "Simple guides"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "miyomi.pages.dev",
+        "url": "https://miyomi.pages.dev/"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaitagsearch",
+    "rank": 10,
+    "name": "Tag Search Blogs",
+    "url": "https://e-hentaitagsearch.blogspot.com/",
+    "domain": "e-hentaitagsearch.blogspot.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaitagsearch.png",
+    "is_new": false,
+    "pros": [
+      "Wiki & guide for using various hentai sites",
+      "Tutorial using pictures & video explanation"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "e-hentai",
+        "url": "https://e-hentaitagsearch.blogspot.com/"
+      },
+      {
+        "label": "hitomi",
+        "url": "https://hitomitagsearch.blogspot.com/"
+      },
+      {
+        "label": "nhentai",
+        "url": "https://nhentaitagsearch.blogspot.com/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "touhouwiki",
+    "rank": 11,
+    "name": "Touhou Wiki",
+    "url": "https://en.touhouwiki.net/",
+    "domain": "en.touhouwiki.net",
+    "icon_url": "https://static.everythingmoe.com/icons/touhouwiki.png",
+    "is_new": false,
+    "pros": [
+      "Detailed wiki for anything related with Touhou Project",
+      "Well maintained wiki"
+    ],
+    "cons": [],
+    "note": "note: Touhou Project is a series of 2D vertically-scrolling danmaku shooting games. It has many fan-made games and media.",
+    "alt_links": [
+      {
+        "label": "THBWiki",
+        "url": "https://thwiki.cc/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "recommendmeanime",
+    "rank": 12,
+    "name": "RecommendMeAnime",
+    "url": "https://recommendmeanime.com/",
+    "domain": "recommendmeanime.com",
+    "icon_url": "https://static.everythingmoe.com/icons/recommendmeanime.png",
+    "is_new": false,
+    "pros": [
+      "Anime recommendations & collections",
+      "Handcrafted reasoning explained",
+      "Decent track record"
+    ],
+    "cons": [],
+    "note": "note: Each recommendations written by single person, blog style.",
+    "alt_links": [
+      {
+        "label": "A-Z index",
+        "url": "hhttps://recommendmeanime.com/find-similar-anime/"
+      },
+      {
+        "label": "List collections",
+        "url": "https://recommendmeanime.com/lists/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "fmhy",
+    "rank": 13,
+    "name": "FMHY Anime Guide",
+    "url": "https://fmhy.net/beginners-guide#anime",
+    "domain": "fmhy.net",
+    "icon_url": "https://static.everythingmoe.com/icons/fmhy.png",
+    "is_new": false,
+    "pros": [
+      "List of top anime & manga sites",
+      "Frequently updated",
+      "Simple & reliable"
+    ],
+    "cons": [
+      "Not focused only on Anime/Manga",
+      "Minimal information"
+    ],
+    "note": "note: This is great website for finding any website you want. But not detailed enough for wiki / anime related stuff (not the focus).",
+    "alt_links": [
+      {
+        "label": "Full Index",
+        "url": "https://fmhy.net/videopiracyguide"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "indexfansubcar",
+    "rank": 14,
+    "name": "Certain Fansubber's Index",
+    "url": "https://index.fansubcar.tel/",
+    "domain": "index.fansubcar.tel",
+    "icon_url": "https://static.everythingmoe.com/icons/googlesheet.png",
+    "is_new": false,
+    "pros": [
+      "Index of the best torrent release for each anime"
+    ],
+    "cons": [
+      "No link to specific torrent, you need to search for yourself."
+    ],
+    "note": "note: maintained by Goodjobmedia fansub. Not updated anymore.",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "learnjapanesemoe",
+    "rank": 15,
+    "name": "TheMoeWay",
+    "url": "https://learnjapanese.moe/",
+    "domain": "learnjapanese.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/learnjapanesemoe.png",
+    "is_new": false,
+    "pros": [
+      "Guide to learn Japanese using various media & tools"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "theindex",
+    "rank": 16,
+    "name": "TheWiki",
+    "url": "https://thewiki.moe/",
+    "domain": "thewiki.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/theindex.png",
+    "is_new": false,
+    "pros": [
+      "Detailed wiki for stuff surrounding pirating anime/manga"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "TheIndex",
+        "url": "https://theindex.moe/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "quicksandscans",
+    "rank": 17,
+    "name": "QuicksandScans",
+    "url": "https://quicksandscans.wordpress.com/resources/",
+    "domain": "quicksandscans.wordpress.com",
+    "icon_url": "https://static.everythingmoe.com/icons/quicksandscans.png",
+    "is_new": false,
+    "pros": [
+      "Detailed collection of guide for doing scanlation",
+      "Complete from beginner to advanced"
+    ],
+    "cons": [],
+    "note": "Scanlation is fan-made scanning, translation, and editing of manga",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "fansubguide",
+    "rank": 18,
+    "name": "Fansubbing Index",
+    "url": "https://github.com/zeriyu/fansub-guide",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/github.png",
+    "is_new": false,
+    "pros": [
+      "Collection of links & explanation for every aspect of fansubbing"
+    ],
+    "cons": [
+      "Some links are dead"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "unanimated index",
+        "url": "https://unanimated.github.io/guides.htm"
+      },
+      {
+        "label": "SnF index",
+        "url": "https://subarashii-no-fansub.github.io/Subbing-Tutorial/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "phoscityguide",
+    "rank": 19,
+    "name": "Phos's Fansubbing Guide",
+    "url": "https://phoscity.github.io/Phos-Fansubbing-Guide/Typesetting/Background/",
+    "domain": "phoscity.github.io",
+    "icon_url": "https://static.everythingmoe.com/icons/phoscityguide.png",
+    "is_new": false,
+    "pros": [
+      "Guide & explanation of fansub work (Typesetting)",
+      "Very detailed",
+      "Open source guide"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/PhosCity/Phos-Fansubbing-Guide"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "wdalf",
+    "rank": 20,
+    "name": "WDALF",
+    "url": "https://wheredoestheanimeleaveoff.com/",
+    "domain": "wheredoestheanimeleaveoff.com",
+    "icon_url": "https://static.everythingmoe.com/icons/wheredoestheanimeleaveoff.png",
+    "is_new": false,
+    "pros": [
+      "Info about where the anime left off from source material"
+    ],
+    "cons": [],
+    "note": "WDALF : Where Does The Anime Leave Off",
+    "alt_links": [
+      {
+        "label": "A-Z index",
+        "url": "https://wheredoestheanimeleaveoff.com/series-weve-done/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "howtoanime",
+    "rank": 21,
+    "name": "How to Anime",
+    "url": "https://howtoanime.com/",
+    "domain": "howtoanime.com",
+    "icon_url": "https://static.everythingmoe.com/icons/howtoanime.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Learn to draw any anime characters by following our anime art How-to draw tutorials.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "fansubdb",
+    "rank": 22,
+    "name": "FansubDB",
+    "url": "https://fansubdb.com/",
+    "domain": "fansubdb.com",
+    "icon_url": "https://static.everythingmoe.com/icons/fansubdb.png",
+    "is_new": false,
+    "pros": [
+      "List of fansub group that work for each anime"
+    ],
+    "cons": [
+      "Minimal information",
+      "No longer maintained / updated"
+    ],
+    "note": "note: Affiliated with AniDex",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animeguides",
+    "rank": 23,
+    "name": "Rec Guides",
+    "url": "https://rentry.co/animeguides",
+    "domain": "rentry.co",
+    "icon_url": "https://static.everythingmoe.com/icons/rentry.png",
+    "is_new": false,
+    "pros": [
+      "Collection of anime/manga recommendations infographics",
+      "Anime/manga recommendation flowchart"
+    ],
+    "cons": [
+      "Most of infographics are made several years ago"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "encodemoe",
+    "rank": 24,
+    "name": "Fansubbing Guide",
+    "url": "https://guide.encode.moe/",
+    "domain": "guide.encode.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/encodemoe.png",
+    "is_new": false,
+    "pros": [
+      "Guide & explanation of fansub work",
+      "Open source guide"
+    ],
+    "cons": [
+      "More about encoding than full fansubbing"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "synthvinfo",
+    "rank": 25,
+    "name": "SynthV Resources & Guides",
+    "url": "https://synthv.info/",
+    "domain": "synthv.info",
+    "icon_url": "https://static.everythingmoe.com/icons/synthvinfo.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Resources, guides, and helpful links pertaining to Synthesizer V Studio",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "fuwanovelforum",
+    "rank": 26,
+    "name": "Beginner's Guide to VN",
+    "url": "https://forums.fuwanovel.net/topic/5625-beginners-guide-to-visual-novels/",
+    "domain": "forums.fuwanovel.net",
+    "icon_url": "https://static.everythingmoe.com/icons/fuwanovelforum.png",
+    "is_new": false,
+    "pros": [
+      "Provides explanation & recommendation for getting into Visual Novel"
+    ],
+    "cons": [
+      "Very old post"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Starter VN",
+        "url": "https://docs.google.com/document/u/1/d/1KnyyDt7jimEz-dgeMSKymRaT2r3QKBPm9AzqZ6oUWAs/pub"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "trueharemcarrd",
+    "rank": 27,
+    "name": "TrueHarem",
+    "url": "https://trueharem.carrd.co/",
+    "domain": "trueharem.carrd.co",
+    "icon_url": "https://static.everythingmoe.com/icons/default.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Listing Anime, Manga, Manhwa, Manhua and Game's where the MC ends up with multiple people",
+    "alt_links": [
+      {
+        "label": "MultiEnding",
+        "url": "https://multiending.carrd.co/"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "fandomcom",
+    "rank": 28,
+    "name": "Fandom - Anime",
+    "url": "https://www.fandom.com/topics/anime",
+    "domain": "fandom.com",
+    "icon_url": "https://static.everythingmoe.com/icons/fandomcom.png",
+    "is_new": false,
+    "pros": [
+      "Customized wiki for each anime / manga",
+      "The info can be very detailed & specific"
+    ],
+    "cons": [
+      "Only great for popular series",
+      "Hard to explore other wiki, you need to search for specific wiki",
+      "Layout & quality are different for each wiki",
+      "Bloated website, harder to use"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]

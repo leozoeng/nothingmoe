@@ -7,7 +7,7 @@ type GalleryItem = {
   title: string;
 };
 
-const SITE_GALLERY: Record<string, GalleryItem[]> = {
+export const SITE_GALLERY: Record<string, GalleryItem[]> = {
   anipm: [
     { src: "/screenshots/anipm/01-home.jpg", title: "Home & Spotlight" },
     { src: "/screenshots/anipm/02-anime.jpg", title: "Anime Catalog" },
@@ -87,9 +87,9 @@ export function SiteGallery({ slug, name }: { slug: string; name: string }) {
 
   return (
     <section className="site-gallery-section" aria-label={`${name} screenshots gallery`}>
-      <div className="site-gallery-header">
-        <p className="site-overview-label">gallery</p>
-        <span className="site-gallery-count">{items.length} screenshots</span>
+      <div className="site-gallery-header font-mono text-[10px] tracking-[0.2em] uppercase">
+        <p className="m-0 text-muted">┌─ SCREENSHOTS</p>
+        <span className="text-white/30">[{String(items.length).padStart(2, "0")} CAPTURES]</span>
       </div>
 
       <div className="site-gallery-grid">
@@ -109,14 +109,15 @@ export function SiteGallery({ slug, name }: { slug: string; name: string }) {
               />
               <div className="site-gallery-card-hover-scrim" />
               <div className="site-gallery-card-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607zM10.5 7.5v6m3-3h-6" />
-                </svg>
+                [ZOOM]
               </div>
             </div>
             <div className="site-gallery-card-caption">
-              <span className="site-gallery-card-title">{item.title}</span>
-              <span className="site-gallery-card-action">preview</span>
+              <span className="site-gallery-card-title">
+                <span className="mr-1.5 text-white/35">{String(idx + 1).padStart(2, "0")}</span>
+                {item.title}
+              </span>
+              <span className="site-gallery-card-action">[VIEW]</span>
             </div>
           </button>
         ))}
@@ -132,13 +133,15 @@ export function SiteGallery({ slug, name }: { slug: string; name: string }) {
         >
           <div className="site-gallery-modal-content" onClick={(e) => e.stopPropagation()}>
             <div className="site-gallery-modal-bar">
-              <div className="flex items-center gap-2">
-                <span className="site-gallery-modal-title">{items[activeIdx].title}</span>
+              <div className="flex items-center gap-2 font-mono">
+                <span className="site-gallery-modal-title">
+                  {String(activeIdx + 1).padStart(2, "0")} // {items[activeIdx].title}
+                </span>
                 <span className="site-gallery-modal-site">· {name}</span>
               </div>
-              <div className="flex items-center gap-3">
+              <div className="flex items-center gap-3 font-mono">
                 <span className="site-gallery-modal-counter">
-                  {activeIdx + 1} / {items.length}
+                  [{activeIdx + 1}/{items.length}]
                 </span>
                 <button
                   type="button"
@@ -146,9 +149,7 @@ export function SiteGallery({ slug, name }: { slug: string; name: string }) {
                   className="site-gallery-modal-close"
                   aria-label="Close preview"
                 >
-                  <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
-                  </svg>
+                  [ESC]
                 </button>
               </div>
             </div>
@@ -171,9 +172,7 @@ export function SiteGallery({ slug, name }: { slug: string; name: string }) {
                     className="site-gallery-modal-arrow site-gallery-modal-arrow-left"
                     aria-label="Previous screenshot"
                   >
-                    <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2">
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
-                    </svg>
+                    [&lt;]
                   </button>
                   <button
                     type="button"
@@ -184,9 +183,7 @@ export function SiteGallery({ slug, name }: { slug: string; name: string }) {
                     className="site-gallery-modal-arrow site-gallery-modal-arrow-right"
                     aria-label="Next screenshot"
                   >
-                    <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2">
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-                    </svg>
+                    [&gt;]
                   </button>
                 </>
               ) : null}

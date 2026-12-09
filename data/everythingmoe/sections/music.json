@@ -1,0 +1,713 @@
+[
+  {
+    "slug": "karamoe",
+    "rank": 1,
+    "name": "Karaoke Mugen",
+    "url": "https://kara.moe/",
+    "domain": "kara.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/karamoe.png",
+    "is_new": false,
+    "pros": [
+      "Karaoke with full video & lyrics",
+      "Detailed song tags & filtering",
+      "Provides on & off-vocal ver",
+      "Medium-large song library"
+    ],
+    "cons": [],
+    "note": "note: The app doesn't use kara.moe database as default, you need to configure it yourself",
+    "alt_links": [
+      {
+        "label": "Songs",
+        "url": "https://kara.moe/search"
+      },
+      {
+        "label": "App",
+        "url": "https://mugen.karaokes.moe/en/"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animesonglyrics",
+    "rank": 2,
+    "name": "Anime Song Lyrics",
+    "url": "https://www.animesonglyrics.com/",
+    "domain": "animesonglyrics.com",
+    "icon_url": "https://static.everythingmoe.com/icons/animesonglyrics.png",
+    "is_new": false,
+    "pros": [
+      "Provides youtube embed to play the full music",
+      "JP & EN Lyrics for OP, ED, and Insert songs",
+      "Browse song by each anime",
+      "Large library of anime"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Top 100",
+        "url": "https://www.animesonglyrics.com/topsongs"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "lyricalnonsense",
+    "rank": 3,
+    "name": "UtaTime",
+    "url": "https://www.utatime.com/global/",
+    "domain": "utatime.com",
+    "icon_url": "https://static.everythingmoe.com/icons/utatime.png",
+    "is_new": false,
+    "pros": [
+      "Provides youtube embed to play the full music",
+      "JP & EN Lyrics for OP, ED, and Insert songs",
+      "Browse song by each anime",
+      "Large library of anime"
+    ],
+    "cons": [],
+    "note": "note: Formerly known as Lyrical Nonsense",
+    "alt_links": [
+      {
+        "label": "JP",
+        "url": "https://www.utatime.com/"
+      },
+      {
+        "label": "A-Z list",
+        "url": "https://www.utatime.com/global/series/directory/a/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animethemes",
+    "rank": 4,
+    "name": "AnimeThemes",
+    "url": "https://animethemes.moe/",
+    "domain": "animethemes.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/anitheme.png",
+    "is_new": false,
+    "pros": [
+      "Large Collection of anime OP & ED",
+      "Provides anime information details"
+    ],
+    "cons": [
+      "Only provides OP & ED"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Themes.moe",
+        "url": "https://themes.moe/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anisononline",
+    "rank": 5,
+    "name": "Anime Song Online",
+    "url": "https://anison.online/en/",
+    "domain": "anison.online",
+    "icon_url": "https://static.everythingmoe.com/icons/default.png",
+    "is_new": false,
+    "pros": [
+      "Anime OP, ED, and Insert songs DB",
+      "Nice interface",
+      "Rankings, Stats, and Seasonal view"
+    ],
+    "cons": [],
+    "note": "note: Also embed Youtube stream of the music.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anisongdb",
+    "rank": 6,
+    "name": "AnisongDB",
+    "url": "https://anisongdb.com/",
+    "domain": "anisongdb.com",
+    "icon_url": "https://static.everythingmoe.com/icons/anisongdb.png",
+    "is_new": false,
+    "pros": [
+      "Large Collection of anime OP, ED, and Insert songs"
+    ],
+    "cons": [
+      "Basic table interface"
+    ],
+    "note": "note: videos & mp3 are from AnimeMusicQuiz database.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "allanimusic",
+    "rank": 7,
+    "name": "MKissa Music",
+    "url": "https://mkissa.to/search/music",
+    "domain": "mkissa.to",
+    "icon_url": "https://static.everythingmoe.com/icons/mkissa.png",
+    "is_new": false,
+    "pros": [
+      "Anime music streaming",
+      "Complete songs (not just OP & ED)",
+      "Very large library",
+      "Quick playback"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "youtubemusic",
+    "rank": 8,
+    "name": "YouTube",
+    "url": "https://youtube.com/",
+    "domain": "youtube.com",
+    "icon_url": "https://static.everythingmoe.com/icons/yt.png",
+    "is_new": false,
+    "pros": [
+      "Huge library",
+      "Easy to use & very popular",
+      "Good recommendation algorithm"
+    ],
+    "cons": [
+      "Not specialized on otaku-related music",
+      "Hard to sort & filter otaku-related music",
+      "MV quality depends on uploader"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Music",
+        "url": "https://music.youtube.com"
+      },
+      {
+        "label": "YTMP3",
+        "url": "https://ytmp3.cc/"
+      },
+      {
+        "label": "ReVanced",
+        "url": "https://revanced.app/"
+      }
+    ],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "listenmoe",
+    "rank": 9,
+    "name": "listen.moe",
+    "url": "https://listen.moe/",
+    "domain": "listen.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/listen.png",
+    "is_new": false,
+    "pros": [
+      "Anime music radio",
+      "Simple playback"
+    ],
+    "cons": [
+      "Radio, can't select which music played"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "radio",
+    "rank": 10,
+    "name": "R/a/dio",
+    "url": "https://r-a-d.io/",
+    "domain": "r-a-d.io",
+    "icon_url": "https://static.everythingmoe.com/icons/radio.png",
+    "is_new": false,
+    "pros": [
+      "Anime music radio",
+      "Simple playback"
+    ],
+    "cons": [
+      "Radio, can't select which music played"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "sittingonclouds",
+    "rank": 11,
+    "name": "Sitting on Clouds",
+    "url": "https://www.sittingonclouds.net/",
+    "domain": "sittingonclouds.net",
+    "icon_url": "https://static.everythingmoe.com/icons/sittingonclouds.png",
+    "is_new": false,
+    "pros": [
+      "Album .zip download",
+      "Reliable & consistent"
+    ],
+    "cons": [
+      "Direct DL only for donators, rest use shortlink ads"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "A-Z Index",
+        "url": "https://www.sittingonclouds.net/album/list"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "osanime",
+    "rank": 12,
+    "name": "Osanime",
+    "url": "https://osanime.com/category",
+    "domain": "osanime.com",
+    "icon_url": "https://static.everythingmoe.com/icons/osanime.png",
+    "is_new": false,
+    "pros": [
+      "Simple mp3 download",
+      "Large library",
+      "Self hosted server"
+    ],
+    "cons": [
+      "Bad ads"
+    ],
+    "note": "note: Also provides anime & manga.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "doujinstyle",
+    "rank": 13,
+    "name": "DoujinStyle",
+    "url": "https://doujinstyle.com/",
+    "domain": "doujinstyle.com",
+    "icon_url": "https://static.everythingmoe.com/icons/doujinstyle.png",
+    "is_new": false,
+    "pros": [
+      "Simple quick download, no ads"
+    ],
+    "cons": [
+      "Niche content"
+    ],
+    "note": "Best site for getting doujin related music and games",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "tmlc",
+    "rank": 14,
+    "name": "TLMC",
+    "url": "https://alist.thdisc.tk/",
+    "domain": "alist.thdisc.tk",
+    "icon_url": "https://static.everythingmoe.com/icons/tmlc.png",
+    "is_new": false,
+    "pros": [
+      "Folder / file explorer view",
+      "FLAC audio",
+      "Also contain misc album files"
+    ],
+    "cons": [
+      "Touhou music only"
+    ],
+    "note": "note: TLMC stands for Touhou Lossless Music Collection. This is an instance of AList. Open source storage viewer.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "touhoukuukunen",
+    "rank": 15,
+    "name": "Touhou Player",
+    "url": "https://touhou.kuukunen.net/",
+    "domain": "touhou.kuukunen.net",
+    "icon_url": "https://static.everythingmoe.com/icons/touhoukuukunen.png",
+    "is_new": false,
+    "pros": [
+      "Very simple to use",
+      "Quick playback",
+      "Open source"
+    ],
+    "cons": [
+      "Touhou music only",
+      "Old interface"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/CodeGuro/Touhou-Player"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mikudb",
+    "rank": 16,
+    "name": "MikuDB",
+    "url": "https://mikudb.moe/",
+    "domain": "mikudb.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/mikudb.png",
+    "is_new": false,
+    "pros": [
+      "Provides FLAC audio",
+      "Large library for its niche",
+      "Detailed search & filtering"
+    ],
+    "cons": [
+      "Vocaloid music only",
+      "Use third party host (Mega, GDrive, etc)",
+      "Not updated since 2024"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anitunes",
+    "rank": 17,
+    "name": "AniTunes",
+    "url": "https://anitunes.com/",
+    "domain": "anitunes.com",
+    "icon_url": "https://static.everythingmoe.com/icons/anitunes.png",
+    "is_new": false,
+    "pros": [
+      "Ranking anime openings and endings"
+    ],
+    "cons": [
+      "Very new site"
+    ],
+    "note": "note: Everyone can contribute ranking with duel system",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "khinsider",
+    "rank": 18,
+    "name": "KHInsider",
+    "url": "https://downloads.khinsider.com/",
+    "domain": "downloads.khinsider.com",
+    "icon_url": "https://static.everythingmoe.com/icons/khinsider.png",
+    "is_new": false,
+    "pros": [
+      "Simple quick download, no ads",
+      "Large music collections",
+      "Very long track record",
+      "Preview available"
+    ],
+    "cons": [
+      "Old interface",
+      "Remove some games if requested"
+    ],
+    "note": "note: This site contain a lot OST from touhou or other otaku related games, but it also mixed with any kind of other games.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "sonixgvn",
+    "rank": 19,
+    "name": "Sonix's OST",
+    "url": "https://sonixgvn.net/",
+    "domain": "sonixgvn.net",
+    "icon_url": "https://static.everythingmoe.com/icons/sonixgvn.png",
+    "is_new": false,
+    "pros": [
+      "Game & Anime full Soundtrack",
+      "Large collections"
+    ],
+    "cons": [
+      "Using third party host",
+      "Use shortlink ads"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "anime",
+        "url": "https://sonixgvn.net/anime-ost/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "musicdex",
+    "rank": 20,
+    "name": "Musicdex",
+    "url": "https://musicdex.org/",
+    "domain": "musicdex.org",
+    "icon_url": "https://static.everythingmoe.com/icons/musicdex.png",
+    "is_new": false,
+    "pros": [
+      "Easy to use music streaming",
+      "Grouped by albums"
+    ],
+    "cons": [
+      "Rarely updated"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animelyrics",
+    "rank": 21,
+    "name": "Anime Lyrics dot Com",
+    "url": "https://www.animelyrics.com/",
+    "domain": "animelyrics.com",
+    "icon_url": "https://static.everythingmoe.com/icons/animelyrics.png",
+    "is_new": false,
+    "pros": [
+      "JP & EN Lyrics for OP, ED, and Insert songs",
+      "Browse song by each anime",
+      "Large library of anime"
+    ],
+    "cons": [
+      "Lyrics only"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "openingsmoe",
+    "rank": 22,
+    "name": "Openings.moe",
+    "url": "https://openings.moe/",
+    "domain": "openings.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/openingsmoe.png",
+    "is_new": false,
+    "pros": [
+      "Collection of anime OP & ED",
+      "Simple & easy"
+    ],
+    "cons": [
+      "Smaller catalogue"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "sakuraost",
+    "rank": 23,
+    "name": "SakuraOST",
+    "url": "https://sakuraost.com/",
+    "domain": "sakuraost.com",
+    "icon_url": "https://static.everythingmoe.com/icons/sakuraost.png",
+    "is_new": false,
+    "pros": [
+      "Mp3 download",
+      "Relatively large library"
+    ],
+    "cons": [
+      "Use Shortlink ads",
+      "Shortlink take long time",
+      "Inconsistent server used",
+      "Some link are dead"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "squidify",
+    "rank": 24,
+    "name": "Squidify",
+    "url": "https://www.squidify.org/",
+    "domain": "squidify.org",
+    "icon_url": "https://static.everythingmoe.com/icons/squidify.png",
+    "is_new": false,
+    "pros": [
+      "High quality FLAC streaming",
+      "Large OST library"
+    ],
+    "cons": [
+      "Searching can be hard",
+      "Large file size"
+    ],
+    "note": "note: This site is an instance of aonsoku (Navidrome client). Open source music streamer.",
+    "alt_links": [
+      {
+        "label": "navidrome",
+        "url": "https://www.navidrome.org/about/"
+      },
+      {
+        "label": "aonsoku UI",
+        "url": "https://github.com/victoralvesf/aonsoku"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "jpopsingles",
+    "rank": 25,
+    "name": "JPopSingles",
+    "url": "https://www.jpopsingles.eu/",
+    "domain": "jpopsingles.eu",
+    "icon_url": "https://static.everythingmoe.com/icons/jpopsingles.png",
+    "is_new": false,
+    "pros": [
+      "Album .rar download"
+    ],
+    "cons": [
+      "Use third party host",
+      "Inconsistent file servers used",
+      "Shortlink ads"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "okamimiost",
+    "rank": 26,
+    "name": "OkamimiOST",
+    "url": "https://okamimiost.com/",
+    "domain": "okamimiost.com",
+    "icon_url": "https://static.everythingmoe.com/icons/okamimiost.png",
+    "is_new": false,
+    "pros": [
+      "Provides both .mp3 and FLAC",
+      "Not using shortlink ads"
+    ],
+    "cons": [
+      "Smaller library"
+    ],
+    "note": "note: No update since 2 March 2024",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "yggdrasilradio",
+    "rank": 27,
+    "name": "Yggdrasil Radio",
+    "url": "https://yggdrasilradio.com/",
+    "domain": "yggdrasilradio.com",
+    "icon_url": "https://static.everythingmoe.com/icons/yggdrasilradio.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Anime music radio",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "radioanime24",
+    "rank": 28,
+    "name": "Radio Anime24",
+    "url": "https://radioanime24.pl/",
+    "domain": "radioanime24.pl",
+    "icon_url": "https://static.everythingmoe.com/icons/radioanime24.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Anime music radio. Interface in polish language.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "gensokyoradio",
+    "rank": 29,
+    "name": "Gensokyo Radio",
+    "url": "https://gensokyoradio.net/",
+    "domain": "gensokyoradio.net",
+    "icon_url": "https://static.everythingmoe.com/icons/gensokyoradio.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Anime music radio",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "onepiecetracklist",
+    "rank": 30,
+    "name": "One Piece Tracklist",
+    "url": "http://onepiecetracklist.com/",
+    "domain": "onepiecetracklist.com",
+    "icon_url": "https://static.everythingmoe.com/icons/default.png",
+    "is_new": false,
+    "pros": [
+      "Browse song / OST for every one piece episode",
+      "All music included, including BGM",
+      "Simple and easy to use interface"
+    ],
+    "cons": [
+      "Only One Piece music"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "aniplaylist",
+    "rank": 31,
+    "name": "AniPlaylist",
+    "url": "https://aniplaylist.com/",
+    "domain": "aniplaylist.com",
+    "icon_url": "https://static.everythingmoe.com/icons/aniplaylist.png",
+    "is_new": false,
+    "pros": [
+      "Browse song by each anime",
+      "Easy to use search & filtering"
+    ],
+    "cons": [
+      "Only link to official stream"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangazipmusic",
+    "rank": 32,
+    "name": "MangaZip Music",
+    "url": "https://manga-zip.is/archives/category/music",
+    "domain": "manga-zip.is",
+    "icon_url": "https://static.everythingmoe.com/icons/mangazip.png",
+    "is_new": false,
+    "pros": [
+      "Album .zip download",
+      "Self owned server",
+      "Large library",
+      "Long track record"
+    ],
+    "cons": [
+      "Hard to search, only basic search available",
+      "Primary host sakurafile only support HTTP",
+      "Lot of music are deleted"
+    ],
+    "note": "note: Searching only support Japanese title.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]

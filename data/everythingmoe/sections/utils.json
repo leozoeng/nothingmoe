@@ -1,0 +1,704 @@
+[
+  {
+    "slug": "chiaki",
+    "rank": 1,
+    "name": "Chiaki",
+    "url": "https://chiaki.site/",
+    "domain": "chiaki.site",
+    "icon_url": "https://static.everythingmoe.com/icons/chiaki.png",
+    "is_new": false,
+    "pros": [
+      "Watch order based on airing date, all anime available",
+      "Find missing sequel/prequel based on your animelist",
+      "Find character with same voice actor on your animelist",
+      "Quiz guess character come from"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Watch order",
+        "url": "https://chiaki.site/?/tools/watch_order"
+      },
+      {
+        "label": "Sequel locator",
+        "url": "https://chiaki.site/?/tools/sequel_locator"
+      },
+      {
+        "label": "Quiz",
+        "url": "https://chiaki.site/?/quiz"
+      },
+      {
+        "label": "Seiyuu compare",
+        "url": "https://chiaki.site/?/tools/seiyuu_comparison"
+      }
+    ],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "malsync",
+    "rank": 2,
+    "name": "MAL-sync",
+    "url": "https://malsync.moe/",
+    "domain": "malsync.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/malsync.png",
+    "is_new": false,
+    "pros": [
+      "Automatically syncs your anime watch progress",
+      "Support various tracker sites"
+    ],
+    "cons": [
+      "This is a browser extension, low support on mobile device"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Discord Presence",
+        "url": "https://github.com/MALSync/MALSync/wiki/Discord-Rich-Presence"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "saucenao",
+    "rank": 3,
+    "name": "Saucenao",
+    "url": "https://saucenao.com/",
+    "domain": "saucenao.com",
+    "icon_url": "https://static.everythingmoe.com/icons/saucenao.png",
+    "is_new": false,
+    "pros": [
+      "Provides source of the image you have",
+      "Works for almost anything; anime episode, fanarts, twitter posts, etc."
+    ],
+    "cons": [
+      "Display only basic information."
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "tracemoe",
+    "rank": 4,
+    "name": "Trace.moe",
+    "url": "https://trace.moe/",
+    "domain": "trace.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/trace.png",
+    "is_new": false,
+    "pros": [
+      "Provides source of the image you have",
+      "Display more detailed information compared to saucenao."
+    ],
+    "cons": [
+      "Only works for anime episode."
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "saucekudasai",
+        "url": "https://saucekudasai.com/"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "duemoe",
+    "rank": 5,
+    "name": "due.moe",
+    "url": "https://due.moe/",
+    "domain": "due.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/duemoe.png",
+    "is_new": false,
+    "pros": [
+      "Various tools that enhance Anilist experience",
+      "Wrapped, Sequel Spy, Badge Wall, Schedule, Characters Birthday, etc"
+    ],
+    "cons": [
+      "Require anilist account"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "cubari",
+    "rank": 6,
+    "name": "Cubari",
+    "url": "https://cubari.moe/",
+    "domain": "cubari.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/cubarimoe.png",
+    "is_new": false,
+    "pros": [
+      "General purpose image reading proxy",
+      "Pin & history locally, no account needed",
+      "Support multiple websites & custom .json source"
+    ],
+    "cons": [],
+    "note": "note: This takes images from other websites you submit and displays them in a better manga-oriented reader.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "karamoeapp",
+    "rank": 7,
+    "name": "Karaoke Mugen App",
+    "url": "https://mugen.karaokes.moe/en/",
+    "domain": "mugen.karaokes.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/karamoe.png",
+    "is_new": false,
+    "pros": [
+      "Fully featured karaoke desktop app / server",
+      "Offline support",
+      "Multi user multi device",
+      "Pre-build song library with all data & lyrics"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Docs",
+        "url": "https://docs.karaokes.moe/index.html"
+      },
+      {
+        "label": "Features",
+        "url": "https://mugen.karaokes.moe/en/features.html"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "koharurs",
+    "rank": 8,
+    "name": "Koharu",
+    "url": "https://koharu.rs/",
+    "domain": "koharu.rs",
+    "icon_url": "https://static.everythingmoe.com/icons/koharurs.png",
+    "is_new": false,
+    "pros": [
+      "Manga translation toolset",
+      "Object detection, OCR, inpainting, and other LLMs features (Local)"
+    ],
+    "cons": [
+      "Heavy GPU usage"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Releases",
+        "url": "https://github.com/mayocream/koharu/releases/latest"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/mayocream/koharu"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "jiten",
+    "rank": 9,
+    "name": "Jiten",
+    "url": "https://jiten.moe/",
+    "domain": "jiten.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/jiten.png",
+    "is_new": false,
+    "pros": [
+      "learning Japanese through media immersion",
+      "vocabulary list, difficulty estimation, character count, tracking, etc"
+    ],
+    "cons": [],
+    "note": "note: Support Anime, Manga, Music, Dramas, Movies, Novels, Video Games, VN, WN",
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/Sirush/Jiten"
+      },
+      {
+        "label": "about",
+        "url": "https://jiten.moe/guides/what-is-jiten"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "taigamoe",
+    "rank": 10,
+    "name": "Taiga",
+    "url": "https://taiga.moe/",
+    "domain": "taiga.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/taiga.png",
+    "is_new": false,
+    "pros": [
+      "Desktop app that automatically detects anime videos you watch",
+      "Synchronizes your progress with online tracker",
+      "Open source"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/erengy/taiga"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "shoko",
+    "rank": 11,
+    "name": "Shoko",
+    "url": "https://shokoanime.com/",
+    "domain": "shokoanime.com",
+    "icon_url": "https://static.everythingmoe.com/icons/shoko.png",
+    "is_new": false,
+    "pros": [
+      "Desktop app managing your offline anime catalogue",
+      "Open source"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Downloads",
+        "url": "https://shokoanime.com/downloads/"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/shokoanime"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "trackma",
+    "rank": 12,
+    "name": "Trackma",
+    "url": "https://z411.github.io/trackma/",
+    "domain": "z411.github.io",
+    "icon_url": "https://static.everythingmoe.com/icons/trackma.png",
+    "is_new": false,
+    "pros": [
+      "App managing your offline anime catalogue",
+      "Synchronizes your progress with online tracker",
+      "Open source"
+    ],
+    "cons": [
+      "Unix-like OS only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/z411/trackma"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "komga",
+    "rank": 13,
+    "name": "Komga",
+    "url": "https://komga.org/",
+    "domain": "komga.org",
+    "icon_url": "https://static.everythingmoe.com/icons/komga.png",
+    "is_new": false,
+    "pros": [
+      "A media server for your offline manga / novel collection",
+      "Can be integrated with Tachiyomi (Mihon)"
+    ],
+    "cons": [],
+    "note": "note: This is just a tool, it doesn't contain any content",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "opencomic",
+    "rank": 14,
+    "name": "OpenComic",
+    "url": "https://github.com/ollm/OpenComic",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/opencomic.png",
+    "is_new": false,
+    "pros": [
+      "Manga and Comic reader",
+      "Support Windows, Mac, and Linux"
+    ],
+    "cons": [],
+    "note": "note: This is just a reader, you need to download the manga on your own.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "breader",
+    "rank": 15,
+    "name": "Breader",
+    "url": "https://breader.site/",
+    "domain": "breader.site",
+    "icon_url": "https://static.everythingmoe.com/icons/breader.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "EPUB, PDF, CBZ, TXT, etc online reader. Also provide some novel and manga.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "onegaimoe",
+    "rank": 16,
+    "name": "onegai.moe",
+    "url": "https://onegai.moe/",
+    "domain": "onegai.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/onegaimoe.png",
+    "is_new": false,
+    "pros": [
+      "Provides source of the image you have (similar like Saucenao)"
+    ],
+    "cons": [
+      "Display only basic information",
+      "Limited to images from few sites"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "tachibkconvert",
+    "rank": 17,
+    "name": "tachibk converter",
+    "url": "https://tachibk.7he.dev/",
+    "domain": "tachibk.7he.dev",
+    "icon_url": "https://static.everythingmoe.com/icons/default.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Various anime/manga apps backup converter, to transfer backup of one anime/manga app to the other.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "aarecords",
+    "rank": 18,
+    "name": "Anime Akashic Records",
+    "url": "https://aarecords.tech/",
+    "domain": "aarecords.tech",
+    "icon_url": "https://static.everythingmoe.com/icons/aarecords.png",
+    "is_new": false,
+    "pros": [
+      "Anime, Manga, LN, and VN AI search & recommendation"
+    ],
+    "cons": [
+      "New site"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "comikfind",
+    "rank": 19,
+    "name": "komikfind",
+    "url": "https://komikfind.talyer.dev/",
+    "domain": "komikfind.talyer.dev",
+    "icon_url": "https://static.everythingmoe.com/icons/comikfind.png",
+    "is_new": false,
+    "pros": [
+      "Search manga by description / vibe"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "panelsdesu",
+    "rank": 20,
+    "name": "PanelsDesu",
+    "url": "https://panelsdesu.com/",
+    "domain": "panelsdesu.com",
+    "icon_url": "https://static.everythingmoe.com/icons/panelsdesu.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Individual manga panel search by word. Result collected from many manga.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "iqdb",
+    "rank": 21,
+    "name": "IQDB",
+    "url": "https://iqdb.org/",
+    "domain": "iqdb.org",
+    "icon_url": "https://static.everythingmoe.com/icons/iqdb.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Multi service image search, similar with Saucenao.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kakeizu",
+    "rank": 22,
+    "name": "Kakeizu",
+    "url": "https://kakeizu.moe/",
+    "domain": "kakeizu.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/kakeizu.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Family tree viewer tool for anime and manga characters. Still new site.",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mydublist",
+    "rank": 23,
+    "name": "MyDubList",
+    "url": "https://mydublist.com/",
+    "domain": "mydublist.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mydublist.png",
+    "is_new": false,
+    "pros": [
+      "Check if certain anime have dub",
+      "Link sources"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/Joelis57/MyDubList"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "gesen",
+    "rank": 24,
+    "name": "Gesen",
+    "url": "https://gesen.isas.dev/",
+    "domain": "gesen.isas.dev",
+    "icon_url": "https://static.everythingmoe.com/icons/gesen.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Map that helps users find, events (primarily anime/manga/JPOP related), shops, and games. Global but focused on SEA and Japan.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "fancaps",
+    "rank": 25,
+    "name": "Fancaps.net",
+    "url": "https://fancaps.net/anime/",
+    "domain": "fancaps.net",
+    "icon_url": "https://static.everythingmoe.com/icons/fancaps.png",
+    "is_new": false,
+    "pros": [
+      "Anime Screencaps & Screenshots",
+      "Categorized by each Anime & each episodes"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Index",
+        "url": "https://fancaps.net/anime/showList.php"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "tundra",
+    "rank": 26,
+    "name": "Tundra",
+    "url": "https://tundra.moe/",
+    "domain": "tundra.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/tundra.png",
+    "is_new": false,
+    "pros": [
+      "Linux app that automatically detects anime videos you watch",
+      "Synchronizes your progress with MAL",
+      "Open source"
+    ],
+    "cons": [
+      "Linux only"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "nyaatui",
+    "rank": 27,
+    "name": "nyaa",
+    "url": "https://github.com/Beastwick18/nyaa",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/nyaa.jpg",
+    "is_new": false,
+    "pros": [
+      "TUI (Text-based UI) tool for browsing Nyaa",
+      "Open source"
+    ],
+    "cons": [
+      "Desktop only"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anicour",
+    "rank": 28,
+    "name": "AniCour",
+    "url": "https://github.com/ReStartQ/anicour",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/anicour.png",
+    "is_new": false,
+    "pros": [
+      "Anime tracker desktop app",
+      "Integrated with Anilist"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "wrongopinions",
+    "rank": 29,
+    "name": "wrongopinions.moe",
+    "url": "https://wrongopinions.moe/",
+    "domain": "wrongopinions.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/wrongopinions.png",
+    "is_new": false,
+    "pros": [
+      "Summarize your MAL animelist",
+      "Build infochart to insult your taste in anime"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "relatedanime",
+    "rank": 30,
+    "name": "Related Anime",
+    "url": "https://relatedanime.com/",
+    "domain": "relatedanime.com",
+    "icon_url": "https://static.everythingmoe.com/icons/relatedanime.png",
+    "is_new": false,
+    "pros": [
+      "Find all related anime & manga"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "randomanime",
+    "rank": 31,
+    "name": "RandomAnime",
+    "url": "https://www.randomanime.org/",
+    "domain": "randomanime.org",
+    "icon_url": "https://static.everythingmoe.com/icons/randomanime.png",
+    "is_new": false,
+    "pros": [
+      "Pick random anime",
+      "Specifying account username is optional",
+      "Can include & exclude genres",
+      "Provides link where you can watch"
+    ],
+    "cons": [],
+    "note": "This site pick / display random list of anime, can use your own animelist as base.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "spinmoe",
+    "rank": 32,
+    "name": "Spin.moe",
+    "url": "https://spin.moe/",
+    "domain": "spin.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/spinmoe.png",
+    "is_new": false,
+    "pros": [
+      "Pick random anime",
+      "Simple to use"
+    ],
+    "cons": [],
+    "note": "This site pick / display random anime, can be based on your own animelist.",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animebracket",
+    "rank": 33,
+    "name": "AnimeBracket",
+    "url": "https://animebracket.com/",
+    "domain": "animebracket.com",
+    "icon_url": "https://static.everythingmoe.com/icons/animebracket.png",
+    "is_new": false,
+    "pros": [
+      "Vote single-elimination style tournaments for anything related with anime"
+    ],
+    "cons": [
+      "Require reddit sign-in"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "pnganime",
+    "rank": 34,
+    "name": "PNGAnime",
+    "url": "https://pnganime.com/",
+    "domain": "pnganime.com",
+    "icon_url": "https://static.everythingmoe.com/icons/pnganime.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Place to upload & download anime/manga character .png image, that's it.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]

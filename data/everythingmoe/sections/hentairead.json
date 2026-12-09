@@ -1,0 +1,1180 @@
+[
+  {
+    "slug": "exhentai",
+    "rank": 1,
+    "name": "E-Hentai",
+    "url": "https://e-hentai.org/",
+    "domain": "e-hentai.org",
+    "icon_url": "https://static.everythingmoe.com/icons/ehentai.png",
+    "is_new": false,
+    "pros": [
+      "Largest database of hentai & doujin",
+      "Also provides other categories of contents",
+      "Large community"
+    ],
+    "cons": [
+      "a bit difficult to sort through",
+      "unrestricted library is on different site"
+    ],
+    "note": "note: full uncensored library on exhentai, to access need special step. Yabai is mirror / clone of E-Hentai.",
+    "alt_links": [
+      {
+        "label": "Exhentai",
+        "url": "https://exhentai.org/"
+      },
+      {
+        "label": "access tutorial",
+        "url": "https://e-hentaitagsearch.blogspot.com/2020/10/exhentai-blank-page-after-login-other.html"
+      },
+      {
+        "label": "Yabai",
+        "url": "https://yabai.si/"
+      }
+    ],
+    "comment_count": 11,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "asmhentai",
+    "rank": 2,
+    "name": "AsmHentai",
+    "url": "https://asmhentai.com/",
+    "domain": "asmhentai.com",
+    "icon_url": "https://static.everythingmoe.com/icons/asmhentai.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Very Large library"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 5,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentainexus",
+    "rank": 3,
+    "name": "HentaiNexus",
+    "url": "https://hentainexus.com/",
+    "domain": "hentainexus.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentainexus.png",
+    "is_new": false,
+    "pros": [
+      "Ripping official licensed doujins",
+      "High quality translation",
+      "Provides download"
+    ],
+    "cons": [
+      "Medium library",
+      "Download require login",
+      "No comments section"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kskmoe",
+    "rank": 4,
+    "name": "Schale Network",
+    "url": "https://schale.network/",
+    "domain": "schale.network",
+    "icon_url": "https://static.everythingmoe.com/icons/niyaniya.png",
+    "is_new": false,
+    "pros": [
+      "Ripping official licensed doujins",
+      "Nice interface",
+      "Provides cbz download"
+    ],
+    "cons": [
+      "Download require sign in",
+      "Medium-small library",
+      "No comments section"
+    ],
+    "note": "note: Formerly known as Koushoku (ksk.moe), Anchira, and Koharu.",
+    "alt_links": [
+      {
+        "label": "shupogaki.moe",
+        "url": "https://shupogaki.moe/"
+      },
+      {
+        "label": "niyaniya.moe",
+        "url": "https://niyaniya.moe/"
+      },
+      {
+        "label": "All mirrors",
+        "url": "https://gitgud.io/Schale/schale-network"
+      }
+    ],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "nhentai",
+    "rank": 5,
+    "name": "nhentai",
+    "url": "https://nhentai.net/",
+    "domain": "nhentai.net",
+    "icon_url": "https://static.everythingmoe.com/icons/nhentai.png",
+    "is_new": false,
+    "pros": [
+      "Advanced filtering options",
+      "Famous with url numbers",
+      "Large library"
+    ],
+    "cons": [
+      "Removed some licensed doujins"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Metadata archive",
+        "url": "https://nhcodes.everythingmoe.com/"
+      },
+      {
+        "label": "Downloader",
+        "url": "https://github.com/9-FS/nhentai_archivist"
+      },
+      {
+        "label": "Unofficial app",
+        "url": "https://github.com/e18lab/NHAppAndroid"
+      }
+    ],
+    "comment_count": 11,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "eahentai",
+    "rank": 6,
+    "name": "EAHentai",
+    "url": "https://eahentai.com/",
+    "domain": "eahentai.com",
+    "icon_url": "https://static.everythingmoe.com/icons/eahentai.png",
+    "is_new": false,
+    "pros": [
+      "Specialized on translated (EN) doujin / manga",
+      "Large library",
+      "Detailed tags & filtering"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hitomi",
+    "rank": 7,
+    "name": "Hitomi.la",
+    "url": "https://hitomi.la/",
+    "domain": "hitomi.la",
+    "icon_url": "https://static.everythingmoe.com/icons/hitomi.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Very Large library"
+    ],
+    "cons": [
+      "A bit old interface",
+      "No comments section"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "faccina",
+    "rank": 8,
+    "name": "HenTalk",
+    "url": "https://hentalk.pw/",
+    "domain": "hentalk.pw",
+    "icon_url": "https://static.everythingmoe.com/icons/hentalk2.png",
+    "is_new": false,
+    "pros": [
+      "Ripping official licensed doujins",
+      "Nice interface",
+      "Provides cbz download",
+      "High quality"
+    ],
+    "cons": [
+      "Medium-small library",
+      "No comments section"
+    ],
+    "note": "note: Previously known as fakku.cc (Faccina)",
+    "alt_links": [
+      {
+        "label": "mirror",
+        "url": "https://fakkuonion.airdns.org:4096/"
+      }
+    ],
+    "comment_count": 6,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaidbcomic",
+    "rank": 9,
+    "name": "HentaiDB - Comics",
+    "url": "https://hentaidb.xyz/comics",
+    "domain": "hentaidb.xyz",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaidb.png",
+    "is_new": false,
+    "pros": [
+      "Nice interface",
+      "Provides zip download",
+      "High quality"
+    ],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "themanga",
+    "rank": 10,
+    "name": "TheManga",
+    "url": "https://themanga.net/",
+    "domain": "themanga.net",
+    "icon_url": "https://static.everythingmoe.com/icons/default.png",
+    "is_new": false,
+    "pros": [
+      "Nice interface",
+      "Large library"
+    ],
+    "cons": [],
+    "note": "note: Related with <a href=\"/s/mangaball\">Mangaball</a>. Mostly contain smut manga & one-shots",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaipaw",
+    "rank": 11,
+    "name": "HentaiPaw",
+    "url": "https://hentaipaw.com/",
+    "domain": "hentaipaw.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaipaw.png",
+    "is_new": false,
+    "pros": [
+      "Very Large library",
+      "Decent tags & filtering"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "pururin",
+    "rank": 12,
+    "name": "Pururin",
+    "url": "https://pururin.me/",
+    "domain": "pururin.me",
+    "icon_url": "https://static.everythingmoe.com/icons/pururin.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Community focused"
+    ],
+    "cons": [
+      "Medium library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hdoujin",
+    "rank": 13,
+    "name": "HDoujin",
+    "url": "https://hdoujin.org/",
+    "domain": "hdoujin.org",
+    "icon_url": "https://static.everythingmoe.com/icons/hdoujin.png",
+    "is_new": false,
+    "pros": [
+      "Provides contents that removed on other site (Includes official licensed doujins)"
+    ],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": "note: affilated with Schale Network",
+    "alt_links": [],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaihand",
+    "rank": 14,
+    "name": "HentaiHand",
+    "url": "https://hentaihand.com/",
+    "domain": "hentaihand.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaihand.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Decent track record",
+      "Detailed tags & filtering",
+      "Download available"
+    ],
+    "cons": [
+      "Download require login"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "tags",
+        "url": "https://hentaihand.com/en/tags"
+      },
+      {
+        "label": "group",
+        "url": "https://hentaihand.com/en/groups"
+      },
+      {
+        "label": "parodies",
+        "url": "https://hentaihand.com/en/parodies"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "3hentai",
+    "rank": 15,
+    "name": "3Hentai",
+    "url": "https://3hentai.net/",
+    "domain": "3hentai.net",
+    "icon_url": "https://static.everythingmoe.com/icons/3hentai.png",
+    "is_new": false,
+    "pros": [
+      "Nice interface",
+      "Large library"
+    ],
+    "cons": [
+      "Blocked germany"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "naisho",
+    "rank": 16,
+    "name": "Naisho",
+    "url": "https://naisho.moe/home",
+    "domain": "naisho.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/naisho.png",
+    "is_new": true,
+    "pros": [
+      "Very Large library",
+      "Decent tags & filtering",
+      "Nice interface"
+    ],
+    "cons": [
+      "New site"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "cinguru",
+    "rank": 17,
+    "name": "cin.guru",
+    "url": "https://cin.guru/",
+    "domain": "cin.guru",
+    "icon_url": "https://static.everythingmoe.com/icons/cinguru.png",
+    "is_new": false,
+    "pros": [
+      "Mirror Nhentai",
+      "Provides doujin which already deleted in Nhentai."
+    ],
+    "cons": [
+      "Bad ads"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaifox",
+    "rank": 18,
+    "name": "HentaiFox",
+    "url": "https://hentaifox.com/",
+    "domain": "hentaifox.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaifoxtv.png",
+    "is_new": false,
+    "pros": [
+      "Medium-large library",
+      "Quite popular"
+    ],
+    "cons": [
+      "Basic reader"
+    ],
+    "note": "note: Related with HentaiFox.com hentai streaming site.",
+    "alt_links": [
+      {
+        "label": "HentaiFox.tv",
+        "url": "https://hentaifox.tv/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "akumamoe",
+    "rank": 19,
+    "name": "akuma.moe",
+    "url": "https://akuma.moe/",
+    "domain": "akuma.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/akumamoe.png",
+    "is_new": false,
+    "pros": [
+      "Mirror E-Hentai",
+      "Simple & reliable",
+      "Advanced search filtering"
+    ],
+    "cons": [
+      "Barebone features"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "yabai",
+        "url": "https://yabai.si/"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "simplyhentai",
+    "rank": 20,
+    "name": "SimplyHentai",
+    "url": "https://simply-hentai.com/",
+    "domain": "simply-hentai.com",
+    "icon_url": "https://static.everythingmoe.com/icons/simplyhentai.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Decent interface"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "doujiva",
+    "rank": 21,
+    "name": "Doujiva",
+    "url": "https://doujiva.com/",
+    "domain": "doujiva.com",
+    "icon_url": "https://static.everythingmoe.com/icons/doujiva.png",
+    "is_new": true,
+    "pros": [
+      "Nice interface",
+      "Large library"
+    ],
+    "cons": [
+      "New site"
+    ],
+    "note": "note: This site reupload nhentai images",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentainame",
+    "rank": 22,
+    "name": "Hentai.name",
+    "url": "https://www.hentai.name/new/",
+    "domain": "hentai.name",
+    "icon_url": "https://static.everythingmoe.com/icons/hentainame.png",
+    "is_new": true,
+    "pros": [
+      "Large library",
+      "Advanced filtering options",
+      "Decent track record"
+    ],
+    "cons": [
+      "a bit buggy interface",
+      "Reload the whole site on every manga page navigation"
+    ],
+    "note": "note: Interface similar with nHentai.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "18kami",
+    "rank": 23,
+    "name": "18Kami",
+    "url": "https://18comic.vip/albums/meiman/sub/18scan?o=mr",
+    "domain": "18comic.vip",
+    "icon_url": "https://static.everythingmoe.com/icons/18kami.png",
+    "is_new": false,
+    "pros": [
+      "Ripping both Anchira & HentaiNexus"
+    ],
+    "cons": [
+      "Medium library",
+      "Hard to find / explore",
+      "Chinese interface",
+      "Add watermark"
+    ],
+    "note": "note: English site (18Kami) is closed, now redirect to their CN website. Contents stay the same.",
+    "alt_links": [
+      {
+        "label": "18comic",
+        "url": "https://18comic.vip/albums/meiman/sub/18scan?o=mr"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentairead",
+    "rank": 24,
+    "name": "HentaiRead",
+    "url": "https://hentairead.com/",
+    "domain": "hentairead.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentairead.png",
+    "is_new": false,
+    "pros": [
+      "Medium library",
+      "Decent track record"
+    ],
+    "cons": [
+      "Missing some doujins"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "manhwaread",
+        "url": "https://manhwaread.com"
+      }
+    ],
+    "comment_count": 7,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "imhentai",
+    "rank": 25,
+    "name": "IMHentai",
+    "url": "https://imhentai.xxx/",
+    "domain": "imhentai.xxx",
+    "icon_url": "https://static.everythingmoe.com/icons/imhentai.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Easy to use filtering",
+      "Decently popular"
+    ],
+    "cons": [
+      "Mixed with content other than manga / doujin"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "hentaiera",
+        "url": "https://hentaiera.com/"
+      },
+      {
+        "label": "hentaienvy",
+        "url": "https://hentaienvy.com"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentai2",
+    "rank": 26,
+    "name": "Hentai2",
+    "url": "https://hentai2.net/",
+    "domain": "hentai2.net",
+    "icon_url": "https://static.everythingmoe.com/icons/hentai2.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Tags filtering"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "hentai18",
+        "url": "https://hentai18.org/"
+      },
+      {
+        "label": "2hentai",
+        "url": "https://2hentai.net/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "myreadingmanga",
+    "rank": 27,
+    "name": "MyReadingManga",
+    "url": "https://myreadingmanga.info/",
+    "domain": "myreadingmanga.info",
+    "icon_url": "https://static.everythingmoe.com/icons/myreadingmanga.png",
+    "is_new": false,
+    "pros": [
+      "Large library for this niche",
+      "Good filtering system to explore"
+    ],
+    "cons": [
+      "Only focus on bara, shota, furry, yaoi content"
+    ],
+    "note": "note: Some scanlators directly upload here",
+    "alt_links": [
+      {
+        "label": "Bara",
+        "url": "https://myreadingmanga.info/genre/bara/"
+      },
+      {
+        "label": "Yaoi manga",
+        "url": "https://myreadingmanga.info/yaoi-manga/"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaizap",
+    "rank": 28,
+    "name": "HentaiZap",
+    "url": "https://hentaizap.com/",
+    "domain": "hentaizap.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaizap.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Easy to use filtering"
+    ],
+    "cons": [
+      "Short track record",
+      "Less popular"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "caitlin",
+    "rank": 29,
+    "name": "Caitlin.top",
+    "url": "https://caitlin.top/index.php?route=comic/list",
+    "domain": "caitlin.top",
+    "icon_url": "https://static.everythingmoe.com/icons/caitlin.png",
+    "is_new": false,
+    "pros": [
+      "Very Large library",
+      "Decent tags & filtering"
+    ],
+    "cons": [
+      "Short track record",
+      "Less popular",
+      "Old interface"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaihug",
+    "rank": 30,
+    "name": "Hentaihug",
+    "url": "https://www.hentaihug.com/",
+    "domain": "hentaihug.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaihug.png",
+    "is_new": false,
+    "pros": [
+      "Large library"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentai2read",
+    "rank": 31,
+    "name": "Hentai2Read",
+    "url": "https://hentai2read.com/",
+    "domain": "hentai2read.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentai2read.png",
+    "is_new": false,
+    "pros": [
+      "Decent track record",
+      "Medium library"
+    ],
+    "cons": [
+      "Bad user interface",
+      "Basic reader"
+    ],
+    "note": "note : Mainly only provide translated (EN) doujin.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "yaoimangaonline",
+    "rank": 32,
+    "name": "YaoiMangaOnline",
+    "url": "https://yaoimangaonline.com/",
+    "domain": "yaoimangaonline.com",
+    "icon_url": "https://static.everythingmoe.com/icons/yaoimangaonline.png",
+    "is_new": false,
+    "pros": [
+      "Simple & focused content",
+      "Quitle large library for it's niche",
+      "Decently popular"
+    ],
+    "cons": [
+      "Yaoi manga only"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 13,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kurahentai",
+    "rank": 33,
+    "name": "KuraHentai",
+    "url": "https://kurahentai.com/",
+    "domain": "kurahentai.com",
+    "icon_url": "https://static.everythingmoe.com/icons/kurahentai.png",
+    "is_new": false,
+    "pros": [
+      "Medium-large library"
+    ],
+    "cons": [
+      "Relatively new site"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "yagahentai",
+    "rank": 34,
+    "name": "YagaHentai",
+    "url": "https://www.yagahentai.com/",
+    "domain": "yagahentai.com",
+    "icon_url": "https://static.everythingmoe.com/icons/yagahentai.png",
+    "is_new": true,
+    "pros": [
+      "Some original MTL contents",
+      "Medium library"
+    ],
+    "cons": [
+      "Relatively new site"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaiforce",
+    "rank": 35,
+    "name": "HentaiForce",
+    "url": "https://hentaiforce.net/",
+    "domain": "hentaiforce.net",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaiforce.png",
+    "is_new": false,
+    "pros": [
+      "Medium-large library"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mhentai",
+    "rank": 36,
+    "name": "M-Hentai",
+    "url": "https://m-hentai.net/",
+    "domain": "m-hentai.net",
+    "icon_url": "https://static.everythingmoe.com/icons/mhentai.png",
+    "is_new": false,
+    "pros": [
+      "Relatively Large library"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "fhentai",
+    "rank": 37,
+    "name": "Fhentai",
+    "url": "https://fhentai.net/",
+    "domain": "fhentai.net",
+    "icon_url": "https://static.everythingmoe.com/icons/fhentai.png",
+    "is_new": false,
+    "pros": [
+      "Medium-large library"
+    ],
+    "cons": [
+      "Relatively short track record"
+    ],
+    "note": "note: Part of Fhentai streaming. Also likely related with WatchHentai",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaikisu",
+    "rank": 38,
+    "name": "HentaiKisu",
+    "url": "https://hentaikisu.com/",
+    "domain": "hentaikisu.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaikisu.png",
+    "is_new": false,
+    "pros": [
+      "Medium library",
+      "Detailed tags filtering"
+    ],
+    "cons": [
+      "Relatively short track record"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "9hentai",
+    "rank": 39,
+    "name": "9hentai",
+    "url": "https://9hentai.so/",
+    "domain": "9hentai.so",
+    "icon_url": "https://static.everythingmoe.com/icons/9hentai.png",
+    "is_new": false,
+    "pros": [
+      "Medium library",
+      "Detailed tags filtering"
+    ],
+    "cons": [
+      "Relatively short track record"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "doujinsexy",
+    "rank": 40,
+    "name": "Doujin.sexy",
+    "url": "https://doujin.sexy/",
+    "domain": "doujin.sexy",
+    "icon_url": "https://static.everythingmoe.com/icons/doujinsexy.png",
+    "is_new": false,
+    "pros": [
+      "Medium library"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentailoop",
+    "rank": 41,
+    "name": "HentaiLoop",
+    "url": "https://hentailoop.com/",
+    "domain": "hentailoop.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentailoop.png",
+    "is_new": false,
+    "pros": [
+      "Medium library"
+    ],
+    "cons": [
+      "Add watermark",
+      "Basic reader"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaivox",
+    "rank": 42,
+    "name": "HentaiVox",
+    "url": "https://hentaivox.com/",
+    "domain": "hentaivox.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaivox.png",
+    "is_new": false,
+    "pros": [
+      "Large library"
+    ],
+    "cons": [
+      "Lower quality contents"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaifc",
+    "rank": 43,
+    "name": "HentaiFC",
+    "url": "https://hentaifc.com/",
+    "domain": "hentaifc.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaifc.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangaxl",
+    "rank": 44,
+    "name": "MangaXL",
+    "url": "https://mangaxl.com/",
+    "domain": "mangaxl.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangaxl.png",
+    "is_new": false,
+    "pros": [
+      "Decent interface"
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "doujinli",
+    "rank": 45,
+    "name": "Doujinli",
+    "url": "https://doujin.li/",
+    "domain": "doujin.li",
+    "icon_url": "https://static.everythingmoe.com/icons/doujinli.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "doujinscom",
+    "rank": 46,
+    "name": "Doujins.com",
+    "url": "https://doujins.com/",
+    "domain": "doujins.com",
+    "icon_url": "https://static.everythingmoe.com/icons/doujins.png",
+    "is_new": false,
+    "pros": [
+      "Very long track record",
+      "Community focused"
+    ],
+    "cons": [
+      "Medium-small library",
+      "Some contents lock behind subscription"
+    ],
+    "note": "note: Made by same people who made Hentai0.com",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentaihere",
+    "rank": 47,
+    "name": "Hentaihere",
+    "url": "https://hentaihere.com/",
+    "domain": "hentaihere.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaihere.png",
+    "is_new": false,
+    "pros": [
+      "Long track record"
+    ],
+    "cons": [
+      "Medium library",
+      "Old interface",
+      "Basic reader"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangamaniacs",
+    "rank": 48,
+    "name": "Mangamaniacs",
+    "url": "https://mangamaniacs.org/",
+    "domain": "mangamaniacs.org",
+    "icon_url": "https://static.everythingmoe.com/icons/mangamaniacs.png",
+    "is_new": false,
+    "pros": [
+      "Simple & focused content"
+    ],
+    "cons": [
+      "Yaoi manga only"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "baramangaonline",
+    "rank": 49,
+    "name": "BaraMangaOnline",
+    "url": "https://baramangaonline.com/",
+    "domain": "baramangaonline.com",
+    "icon_url": "https://static.everythingmoe.com/icons/baramangaonline.png",
+    "is_new": false,
+    "pros": [
+      "Focused content"
+    ],
+    "cons": [
+      "Yaoi manga only"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangalotus",
+    "rank": 50,
+    "name": "MangaLotus",
+    "url": "https://mangalotus.com/",
+    "domain": "mangalotus.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangalotus.png",
+    "is_new": false,
+    "pros": [
+      "Simple & focused content"
+    ],
+    "cons": [
+      "Mostly untranslated (RAW)",
+      "Yaoi manga only"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "erovault",
+    "rank": 51,
+    "name": "EroVault.xyz",
+    "url": "https://www.erovault.xyz/",
+    "domain": "erovault.xyz",
+    "icon_url": "https://static.everythingmoe.com/icons/erovault.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [
+      "Bad ads"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangahen",
+    "rank": 52,
+    "name": "MangaHen",
+    "url": "https://manga-hen.com/",
+    "domain": "manga-hen.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangahen.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: no review yet",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentailand",
+    "rank": 53,
+    "name": "Hentailand",
+    "url": "https://hentailand.fun/",
+    "domain": "hentailand.fun",
+    "icon_url": "https://static.everythingmoe.com/icons/hentailand.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [
+      "Shortlink ads",
+      "Viewer using mega"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "fakku",
+    "rank": 54,
+    "name": "Fakku",
+    "url": "https://www.fakku.net/",
+    "domain": "fakku.net",
+    "icon_url": "https://static.everythingmoe.com/icons/fakku.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: no review yet",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "doujinio",
+    "rank": 55,
+    "name": "J18",
+    "url": "https://doujin.io/",
+    "domain": "doujin.io",
+    "icon_url": "https://static.everythingmoe.com/icons/default.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: no review yet",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]

@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev --webpack",
     "build": "next build --webpack",
-    "start": "next start"
+    "start": "next start",
+    "sync:em": "node scripts/sync-everythingmoe.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.4",

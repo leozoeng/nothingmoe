@@ -1,0 +1,2321 @@
+[
+  {
+    "slug": "comix",
+    "rank": 1,
+    "name": "Comix",
+    "url": "https://comix.to/",
+    "domain": "comix.to",
+    "icon_url": "https://static.everythingmoe.com/icons/comix.png",
+    "is_new": false,
+    "pros": [
+      "Very Large library",
+      "Modern interface",
+      "Multi scan/TL support",
+      "Advanced manga info & filtering"
+    ],
+    "cons": [
+      "Sometimes something broken"
+    ],
+    "note": "note: reupload manga from many websites, english content only. Also allow scanlator direct upload.",
+    "alt_links": [
+      {
+        "label": ".ws",
+        "url": "https://comix.ws/"
+      }
+    ],
+    "comment_count": 1488,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangadotnet",
+    "rank": 2,
+    "name": "Mangadot",
+    "url": "https://mangadot.net/",
+    "domain": "mangadot.net",
+    "icon_url": "https://static.everythingmoe.com/icons/mangadot.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Actively updated",
+      "Modern interface",
+      "Large language selection options",
+      "Multi scan/TL support",
+      "Advanced manga info & filtering"
+    ],
+    "cons": [],
+    "note": "note: Users can directly upload here",
+    "alt_links": [
+      {
+        "label": ".to",
+        "url": "https://mangadot.to/"
+      }
+    ],
+    "comment_count": 264,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangafire",
+    "rank": 3,
+    "name": "MangaFire",
+    "url": "https://mangafire.to/home",
+    "domain": "mangafire.to",
+    "icon_url": "https://static.everythingmoe.com/icons/mangaf.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Modern interface",
+      "Multi language selection"
+    ],
+    "cons": [],
+    "note": "note: The library are curated / managed by site admin, some taken from scanlator, some from official TL.",
+    "alt_links": [],
+    "comment_count": 175,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "atsumoe",
+    "rank": 4,
+    "name": "Atsumaru",
+    "url": "https://atsu.moe/",
+    "domain": "atsu.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/atsu.png",
+    "is_new": false,
+    "pros": [
+      "Reliable website",
+      "Nice user interface",
+      "Medium-large library"
+    ],
+    "cons": [],
+    "note": "note: Images reuploaded from multiple sources (including Weeb Central). Also provides novel.",
+    "alt_links": [],
+    "comment_count": 108,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangaball",
+    "rank": 5,
+    "name": "Mangaball",
+    "url": "https://mangaball.net/",
+    "domain": "mangaball.net",
+    "icon_url": "https://static.everythingmoe.com/icons/mangaball.png",
+    "is_new": false,
+    "pros": [
+      "Very large library",
+      "Large language selection options",
+      "Multi scan/TL support"
+    ],
+    "cons": [
+      "Bad ads"
+    ],
+    "note": "note: Scanlators can directly upload here, this site also reupload manga from multiple websites. Probably this site have the largest manga & manhwa library.",
+    "alt_links": [
+      {
+        "label": "lgbtoon",
+        "url": "https://lgbtoon.com/"
+      }
+    ],
+    "comment_count": 58,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "toonkotsu",
+    "rank": 6,
+    "name": "Toonkotsu",
+    "url": "https://toonkotsu.com/",
+    "domain": "toonkotsu.com",
+    "icon_url": "https://static.everythingmoe.com/icons/toonkotsu.png",
+    "is_new": true,
+    "pros": [
+      "Nice interface",
+      "Very Large library"
+    ],
+    "cons": [
+      "New site"
+    ],
+    "note": "note: Reupload from many websites. Multi TL supported unless official TL available.",
+    "alt_links": [],
+    "comment_count": 17,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangasee",
+    "rank": 7,
+    "name": "Weeb Central",
+    "url": "https://weebcentral.com/",
+    "domain": "weebcentral.com",
+    "icon_url": "https://static.everythingmoe.com/icons/weebcentral.png",
+    "is_new": false,
+    "pros": [
+      "Mostly high quality official translation",
+      "Well organized library"
+    ],
+    "cons": [
+      "Only medium library"
+    ],
+    "note": "note: High quality mean the translation not the images. Formerly known as MangaSee / Manga4Life.",
+    "alt_links": [],
+    "comment_count": 52,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "yaoime",
+    "rank": 8,
+    "name": "yaoi.me",
+    "url": "https://yaoi.me/",
+    "domain": "yaoi.me",
+    "icon_url": "https://static.everythingmoe.com/icons/yaoime.png",
+    "is_new": true,
+    "pros": [
+      "Very Large library",
+      "Nice user interface",
+      "Multi language/TL support"
+    ],
+    "cons": [
+      "Yaoi only",
+      "New site"
+    ],
+    "note": "note: Reupload from many websites. Largest yaoi manga collection.",
+    "alt_links": [],
+    "comment_count": 23,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangago",
+    "rank": 9,
+    "name": "Mangago",
+    "url": "https://www.mangago.me/",
+    "domain": "mangago.me",
+    "icon_url": "https://static.everythingmoe.com/icons/mangago.png",
+    "is_new": false,
+    "pros": [
+      "Large library, especially yaoi manga",
+      "Long track record"
+    ],
+    "cons": [
+      "Old user interface"
+    ],
+    "note": "note: Several scanlators directly upload here (especially BL groups). Creating account doesn't need to verify email",
+    "alt_links": [
+      {
+        "label": ".zone",
+        "url": "https://www.mangago.zone/"
+      }
+    ],
+    "comment_count": 50,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "allmanga",
+    "rank": 10,
+    "name": "MKissa Manga",
+    "url": "https://mkissa.to/manga",
+    "domain": "mkissa.to",
+    "icon_url": "https://static.everythingmoe.com/icons/mkissa.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Advanced manga info & filtering",
+      "Tags filtering available",
+      "Music player"
+    ],
+    "cons": [],
+    "note": "note: Formerly known as Allmanga",
+    "alt_links": [],
+    "comment_count": 14,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "chikari",
+    "rank": 11,
+    "name": "chikari.moe",
+    "url": "https://chikari.moe/",
+    "domain": "chikari.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/chikari.png",
+    "is_new": true,
+    "pros": [
+      "Nice interface",
+      "Well organized",
+      "Customized reader",
+      "Medium library"
+    ],
+    "cons": [
+      "New site"
+    ],
+    "note": "note: Related with <a href=\"/s/lightnovelworldorg\">lightnovelworld.org</a>.",
+    "alt_links": [],
+    "comment_count": 31,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "onisaga",
+    "rank": 12,
+    "name": "OniSaga",
+    "url": "https://onisaga.com/",
+    "domain": "onisaga.com",
+    "icon_url": "https://static.everythingmoe.com/icons/onisaga.png",
+    "is_new": false,
+    "pros": [
+      "Nice user interface",
+      "Large library",
+      "Multi language/TL support"
+    ],
+    "cons": [
+      "No comments section"
+    ],
+    "note": "note: Scanlators can directly upload here.",
+    "alt_links": [],
+    "comment_count": 11,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "bookwalker",
+    "rank": 13,
+    "name": "Bookwalker",
+    "url": "https://bookwalker.com/",
+    "domain": "bookwalker.com",
+    "icon_url": "https://static.everythingmoe.com/icons/bookwalker.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "High quality",
+      "Free to read some light novel/manga",
+      "No monthly subscription"
+    ],
+    "cons": [
+      "Per-item based purchase"
+    ],
+    "note": "note: Official store from KADOKAWA. JP website have more content. Manga can be read offline with any reader that supports LCP DRM.",
+    "alt_links": [
+      {
+        "label": "JP ver",
+        "url": "https://bookwalker.jp/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "rakutenkobo",
+    "rank": 14,
+    "name": "Rakuten Kobo",
+    "url": "https://www.kobo.com/en/ebooks/manga",
+    "domain": "kobo.com",
+    "icon_url": "https://static.everythingmoe.com/icons/rakutenkobo.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "High quality",
+      "Large library",
+      "Easier to use compared with Bookwalker",
+      "Monthly subscription is optional"
+    ],
+    "cons": [
+      "Per-item based purchase"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangabuddy",
+    "rank": 15,
+    "name": "MangaK",
+    "url": "https://mangak.io/home",
+    "domain": "mangak.io",
+    "icon_url": "https://static.everythingmoe.com/icons/mangak.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Modern interface",
+      "Decently popular"
+    ],
+    "cons": [
+      "Basic reader features"
+    ],
+    "note": "note: also known as MangaBuddy. This site have many alt domains / brands (currently they are down though)",
+    "alt_links": [
+      {
+        "label": "Comizy",
+        "url": "https://comizy.io/home"
+      },
+      {
+        "label": "old site",
+        "url": "https://mangabuddy.com/home"
+      }
+    ],
+    "comment_count": 24,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "xcomic",
+    "rank": 16,
+    "name": "XComic",
+    "url": "https://xcomic.me/",
+    "domain": "xcomic.me",
+    "icon_url": "https://static.everythingmoe.com/icons/xcomic.png",
+    "is_new": true,
+    "pros": [
+      "Very large library",
+      "Large language selection options",
+      "Multi scan/TL support",
+      "Contain some rare/exclusive content"
+    ],
+    "cons": [
+      "No account features yet"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "comik.to",
+        "url": "https://comik.to/"
+      }
+    ],
+    "comment_count": 45,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "webnex",
+    "rank": 17,
+    "name": "Webnex",
+    "url": "https://webnex.cc/",
+    "domain": "webnex.cc",
+    "icon_url": "https://static.everythingmoe.com/icons/webnex.png",
+    "is_new": true,
+    "pros": [
+      "Nice interface",
+      "Multi scan/TL support",
+      "Medium-large library"
+    ],
+    "cons": [
+      "Relatively new site"
+    ],
+    "note": "note: Images reuploaded from multiple sources. Users also can upload here.",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangapeak",
+    "rank": 18,
+    "name": "MangaTaro",
+    "url": "https://mangataro.org/home",
+    "domain": "mangataro.org",
+    "icon_url": "https://static.everythingmoe.com/icons/mangapeak.png",
+    "is_new": false,
+    "pros": [
+      "Nice interface",
+      "Detailed filtering options",
+      "Multi language selection"
+    ],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": "note: Formerly known as MangaPeak. Allow scanlator direct upload. Some scanlators directly upload here. roliascan is related site but run independently.",
+    "alt_links": [
+      {
+        "label": "roliascan",
+        "url": "https://roliascan.com/home/"
+      }
+    ],
+    "comment_count": 11,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangakatana",
+    "rank": 19,
+    "name": "MangaKatana",
+    "url": "https://mangakatana.com/",
+    "domain": "mangakatana.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangakatana.png",
+    "is_new": false,
+    "pros": [
+      "Medium-large library",
+      "Provides semi batch download"
+    ],
+    "cons": [
+      "Somewhat outdated interface"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangacloud",
+    "rank": 20,
+    "name": "MangaCloud",
+    "url": "https://mangacloud.org/",
+    "domain": "mangacloud.org",
+    "icon_url": "https://static.everythingmoe.com/icons/mangacloud.png",
+    "is_new": false,
+    "pros": [
+      "Decently curated content",
+      "Nice interface"
+    ],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": "note: new website. Decent site features.",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "cubariproxy",
+    "rank": 21,
+    "name": "Cubari Proxy",
+    "url": "https://proxy.cubari.moe/",
+    "domain": "proxy.cubari.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/cubarimoe.png",
+    "is_new": false,
+    "pros": [
+      "Support multiple websites sources",
+      "Bookmark & history local, no account needed",
+      "Very customizable reader"
+    ],
+    "cons": [
+      "Reader open in separate tab",
+      "Content depends on the websites it scrapes",
+      "No comments section"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "cubari",
+        "url": "https://cubari.moe/"
+      }
+    ],
+    "comment_count": 7,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "vyvymanga",
+    "rank": 22,
+    "name": "VyManga",
+    "url": "https://mangavyvy.com/",
+    "domain": "mangavyvy.com",
+    "icon_url": "https://static.everythingmoe.com/icons/vyvymanga.png",
+    "is_new": false,
+    "pros": [
+      "Very large library",
+      "Long track record",
+      "Detailed genres"
+    ],
+    "cons": [
+      "Reader page on different domain",
+      "Low image quality",
+      "A bit old style interface"
+    ],
+    "note": "note: Likely related with MangaOwl.",
+    "alt_links": [
+      {
+        "label": "mangavyvy.com",
+        "url": "https://mangavyvy.com/"
+      },
+      {
+        "label": "mangavyvy.net",
+        "url": "https://mangavyvy.net/"
+      }
+    ],
+    "comment_count": 48,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "likemangaio",
+    "rank": 23,
+    "name": "LikeManga",
+    "url": "https://likemanga.ink/",
+    "domain": "likemanga.ink",
+    "icon_url": "https://static.everythingmoe.com/icons/likemangaio.png",
+    "is_new": false,
+    "pros": [
+      "Medium-large library",
+      "Long track record"
+    ],
+    "cons": [
+      "Basic reader",
+      "A bit old interface",
+      "Add watermark"
+    ],
+    "note": "note: mgread also provide anime mixed in episode labeled as chapter.",
+    "alt_links": [
+      {
+        "label": "anime",
+        "url": "https://mgread.io/genre/anime/"
+      },
+      {
+        "label": "mangayy",
+        "url": "https://mangayy.org/"
+      },
+      {
+        "label": "mgread",
+        "url": "https://mgread.io/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangaplus",
+    "rank": 24,
+    "name": "MANGA Plus",
+    "url": "https://mangaplus.shueisha.co.jp/",
+    "domain": "mangaplus.shueisha.co.jp",
+    "icon_url": "https://static.everythingmoe.com/icons/mangaplus.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Free to read latest chapters",
+      "Simultaneous release with japan"
+    ],
+    "cons": [
+      "Limited library",
+      "Need to pay for other chapters access",
+      "Most features are only on mobile apps"
+    ],
+    "note": "note: This review is for the website, their mobile app is far better. mangamillion is recent temporary project.",
+    "alt_links": [
+      {
+        "label": "mangamillion",
+        "url": "https://mangamillion.shueisha.co.jp/en"
+      },
+      {
+        "label": "iOS",
+        "url": "https://apps.apple.com/app/id1442476536"
+      },
+      {
+        "label": "Android",
+        "url": "https://play.google.com/store/apps/details?id=jp.co.shueisha.mangaplus"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "toonz",
+    "rank": 25,
+    "name": "Toonz",
+    "url": "https://toonz.to/",
+    "domain": "toonz.to",
+    "icon_url": "https://static.everythingmoe.com/icons/toonz.png",
+    "is_new": true,
+    "pros": [
+      "Large library",
+      "Modern interface"
+    ],
+    "cons": [
+      "New site"
+    ],
+    "note": "note: Library likely reupload from many different sources. Similar UI with Atsumaru. Toonx is nsfw version of the site.",
+    "alt_links": [
+      {
+        "label": "Toonx",
+        "url": "https://toonx.to/"
+      }
+    ],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "swarm",
+    "rank": 26,
+    "name": "Swarm",
+    "url": "https://swarm.ws/",
+    "domain": "swarm.ws",
+    "icon_url": "https://static.everythingmoe.com/icons/swarm.png",
+    "is_new": false,
+    "pros": [
+      "Provides multiple websites sources",
+      "Large language selection options",
+      "Multi scan/TL support",
+      "Detailed tags & filtering"
+    ],
+    "cons": [
+      "Sometimes slow / broken"
+    ],
+    "note": "note: This site reupload chapters from various sources.",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangahub",
+    "rank": 27,
+    "name": "MangaHub",
+    "url": "https://mangahub.io/",
+    "domain": "mangahub.io",
+    "icon_url": "https://static.everythingmoe.com/icons/mangahub.png",
+    "is_new": false,
+    "pros": [
+      "Large library"
+    ],
+    "cons": [
+      "Barebone reader features",
+      "Barebone filtering"
+    ],
+    "note": "note: this site have many domains similar to other websites",
+    "alt_links": [
+      {
+        "label": "1manga",
+        "url": "https://1manga.co/"
+      },
+      {
+        "label": "manganel",
+        "url": "https://manganel.me/"
+      },
+      {
+        "label": "mangareader",
+        "url": "https://mangareader.site/"
+      },
+      {
+        "label": "mangahere",
+        "url": "https://mangahere.onl/"
+      },
+      {
+        "label": "onemanga",
+        "url": "https://onemanga.info/"
+      },
+      {
+        "label": "mangaonline",
+        "url": "https://mangaonline.fun/"
+      },
+      {
+        "label": "mangatoday",
+        "url": "https://mangatoday.fun/"
+      },
+      {
+        "label": "mangafox",
+        "url": "https://mangafox.fun/"
+      },
+      {
+        "label": "mangakakalot",
+        "url": "https://mangakakalot.fun/"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "dynastyscans",
+    "rank": 28,
+    "name": "Dynasty Reader",
+    "url": "https://dynasty-scans.com/",
+    "domain": "dynasty-scans.com",
+    "icon_url": "https://static.everythingmoe.com/icons/dynastyscans.png",
+    "is_new": false,
+    "pros": [
+      "Very long track record",
+      "Scanlators hub",
+      "Detailed tags & filtering"
+    ],
+    "cons": [
+      "Old interface",
+      "Basic reader"
+    ],
+    "note": "note: This site contain mostly Yuri, Anthology, 4-koma, doujins, short manga, etc",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "manganato",
+    "rank": 29,
+    "name": "Manganato.gg",
+    "url": "https://www.manganato.gg/",
+    "domain": "manganato.gg",
+    "icon_url": "https://static.everythingmoe.com/icons/mnato.png",
+    "is_new": false,
+    "pros": [
+      "Large library"
+    ],
+    "cons": [
+      "Bad ads",
+      "Low image quality"
+    ],
+    "note": "note: This is not the original <a href=\"/s/originalmanganato\">Manganato</a> (already shutdown). This site run by different people from <a href=\"/s/zinmanga\">Zinmanga</a>, this site also clones comick, bato, and many other sites.",
+    "alt_links": [
+      {
+        "label": "comicklive",
+        "url": "https://comick.live/"
+      },
+      {
+        "label": "comickart",
+        "url": "https://comick.art/"
+      },
+      {
+        "label": "nelomanga",
+        "url": "https://www.nelomanga.net/"
+      },
+      {
+        "label": "mangabats",
+        "url": "https://www.mangabats.com/"
+      },
+      {
+        "label": "xbato",
+        "url": "https://xbato.co.uk/home"
+      },
+      {
+        "label": "clanmanhwa.com",
+        "url": "https://www.clanmanhwa.com/"
+      },
+      {
+        "label": "mangakakalove",
+        "url": "https://www.mangakakalove.com/"
+      },
+      {
+        "label": "likemangacouk",
+        "url": "https://www.likemanga.co.uk"
+      },
+      {
+        "label": "comickz",
+        "url": "https://comickz.co.uk/home"
+      },
+      {
+        "label": "mangabuddy1.co.uk",
+        "url": "https://mangabuddy1.co.uk/home"
+      },
+      {
+        "label": "SaiyanManga",
+        "url": "https://saiyanmanga.com/"
+      }
+    ],
+    "comment_count": 16,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "comico",
+    "rank": 30,
+    "name": "comico.moe",
+    "url": "https://comico.moe/",
+    "domain": "comico.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/comico.png",
+    "is_new": false,
+    "pros": [
+      "Nice interface",
+      "Detailed filtering options",
+      "Multi language selection"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes"
+    ],
+    "note": "note: Scrap multiple websites. Also allow user uploads.",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangastash",
+    "rank": 31,
+    "name": "Mangastash",
+    "url": "https://mangastash.org/",
+    "domain": "mangastash.org",
+    "icon_url": "https://static.everythingmoe.com/icons/mangastash.png",
+    "is_new": true,
+    "pros": [
+      "Medium-large library"
+    ],
+    "cons": [
+      "Basic reader features",
+      "New site"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "coolmic",
+    "rank": 32,
+    "name": "Coolmic",
+    "url": "https://coolmic.me/",
+    "domain": "coolmic.me",
+    "icon_url": "https://static.everythingmoe.com/icons/coolmic.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Medium library",
+      "Free to some manga / chapters"
+    ],
+    "cons": [
+      "Need to pay / subscribe to unlock other chapters"
+    ],
+    "note": "note: Also have a lot of hentai manga, doujinshi, and some anime. This site is western branch of ComicFesta/AnimeFesta.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "azuki",
+    "rank": 33,
+    "name": "Omoi",
+    "url": "https://www.omoi.com/",
+    "domain": "omoi.com",
+    "icon_url": "https://static.everythingmoe.com/icons/omoi.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Free to some manga / chapters"
+    ],
+    "cons": [
+      "Limited library",
+      "Need to pay / subscribe for other chapters access"
+    ],
+    "note": "note: Formerly known as Azuki",
+    "alt_links": [
+      {
+        "label": "iOS",
+        "url": "https://apps.apple.com/us/app/azuki-your-digital-manga-cafe/id1545075904"
+      },
+      {
+        "label": "Android",
+        "url": "https://play.google.com/store/apps/details?id=co.azuki.app"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "zinmanga",
+    "rank": 34,
+    "name": "Zinmanga",
+    "url": "https://www.zinmanga.net/",
+    "domain": "zinmanga.net",
+    "icon_url": "https://static.everythingmoe.com/icons/zinmanga.png",
+    "is_new": false,
+    "pros": [
+      "Large library"
+    ],
+    "cons": [
+      "Basic reader",
+      "Confusing brand name"
+    ],
+    "note": "note: This site also related with manganato & comick clones. It also use other websites brand.",
+    "alt_links": [
+      {
+        "label": "zazamanga",
+        "url": "https://www.zazamanga.com/"
+      },
+      {
+        "label": "likemangavip",
+        "url": "https://www.likemanga.vip/"
+      },
+      {
+        "label": "manhwaclan.co.uk",
+        "url": "https://www.manhwaclan.co.uk/home"
+      },
+      {
+        "label": "kunmanga.co.uk",
+        "url": "https://www.kunmanga.co.uk/home"
+      },
+      {
+        "label": "harimanga.vip",
+        "url": "https://www.harimanga.vip/"
+      },
+      {
+        "label": "harimanga.co.uk",
+        "url": "https://www.harimanga.co.uk/home"
+      },
+      {
+        "label": "bato1.com",
+        "url": "https://bato1.com/"
+      },
+      {
+        "label": "manganami.com",
+        "url": "https://manganami.com/"
+      },
+      {
+        "label": "natumanga",
+        "url": "https://www.natumanga.com/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "fanfox",
+    "rank": 35,
+    "name": "Mangafox",
+    "url": "https://fanfox.net/",
+    "domain": "fanfox.net",
+    "icon_url": "https://static.everythingmoe.com/icons/fanfox.png",
+    "is_new": false,
+    "pros": [
+      "Medium-Large library"
+    ],
+    "cons": [
+      "Barebone reader features",
+      "Desktop ver can't change reader viewing mode"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Mobile ver",
+        "url": "https://m.fanfox.net"
+      },
+      {
+        "label": ".la",
+        "url": "https://mangafox.la/"
+      },
+      {
+        "label": "mangahere",
+        "url": "https://www.mangahere.cc/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mfreak",
+    "rank": 36,
+    "name": "MangaFreak",
+    "url": "https://mangafreak.me/",
+    "domain": "mangafreak.me",
+    "icon_url": "https://static.everythingmoe.com/icons/mfreak.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Medium library"
+    ],
+    "cons": [
+      "Old interface",
+      "No comments"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "reimanga",
+    "rank": 37,
+    "name": "ReiManga",
+    "url": "https://reimanga.net/",
+    "domain": "reimanga.net",
+    "icon_url": "https://static.everythingmoe.com/icons/reimanga.png",
+    "is_new": false,
+    "pros": [
+      "Large library"
+    ],
+    "cons": [],
+    "note": "note: Library curated by site admin.",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangade",
+    "rank": 38,
+    "name": "MangaDE",
+    "url": "https://mangade.io/",
+    "domain": "mangade.io",
+    "icon_url": "https://static.everythingmoe.com/icons/mangade.png",
+    "is_new": false,
+    "pros": [
+      "Medium library",
+      "Non-generic website"
+    ],
+    "cons": [
+      "Relatively short track record"
+    ],
+    "note": "note: Images reuploaded from multiple sources",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "komix",
+    "rank": 39,
+    "name": "Komix",
+    "url": "https://komix.to/",
+    "domain": "komix.to",
+    "icon_url": "https://static.everythingmoe.com/icons/komix.png",
+    "is_new": true,
+    "pros": [
+      "Nice interface"
+    ],
+    "cons": [
+      "New site",
+      "Medium library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangatown",
+    "rank": 40,
+    "name": "MangaTown",
+    "url": "https://mangatown.com/",
+    "domain": "mangatown.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangatown.png",
+    "is_new": false,
+    "pros": [
+      "Very long track record",
+      "Medium library"
+    ],
+    "cons": [
+      "Old interface"
+    ],
+    "note": "note: Likely related with MangaFox / MangaZone",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangahome",
+    "rank": 41,
+    "name": "MangaHome",
+    "url": "https://www.mangahome.com/",
+    "domain": "mangahome.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangahome.png",
+    "is_new": false,
+    "pros": [
+      "Very long track record",
+      "Medium library",
+      "Specialized on Shoujo / Yaoi manga."
+    ],
+    "cons": [
+      "Old interface"
+    ],
+    "note": "note: Same with MangaTown, but specialized content.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "taadd",
+    "rank": 42,
+    "name": "NiAdd",
+    "url": "https://www.niadd.com/",
+    "domain": "niadd.com",
+    "icon_url": "https://static.everythingmoe.com/icons/ninemanga.png",
+    "is_new": false,
+    "pros": [
+      "Very long track record",
+      "Large library"
+    ],
+    "cons": [
+      "Old interface",
+      "Basic reader",
+      "Sometimes broken"
+    ],
+    "note": "note: This site affilated with novelcool.com. Also known as Taadd.",
+    "alt_links": [
+      {
+        "label": "ninemanga",
+        "url": "https://www.ninemanga.com/"
+      }
+    ],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "demonicscans",
+    "rank": 43,
+    "name": "Manga Demon",
+    "url": "https://demonicscans.org/",
+    "domain": "demonicscans.org",
+    "icon_url": "https://static.everythingmoe.com/icons/demonicscans.png",
+    "is_new": false,
+    "pros": [
+      "Medium library"
+    ],
+    "cons": [],
+    "note": "note: Scanlator site, but also aggregate other manga. Also known as Demonic Scans",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "ninekon",
+    "rank": 44,
+    "name": "Ninekon",
+    "url": "https://app.ninekon.com/",
+    "domain": "app.ninekon.com",
+    "icon_url": "https://static.everythingmoe.com/icons/ninekon.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Mirror a lot of other sites",
+      "Mobile optimized"
+    ],
+    "cons": [
+      "Mobile interface only",
+      "Bad ads"
+    ],
+    "note": "note: This sites mix NSFW & SFW contents.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "manhuaplus",
+    "rank": 45,
+    "name": "ManhuaPlus",
+    "url": "https://manhuaplus.top/",
+    "domain": "manhuaplus.top",
+    "icon_url": "https://static.everythingmoe.com/icons/manhuaplus.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: Specialized on manhua content.",
+    "alt_links": [
+      {
+        "label": ".com",
+        "url": "https://manhuaplus.com/"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangapill",
+    "rank": 46,
+    "name": "Mangapill",
+    "url": "https://mangapill.com/",
+    "domain": "mangapill.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangapill.png",
+    "is_new": false,
+    "pros": [
+      "Simple & reliable reader"
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": "note: otakuoasis is unrelated site that proxy mangapill images",
+    "alt_links": [
+      {
+        "label": "otakuoasis",
+        "url": "https://otakuoasis.online/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangakawaii",
+    "rank": 47,
+    "name": "Mangakawaii",
+    "url": "https://www.mangakawaii.fr/",
+    "domain": "mangakawaii.fr",
+    "icon_url": "https://static.everythingmoe.com/icons/mangakawaii.png",
+    "is_new": false,
+    "pros": [
+      "Scanlators hub",
+      "Large library"
+    ],
+    "cons": [
+      "Geo block some countries"
+    ],
+    "note": "note: Mostly french scanlators, although english also exist.",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "oriyami",
+    "rank": 48,
+    "name": "OriYami",
+    "url": "https://oriyami.com/",
+    "domain": "oriyami.com",
+    "icon_url": "https://static.everythingmoe.com/icons/oriyami.png",
+    "is_new": false,
+    "pros": [
+      "Large library"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangageko",
+    "rank": 49,
+    "name": "mangageko",
+    "url": "https://www.mgeko.cc/",
+    "domain": "mgeko.cc",
+    "icon_url": "https://static.everythingmoe.com/icons/mangageko.png",
+    "is_new": false,
+    "pros": [
+      "Medium-small library",
+      "Simple website"
+    ],
+    "cons": [
+      "Barebone reader features",
+      "Basic info & filtering",
+      "Overlay ads"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "mangamob",
+        "url": "https://mangamob.com/"
+      }
+    ],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "linkmanga",
+    "rank": 50,
+    "name": "Mangalink",
+    "url": "https://linkmanga.com/",
+    "domain": "linkmanga.com",
+    "icon_url": "https://static.everythingmoe.com/icons/linkmanga.png",
+    "is_new": false,
+    "pros": [
+      "Large library"
+    ],
+    "cons": [
+      "Barebone features & interface"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangadex",
+    "rank": 51,
+    "name": "MangaDex",
+    "url": "https://mangadex.org/",
+    "domain": "mangadex.org",
+    "icon_url": "https://static.everythingmoe.com/icons/mangad.png",
+    "is_new": false,
+    "pros": [
+      "Multi language selection",
+      "Nice interface",
+      "Link to official sources",
+      "Great image quality"
+    ],
+    "cons": [
+      "Remove manga deemed inappropriate",
+      "Remove non-permitted licensed translations (Massive chunk of library removed)",
+      "Medium library",
+      "Lock features and contents behind login"
+    ],
+    "note": "note: Many scanlators used to upload here, but it is less now.",
+    "alt_links": [
+      {
+        "label": "Site rules",
+        "url": "https://mangadex.org/rules"
+      }
+    ],
+    "comment_count": 52,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "godacomic",
+    "rank": 52,
+    "name": "GodaComic",
+    "url": "https://manhuascans.org/",
+    "domain": "manhuascans.org",
+    "icon_url": "https://static.everythingmoe.com/icons/manhuascansorg.png",
+    "is_new": false,
+    "pros": [
+      "Medium library",
+      "Have official rips"
+    ],
+    "cons": [
+      "Basic reader features"
+    ],
+    "note": "note: Might be related with Baozi Manhua",
+    "alt_links": [
+      {
+        "label": "godamh",
+        "url": "https://godamh.org/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "jpbookstore",
+    "rank": 53,
+    "name": "JP Book Store",
+    "url": "https://jpbookstore.com/collections/light-novel",
+    "domain": "jpbookstore.com",
+    "icon_url": "https://static.everythingmoe.com/icons/jpbookstore.png",
+    "is_new": false,
+    "pros": [
+      "Official store",
+      "Sell physical Manga volumes & Set boxes",
+      "Shipping to a lot of countries"
+    ],
+    "cons": [
+      "No online reading"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Sets",
+        "url": "https://jpbookstore.com/collections/manga-set-all-volumes-set/1-genre_manga-set"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kmanga",
+    "rank": 54,
+    "name": "K MANGA",
+    "url": "https://kmanga.kodansha.com/",
+    "domain": "kmanga.kodansha.com",
+    "icon_url": "https://static.everythingmoe.com/icons/kmanga.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Free to some manga / chapters",
+      "Good for reading currently publishing manga."
+    ],
+    "cons": [
+      "Need to pay for other chapters",
+      "Some features locked behind login/app"
+    ],
+    "note": "note: Official website manga from Kodansha, free to read some chapters, and if u read on app android, u can get tiket pass to read other chapters.",
+    "alt_links": [
+      {
+        "label": "Android",
+        "url": "https://play.google.com/store/apps/details?id=com.kodansha.kmanga"
+      },
+      {
+        "label": "iOS",
+        "url": "https://apps.apple.com/us/app/id1637040002"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "pixivcomic",
+    "rank": 55,
+    "name": "Pixiv Comics",
+    "url": "https://comic.pixiv.net/",
+    "domain": "comic.pixiv.net",
+    "icon_url": "https://static.everythingmoe.com/icons/pixivcomic.png",
+    "is_new": false,
+    "pros": [
+      "Provides raw Manga",
+      "Native platform for authors"
+    ],
+    "cons": [
+      "Limited to manga that published in Pixiv"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "inkr",
+    "rank": 56,
+    "name": "INKR",
+    "url": "https://comics.inkr.com/",
+    "domain": "comics.inkr.com",
+    "icon_url": "https://static.everythingmoe.com/icons/inkr.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Free chapters sample"
+    ],
+    "cons": [
+      "Need to pay for each chapters (coin system)"
+    ],
+    "note": "note: Formerly MangaRock",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "justmanga",
+    "rank": 57,
+    "name": "JustManga",
+    "url": "https://justmanga.cc/",
+    "domain": "justmanga.cc",
+    "icon_url": "https://static.everythingmoe.com/icons/justanime.png",
+    "is_new": false,
+    "pros": [
+      "Decent interface",
+      "Multi language selection"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "New site"
+    ],
+    "note": "note: Scrap multiple websites. Same as <a href=\"/s/justanime\">JustAnime</a>",
+    "alt_links": [
+      {
+        "label": "app",
+        "url": "https://projectjust.xyz/xangetsu"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangascroll",
+    "rank": 58,
+    "name": "MangaScroll",
+    "url": "https://mangascroll.app/",
+    "domain": "mangascroll.app",
+    "icon_url": "https://static.everythingmoe.com/icons/default.png",
+    "is_new": false,
+    "pros": [
+      "Text to speech & autoscroll support",
+      "Multi language selection"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "Very new site"
+    ],
+    "note": "note: Mirror content from mangadex, mangaread, mangadistrict, and other sites",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "yaoiscan",
+    "rank": 59,
+    "name": "Yaoiscan",
+    "url": "https://yaoiscan.com/",
+    "domain": "yaoiscan.com",
+    "icon_url": "https://static.everythingmoe.com/icons/yaoiscan.png",
+    "is_new": false,
+    "pros": [
+      "Focus mostly on Yaoi manga",
+      "Medium library for this genre"
+    ],
+    "cons": [
+      "Basic reader features"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "dreammanga",
+    "rank": 60,
+    "name": "MangaBay",
+    "url": "https://manga-bay.biz/",
+    "domain": "manga-bay.biz",
+    "icon_url": "https://static.everythingmoe.com/icons/dreammanga.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Decent interface",
+      "Mirror mangabuddy"
+    ],
+    "cons": [
+      "Medium-short track record",
+      "Login required"
+    ],
+    "note": "note: Login not required on Dream-Manga.",
+    "alt_links": [
+      {
+        "label": "Dream-Manga",
+        "url": "https://dream-manga.com/"
+      },
+      {
+        "label": "novelkin",
+        "url": "https://novelkin.com/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "manhwanex",
+    "rank": 61,
+    "name": "Manhwanex",
+    "url": "https://manhwanex.com/",
+    "domain": "manhwanex.com",
+    "icon_url": "https://static.everythingmoe.com/icons/manhwanex.png",
+    "is_new": false,
+    "pros": [
+      "Specialized on manhua"
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "rawotaku",
+    "rank": 62,
+    "name": "RawOtaku",
+    "url": "https://rawotaku.com/",
+    "domain": "rawotaku.com",
+    "icon_url": "https://static.everythingmoe.com/icons/rawotaku.png",
+    "is_new": false,
+    "pros": [
+      "Provides raw Manga"
+    ],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "jmanga",
+        "url": "https://jmanga.org/"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "klto9",
+    "rank": 63,
+    "name": "KT9",
+    "url": "https://klto9.com/",
+    "domain": "klto9.com",
+    "icon_url": "https://static.everythingmoe.com/icons/klto9.png",
+    "is_new": false,
+    "pros": [
+      "Provides raw Manga"
+    ],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "JF",
+        "url": "https://jestful.net/"
+      },
+      {
+        "label": "mn4u",
+        "url": "https://mn4u.net/"
+      },
+      {
+        "label": "klz9",
+        "url": "https://klz9.com/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hachiraw",
+    "rank": 64,
+    "name": "Hachiraw",
+    "url": "https://hachiraw.win/",
+    "domain": "hachiraw.win",
+    "icon_url": "https://static.everythingmoe.com/icons/hachiraw.png",
+    "is_new": false,
+    "pros": [
+      "Provides raw Manga"
+    ],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangaraw4u",
+    "rank": 65,
+    "name": "MangaRaw4u",
+    "url": "https://mangaraw4u.com/",
+    "domain": "mangaraw4u.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangaraw4u.png",
+    "is_new": false,
+    "pros": [
+      "Provides both offical rips & raws.",
+      "Decent UI"
+    ],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "nicomanga",
+    "rank": 66,
+    "name": "Nicomanga",
+    "url": "https://nicomanga.com/",
+    "domain": "nicomanga.com",
+    "icon_url": "https://static.everythingmoe.com/icons/nicomanga.png",
+    "is_new": false,
+    "pros": [
+      "Provides raw Manga"
+    ],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "rawinu",
+        "url": "https://rawinu.com/"
+      },
+      {
+        "label": "mangagun",
+        "url": "https://mangagun.net/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "rawuwu",
+    "rank": 67,
+    "name": "Rawdevart",
+    "url": "https://rawdevart.art/",
+    "domain": "rawdevart.art",
+    "icon_url": "https://static.everythingmoe.com/icons/rawdevart.png",
+    "is_new": false,
+    "pros": [
+      "Provides raw Manga"
+    ],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": "note: Also known as RawUwU.",
+    "alt_links": [
+      {
+        "label": "RawUwU",
+        "url": "https://rawuwu.net/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "rawsakura",
+    "rank": 68,
+    "name": "RawSakura",
+    "url": "https://rawsakura.org/",
+    "domain": "rawsakura.org",
+    "icon_url": "https://static.everythingmoe.com/icons/rawsakura.png",
+    "is_new": false,
+    "pros": [
+      "Provides raw Manga"
+    ],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "nihonkuni",
+    "rank": 69,
+    "name": "NihonKuni",
+    "url": "https://nihonkuni.com/",
+    "domain": "nihonkuni.com",
+    "icon_url": "https://static.everythingmoe.com/icons/nihonkuni.png",
+    "is_new": false,
+    "pros": [
+      "Provides raw Manga"
+    ],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangaraw",
+    "rank": 70,
+    "name": "Raw Manga",
+    "url": "https://mangaraw.org/",
+    "domain": "mangaraw.org",
+    "icon_url": "https://static.everythingmoe.com/icons/mangaraw.png",
+    "is_new": false,
+    "pros": [
+      "Provides both offical rips & raws."
+    ],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "rawkuma",
+    "rank": 71,
+    "name": "Rawkuma",
+    "url": "https://rawkuma.net/",
+    "domain": "rawkuma.net",
+    "icon_url": "https://static.everythingmoe.com/icons/rawkuma.png",
+    "is_new": false,
+    "pros": [
+      "Provides both offical rips & raws."
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "old site",
+        "url": "https://old.rawkuma.net/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangarawbest",
+    "rank": 72,
+    "name": "漫画 raw",
+    "url": "https://mangaraw.best/",
+    "domain": "mangaraw.best",
+    "icon_url": "https://static.everythingmoe.com/icons/mangarawbest.png",
+    "is_new": false,
+    "pros": [
+      "Provides both offical rips & raws."
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": "note: KLManga is different site but have similar branding.",
+    "alt_links": [
+      {
+        "label": "KLManga",
+        "url": "https://klmanga.talk/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "welomaraw",
+    "rank": 73,
+    "name": "WeLoMa",
+    "url": "https://weloma.art/",
+    "domain": "weloma.art",
+    "icon_url": "https://static.everythingmoe.com/icons/default.png",
+    "is_new": false,
+    "pros": [
+      "Provides both offical rips & raws."
+    ],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "spoilerplus",
+    "rank": 74,
+    "name": "Spoilerplus",
+    "url": "https://spoilerplus.tv/",
+    "domain": "spoilerplus.tv",
+    "icon_url": "https://static.everythingmoe.com/icons/spoilerplus.png",
+    "is_new": false,
+    "pros": [
+      "Provides both offical rips & raws."
+    ],
+    "cons": [
+      "Geo block USA"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "rawlazy",
+    "rank": 75,
+    "name": "RawLazy",
+    "url": "https://rawlazy.io/",
+    "domain": "rawlazy.io",
+    "icon_url": "https://static.everythingmoe.com/icons/rawlazy.png",
+    "is_new": false,
+    "pros": [
+      "Provides both offical rips & raws.",
+      "Medium library"
+    ],
+    "cons": [
+      "Bad UI"
+    ],
+    "note": "note: This site associated with DL-raw ddl site",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "raw1001",
+    "rank": 76,
+    "name": "raw1001",
+    "url": "https://raw1001.net/",
+    "domain": "raw1001.net",
+    "icon_url": "https://static.everythingmoe.com/icons/raw1001.png",
+    "is_new": false,
+    "pros": [
+      "Provides both offical rips & raws."
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "mangakoma",
+        "url": "https://mangakoma.net/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "baozimhorg",
+    "rank": 77,
+    "name": "Baozi Manhua",
+    "url": "https://baozimh.org/",
+    "domain": "baozimh.org",
+    "icon_url": "https://static.everythingmoe.com/icons/baozimhorg.png",
+    "is_new": false,
+    "pros": [
+      "Provides raw Manhua"
+    ],
+    "cons": [
+      "Untranslated Manhua (RAW)"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Domain Index",
+        "url": "https://nav.telltome.net/"
+      },
+      {
+        "label": "godamh",
+        "url": "https://godamh.com"
+      },
+      {
+        "label": "bzmh",
+        "url": "https://bzmh.org/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "twmanga",
+    "rank": 78,
+    "name": "Twmanga",
+    "url": "https://www.twbzmg.com/",
+    "domain": "twbzmg.com",
+    "icon_url": "https://static.everythingmoe.com/icons/baozimhorg.png",
+    "is_new": false,
+    "pros": [
+      "Provides raw Manhua"
+    ],
+    "cons": [
+      "Untranslated Manhua (RAW)",
+      "Also mixed with chinese translated manga"
+    ],
+    "note": "note: Unrelated with Baozi Manhua. Latest chapter require using app.",
+    "alt_links": [
+      {
+        "label": ".com",
+        "url": "https://www.baozimh.com/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "senmanga",
+    "rank": 79,
+    "name": "SenManga",
+    "url": "https://raw.senmanga.com/",
+    "domain": "raw.senmanga.com",
+    "icon_url": "https://static.everythingmoe.com/icons/senmanga.png",
+    "is_new": false,
+    "pros": [
+      "Provides both offical rips & raws."
+    ],
+    "cons": [
+      "Sometimes image is broken",
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "rawfree",
+    "rank": 80,
+    "name": "RawFree",
+    "url": "https://rawfree.me/",
+    "domain": "rawfree.me",
+    "icon_url": "https://static.everythingmoe.com/icons/rawfree.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: This site likely associated with RawLazy and DL-raw ddl site",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangaplaza",
+    "rank": 81,
+    "name": "MangaPlaza",
+    "url": "https://mangaplaza.com/",
+    "domain": "mangaplaza.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangaplaza.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Some chapters are free",
+      "Medium library"
+    ],
+    "cons": [
+      "Need to pay for each chapters (expensive)"
+    ],
+    "note": "note: There is subscription but didn't unlock all manga/chapters",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangamirai",
+    "rank": 82,
+    "name": "Manga Mirai",
+    "url": "https://mangamirai.com/",
+    "domain": "mangamirai.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangamirai.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Some chapters are free"
+    ],
+    "cons": [
+      "Small library",
+      "Need to pay for each volume"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangamikan",
+    "rank": 83,
+    "name": "MangaMikan",
+    "url": "https://mangamikan.com/",
+    "domain": "mangamikan.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangamikan.png",
+    "is_new": false,
+    "pros": [
+      "Decent features (not generic site)"
+    ],
+    "cons": [
+      "Very small library",
+      "Short track record"
+    ],
+    "note": "note: Related with MangaBerri",
+    "alt_links": [
+      {
+        "label": "manhwa",
+        "url": "https://readmanhwas.com/manga"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangaberri",
+    "rank": 84,
+    "name": "MangaBerri",
+    "url": "https://mangaberri.com/home.php",
+    "domain": "mangaberri.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangaberri.png",
+    "is_new": false,
+    "pros": [
+      "Focus mostly on trending / popular manga"
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": "note: Related with MangaCherri, also Berripix is nsfw version.",
+    "alt_links": [
+      {
+        "label": "mangalegend",
+        "url": "https://mangalegend.com/"
+      },
+      {
+        "label": "BerriPix",
+        "url": "https://berripix.com/home.php"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangacherri",
+    "rank": 85,
+    "name": "MangaCherri",
+    "url": "https://mangacherri.com/home.php",
+    "domain": "mangacherri.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangacherri.png",
+    "is_new": false,
+    "pros": [
+      "Focus mostly on romance manga"
+    ],
+    "cons": [
+      "Sometimes slow to load",
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "dankemoe",
+    "rank": 86,
+    "name": "Danke fürs Lesen",
+    "url": "https://danke.moe/",
+    "domain": "danke.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/dankemoe.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: no review yet",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hachirumi",
+    "rank": 87,
+    "name": "Hachirumi",
+    "url": "https://hachirumi.com/",
+    "domain": "hachirumi.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hachirumi.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: no review yet",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "silentquill",
+    "rank": 88,
+    "name": "KDT Scans",
+    "url": "https://silentquill.net/",
+    "domain": "silentquill.net",
+    "icon_url": "https://static.everythingmoe.com/icons/silentquill.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: no review yet",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangasushi",
+    "rank": 89,
+    "name": "Mangasushi",
+    "url": "https://mangasushi.org/",
+    "domain": "mangasushi.org",
+    "icon_url": "https://static.everythingmoe.com/icons/mangasushi.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: no review yet",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "manhuabuddy",
+    "rank": 90,
+    "name": "ManhuaBuddy",
+    "url": "https://manhuabuddy.com/",
+    "domain": "manhuabuddy.com",
+    "icon_url": "https://static.everythingmoe.com/icons/manhuabuddy.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": "note: Unrelated with MangaBuddy.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "readmangacc",
+    "rank": 91,
+    "name": "ReadManga",
+    "url": "https://readmanga.cc/",
+    "domain": "readmanga.cc",
+    "icon_url": "https://static.everythingmoe.com/icons/readmangacc.png",
+    "is_new": false,
+    "pros": [
+      "Simple interface"
+    ],
+    "cons": [
+      "Small library",
+      "Basic reader"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "lilymanga",
+    "rank": 92,
+    "name": "Lilymanga",
+    "url": "https://lilymanga.net/",
+    "domain": "lilymanga.net",
+    "icon_url": "https://static.everythingmoe.com/icons/lilymanga.png",
+    "is_new": false,
+    "pros": [
+      "Focus mostly on GL manga"
+    ],
+    "cons": [
+      "Small library",
+      "Very basic reader"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangadoom",
+    "rank": 93,
+    "name": "MangaDoom",
+    "url": "https://manga-doom.com/",
+    "domain": "manga-doom.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangadoom.png",
+    "is_new": false,
+    "pros": [
+      "Medium-large library"
+    ],
+    "cons": [
+      "Not updated anymore",
+      "Several sections are broken"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangareadorg",
+    "rank": 94,
+    "name": "MangaRead",
+    "url": "https://mangaread.org/",
+    "domain": "mangaread.org",
+    "icon_url": "https://static.everythingmoe.com/icons/mangareadorg.png",
+    "is_new": false,
+    "pros": [
+      "Decently popular"
+    ],
+    "cons": [
+      "Small library",
+      "Basic reader"
+    ],
+    "note": "note: manganow & mangaxo is unrelated sites that hotlink mangaread images",
+    "alt_links": [
+      {
+        "label": "manganow",
+        "url": "https://manganow.to/home"
+      },
+      {
+        "label": "mangaxo",
+        "url": "https://mangaxo.com/home"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "aquamanga",
+    "rank": 95,
+    "name": "Aqua manga",
+    "url": "https://aquareader.org/",
+    "domain": "aquareader.org",
+    "icon_url": "https://static.everythingmoe.com/icons/aquamanga.png",
+    "is_new": false,
+    "pros": [
+      "Decently popular"
+    ],
+    "cons": [
+      "Relatively small library",
+      "Mostly manhua only",
+      "Basic reader"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "todaymanga",
+    "rank": 96,
+    "name": "Todaymanga",
+    "url": "https://todaymanga.com/",
+    "domain": "todaymanga.com",
+    "icon_url": "https://static.everythingmoe.com/icons/todaymanga.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Aggregate from other sites"
+    ],
+    "cons": [
+      "Very basic reader",
+      "Often broken"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangahotto",
+    "rank": 97,
+    "name": "Manhua Hot",
+    "url": "https://manhuahot.com/",
+    "domain": "manhuahot.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangahotto.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [
+      "Small library",
+      "No comments section"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "novel",
+        "url": "https://danmeinovel.com/"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]

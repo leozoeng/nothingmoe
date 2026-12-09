@@ -1,0 +1,28 @@
+[
+  {
+    "external_id": "6614273288",
+    "site_slug": "anibrain",
+    "parent_id": "6611029978",
+    "username": "disqus_IMMVSnvkOI",
+    "avatar_url": null,
+    "message": "<p>I’m bummed. I was hoping they would launch that “create your story” thing. It was at the bottom of the website for the longest time.</p>",
+    "votes": 0,
+    "created_at": "2024-12-19T15:35:53.000Z",
+    "first_seen_at": "2026-12-09T00:31:26.547Z",
+    "last_seen_at": "2026-12-09T00:31:26.547Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "6611029978",
+    "site_slug": "anibrain",
+    "parent_id": null,
+    "username": "disqus_BY0hQbas8J",
+    "avatar_url": "VTO9N3P84G",
+    "message": "<p>This got shut down. Any alternatives?</p>",
+    "votes": 1,
+    "created_at": "2024-12-14T00:17:53.000Z",
+    "first_seen_at": "2026-12-09T00:31:26.547Z",
+    "last_seen_at": "2026-12-09T00:31:26.547Z",
+    "deleted_upstream": false
+  }
+]

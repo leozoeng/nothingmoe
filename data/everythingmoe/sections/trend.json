@@ -1,0 +1,163 @@
+[
+  {
+    "slug": "animestats",
+    "rank": 1,
+    "name": "Anime Stats",
+    "url": "https://anime-stats.net/anime/current-anime/charts",
+    "domain": "anime-stats.net",
+    "icon_url": "https://static.everythingmoe.com/icons/animestats.png",
+    "is_new": false,
+    "pros": [
+      "Display anime stats graph/data over time",
+      "Track rating, watching, dropped, popularity, etc",
+      "Track multiple tracker sites (MAL, AL, Kitsu)"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kuroiruviews",
+    "rank": 2,
+    "name": "Kuroiru Anime Views",
+    "url": "https://kuroiru-stats.pages.dev/",
+    "domain": "kuroiru-stats.pages.dev",
+    "icon_url": "https://static.everythingmoe.com/icons/kuroiru.png",
+    "is_new": false,
+    "pros": [
+      "Display anime stats graph/data over time",
+      "Anime, season, genres, studio trend comparison",
+      "Daily views data"
+    ],
+    "cons": [
+      "Limited data from Kuroiru"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animekarmalist",
+    "rank": 3,
+    "name": "AnimeKarmaList",
+    "url": "https://animekarmalist.com/",
+    "domain": "animekarmalist.com",
+    "icon_url": "https://static.everythingmoe.com/icons/animekarmalist.png",
+    "is_new": false,
+    "pros": [
+      "Rank anime based on r/anime discussion statistics",
+      "Can filter by genres, studio, and time",
+      "Compare graph with other anime",
+      "Provides various useful links"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anitrendz",
+    "rank": 4,
+    "name": "Anime Trending",
+    "url": "https://anitrendz.com/",
+    "domain": "anitrendz.com",
+    "icon_url": "https://static.everythingmoe.com/icons/anitrendz.png",
+    "is_new": false,
+    "pros": [
+      "Host polls for each season's best anime, characters, ships, soundtracks, etc."
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "polls",
+        "url": "https://anitrendz.com/polls"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animecorner",
+    "rank": 5,
+    "name": "AnimeCorner",
+    "url": "https://animecorner.me/",
+    "domain": "animecorner.me",
+    "icon_url": "https://static.everythingmoe.com/icons/animecorner.png",
+    "is_new": false,
+    "pros": [
+      "Same as Anitrendz, it host polls for best anime, VA, soundtracks, etc."
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "polls",
+        "url": "https://polls.animecorner.me/"
+      },
+      {
+        "label": "weekly ranks",
+        "url": "https://animecorner.me/category/anime-corner/rankings/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangatumeo",
+    "rank": 6,
+    "name": "Manga Plus Top 40",
+    "url": "https://manga.tumeo.space/",
+    "domain": "manga.tumeo.space",
+    "icon_url": "https://static.everythingmoe.com/icons/mangatumeo.png",
+    "is_new": false,
+    "pros": [
+      "Historical graph of Manga Plus top 40 ranking"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangacodex",
+    "rank": 7,
+    "name": "MangaCodex",
+    "url": "https://mangacodex.com/monthly_analysis.php",
+    "domain": "mangacodex.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangacodex.png",
+    "is_new": false,
+    "pros": [
+      "Detailed manga industry statistics (including individual manga)",
+      "Taken into account all manga publishers"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "jajanken",
+    "rank": 8,
+    "name": "Jajanken",
+    "url": "https://www.jajanken.net/en/",
+    "domain": "jajanken.net",
+    "icon_url": "https://static.everythingmoe.com/icons/jajanken.png",
+    "is_new": false,
+    "pros": [
+      "Weekly Shonen Jump ranking",
+      "Also have historical data"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]

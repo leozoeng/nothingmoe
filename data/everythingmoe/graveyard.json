@@ -1,0 +1,4939 @@
+[
+  {
+    "slug": "AniWave",
+    "rank": 1,
+    "name": "AniWave",
+    "url": "https://aniwave.live/",
+    "domain": "aniwave.live",
+    "icon_url": "https://static.everythingmoe.com/icons/aniwave.png",
+    "is_new": false,
+    "pros": [
+      "Largest anime library",
+      "Old series in good quality",
+      "Both hard & soft subtitles supported",
+      "Long track record",
+      "Reliable stream server"
+    ],
+    "cons": [
+      "Sometimes have technical issues",
+      "Bad ads"
+    ],
+    "note": "note: Formerly known as 9Anime, it has rebranded without any other changes.",
+    "alt_links": [
+      {
+        "label": ".to",
+        "url": "https://aniwave.to/home"
+      },
+      {
+        "label": "lite",
+        "url": "https://lite.aniwave.to/home"
+      },
+      {
+        "label": "aniwavetv",
+        "url": "https://aniwavetv.to/home"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animekai",
+    "rank": 2,
+    "name": "AnimeKai",
+    "url": "https://animekai.to/home",
+    "domain": "animekai.to",
+    "icon_url": "https://static.everythingmoe.com/icons/animekai.png",
+    "is_new": false,
+    "pros": [
+      "Largest anime library",
+      "Modern site design",
+      "Old series in good quality",
+      "Both hard & soft subtitles supported"
+    ],
+    "cons": [
+      "Sometimes server overloaded",
+      "Add watermark",
+      "Bad ads"
+    ],
+    "note": "note: Sometimes have popup ads",
+    "alt_links": [
+      {
+        "label": ".to",
+        "url": "https://anikai.to/home"
+      },
+      {
+        "label": ".fi",
+        "url": "https://animekai.fi/home"
+      },
+      {
+        "label": ".fo",
+        "url": "https://animekai.fo/home"
+      },
+      {
+        "label": ".gs",
+        "url": "https://animekai.gs/home"
+      },
+      {
+        "label": ".la",
+        "url": "https://animekai.la/home"
+      },
+      {
+        "label": "AniGo",
+        "url": "https://anigo.to/home"
+      },
+      {
+        "label": "hianimews",
+        "url": "https://hianime.ws/"
+      },
+      {
+        "label": "mirrors",
+        "url": "https://animekai.pw/"
+      }
+    ],
+    "comment_count": 2324,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "Anix",
+    "rank": 3,
+    "name": "Anix",
+    "url": "https://anix.me/",
+    "domain": "anix.me",
+    "icon_url": "https://static.everythingmoe.com/icons/anix.png",
+    "is_new": false,
+    "pros": [
+      "AniWave mirror / alt sites",
+      "Offer different website design & layout"
+    ],
+    "cons": [
+      "Bad ads"
+    ],
+    "note": "note: These sites are exactly the same as AniWave, just with different design & comments.",
+    "alt_links": [
+      {
+        "label": ".ac",
+        "url": "https://anix.ac/home"
+      },
+      {
+        "label": ".vc",
+        "url": "https://anix.vc/home"
+      },
+      {
+        "label": ".to",
+        "url": "https://anix.to/home"
+      },
+      {
+        "label": "anixtv",
+        "url": "https://anixtv.to/home"
+      },
+      {
+        "label": "animoe",
+        "url": "https://animoe.to/home"
+      },
+      {
+        "label": "Animesuge",
+        "url": "https://animesuge.to/home"
+      },
+      {
+        "label": ".me",
+        "url": "https://animesuge.me/home"
+      },
+      {
+        "label": ".ru",
+        "url": "https://animesuge.ru/home"
+      },
+      {
+        "label": "anisuge",
+        "url": "https://anisuge.to/home"
+      },
+      {
+        "label": "Zorox",
+        "url": "https://zoroxtv.to/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "Gogoanime",
+    "rank": 4,
+    "name": "Gogoanime",
+    "url": "https://anitaku.bz/home.html",
+    "domain": "anitaku.bz",
+    "icon_url": "https://static.everythingmoe.com/icons/gogo.png",
+    "is_new": false,
+    "pros": [
+      "Very large library",
+      "Long track record",
+      "Visual & subtitles are unmodified from torrent releases",
+      "Reliable stream server",
+      "Easy to download"
+    ],
+    "cons": [
+      "Bad ads",
+      "Outdated user interface",
+      "Some anime episode stream is broken"
+    ],
+    "note": "note: No new episode since 24 Nov 2024. Was partially working until completely down at Feb 2025.",
+    "alt_links": [
+      {
+        "label": ".cc",
+        "url": "https://gogoanime3.cc/"
+      },
+      {
+        "label": "animedaoac",
+        "url": "https://animedao.ac/"
+      },
+      {
+        "label": "Playtaku",
+        "url": "https://s3embtaku.pro/"
+      },
+      {
+        "label": "AnimeTv",
+        "url": "https://animeseries.so"
+      },
+      {
+        "label": ".info",
+        "url": "https://gogotaku.info/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "masterani",
+    "rank": 5,
+    "name": "Masteranime",
+    "url": "https://www.masterani.me/",
+    "domain": "masterani.me",
+    "icon_url": "https://static.everythingmoe.com/icons/masterani.png",
+    "is_new": false,
+    "pros": [
+      "Modern interface",
+      "Long track record",
+      "Large library"
+    ],
+    "cons": [
+      "Missing some rare anime"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 9,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "Aniwatch",
+    "rank": 6,
+    "name": "HiAnime",
+    "url": "https://aniwatchtv.to/home",
+    "domain": "aniwatchtv.to",
+    "icon_url": "https://static.everythingmoe.com/icons/hianime.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Soft subtitle, multi languages",
+      "Modern site design",
+      "Reliable stream server"
+    ],
+    "cons": [
+      "Bad ads",
+      "Subtitles typesetting very limited & sometimes broken"
+    ],
+    "note": "note: We currently link HiAnime' alt brand called Aniwatch because HiAnime brand are down. They are exactly the same website just with different name. This site also formerly known as Zoro & aniwatch.to in the past.",
+    "alt_links": [
+      {
+        "label": "old site",
+        "url": "https://hianime.to/home"
+      },
+      {
+        "label": "aniwatchtv",
+        "url": "https://aniwatchtv.to/home"
+      },
+      {
+        "label": "9animetv",
+        "url": "https://9animetv.to/home"
+      },
+      {
+        "label": "4animegg",
+        "url": "https://4anime.gg/home"
+      },
+      {
+        "label": "AniCrush",
+        "url": "https://anicrush.to/home"
+      },
+      {
+        "label": "Kaido",
+        "url": "https://kaido.to/home"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animixplay",
+    "rank": 7,
+    "name": "AniMixPlay",
+    "url": "https://animixplay.to/",
+    "domain": "animixplay.to",
+    "icon_url": "https://static.everythingmoe.com/icons/animixplay.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options",
+      "Modern interface",
+      "Long track record",
+      "Can turn off ads in settings"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "Bad ads"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 27,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "aniwatchme",
+    "rank": 8,
+    "name": "AniWatch",
+    "url": "https://aniwatch.me/",
+    "domain": "aniwatch.me",
+    "icon_url": "https://static.everythingmoe.com/icons/aniwatchme.png",
+    "is_new": false,
+    "pros": [
+      "Modern interface",
+      "Decent video quality",
+      "No ads"
+    ],
+    "cons": [
+      "Login restricted",
+      "Only medium library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "kissanime",
+    "rank": 9,
+    "name": "KissAnime",
+    "url": "https://kissanime.ru/",
+    "domain": "kissanime.ru",
+    "icon_url": "https://static.everythingmoe.com/icons/kissanime.png",
+    "is_new": false,
+    "pros": [
+      "Largest anime library",
+      "Very long track record",
+      "Reliable stream server"
+    ],
+    "cons": [
+      "Bad ads",
+      "Outdated user interface",
+      "Old anime in low resolution",
+      "Captcha before watching"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 14,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "4anime",
+    "rank": 10,
+    "name": "4Anime",
+    "url": "https://4anime.to/",
+    "domain": "4anime.to",
+    "icon_url": "https://static.everythingmoe.com/icons/4anime.png",
+    "is_new": false,
+    "pros": [
+      "Simple interface",
+      "Reliable video server"
+    ],
+    "cons": [
+      "No quality options",
+      "Only medium library",
+      "Bad ads"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 5,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animekisa",
+    "rank": 11,
+    "name": "AnimeKisa",
+    "url": "https://animekisa.tv/",
+    "domain": "animekisa.tv",
+    "icon_url": "https://static.everythingmoe.com/icons/animekisa.png",
+    "is_new": false,
+    "pros": [
+      "Simple interface",
+      "Long track record scraping Gogoanime"
+    ],
+    "cons": [
+      "Content depends on Gogoanime"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 5,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "Animeflix",
+    "rank": 12,
+    "name": "Animeflix",
+    "url": "https://animeflix.domains/",
+    "domain": "animeflix.domains",
+    "icon_url": "https://static.everythingmoe.com/icons/animeflix.png",
+    "is_new": false,
+    "pros": [
+      "Multiple sources options",
+      "Also provides its own server",
+      "Multi languages sub & dub",
+      "Soft subtitles supported",
+      "Smooth user interface"
+    ],
+    "cons": [
+      "Some Content depends on the websites it scrapes",
+      "Medium track record"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": ".gg",
+        "url": "https://animeflix.gg/"
+      },
+      {
+        "label": ".li",
+        "url": "https://animeflix.li/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "YugenAnime",
+    "rank": 13,
+    "name": "YugenAnime",
+    "url": "https://yugenanime.tv/",
+    "domain": "yugenanime.tv",
+    "icon_url": "https://static.everythingmoe.com/icons/yugen.png",
+    "is_new": false,
+    "pros": [
+      "Long track record scraping Gogoanime",
+      "Modern interface",
+      "Easy to download"
+    ],
+    "cons": [
+      "Bad ads",
+      "Content depends on Gogoanime"
+    ],
+    "note": "note: beta is new version of YugenAnime still in testing.",
+    "alt_links": [
+      {
+        "label": ".sx",
+        "url": "https://yugenanime.sx/"
+      },
+      {
+        "label": "beta",
+        "url": "https://beta.yugenanime.tv/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "slothanime",
+    "rank": 14,
+    "name": "SlothAnime",
+    "url": "https://slothanime.com/",
+    "domain": "slothanime.com",
+    "icon_url": "https://static.everythingmoe.com/icons/slothanime.png",
+    "is_new": false,
+    "pros": [
+      "Stable video server",
+      "Contain some unpopular rare shows",
+      "Very large library"
+    ],
+    "cons": [
+      "Short track record",
+      "Interface designed for mobile only",
+      "Blocked in India & Japan"
+    ],
+    "note": "note: Made by people from MangaOwl.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "AnimeOwl",
+    "rank": 15,
+    "name": "AnimeOwl",
+    "url": "https://animeowl.me/home",
+    "domain": "animeowl.me",
+    "icon_url": "https://static.everythingmoe.com/icons/aniowl.png",
+    "is_new": false,
+    "pros": [
+      "Stable video server",
+      "Long track record",
+      "Very large library"
+    ],
+    "cons": [
+      "Domain change on player page",
+      "No video quality change on most anime"
+    ],
+    "note": "note: Recently video quality options is added on new anime.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "hikarianime",
+    "rank": 16,
+    "name": "Hikari",
+    "url": "https://hikari.gg/",
+    "domain": "hikari.gg",
+    "icon_url": "https://static.everythingmoe.com/icons/hikarianime.png",
+    "is_new": false,
+    "pros": [
+      "Soft subtitle multi languages multi audio",
+      "Large library",
+      "Actively updated"
+    ],
+    "cons": [
+      "Mostly limited subtitle typesetting"
+    ],
+    "note": "note: Hardsub option is available on some anime recently",
+    "alt_links": [
+      {
+        "label": ".xyz",
+        "url": "https://watch.hikaritv.xyz/"
+      }
+    ],
+    "comment_count": 9,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animez",
+    "rank": 17,
+    "name": "AnimeYY",
+    "url": "https://animeyy.com/",
+    "domain": "animeyy.com",
+    "icon_url": "https://static.everythingmoe.com/icons/animez.png",
+    "is_new": false,
+    "pros": [
+      "Reliable self hosted server",
+      "Medium library"
+    ],
+    "cons": [
+      "No quality change",
+      "Bad search engine"
+    ],
+    "note": "note: Search is often give no result even though the anime exist on the site. This site reuploads content from AnimeKai libraries. Made by people from Likemanga. Formerly known as AnimeZ.",
+    "alt_links": [],
+    "comment_count": 51,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "Marin",
+    "rank": 18,
+    "name": "Marin",
+    "url": "https://marin.moe/",
+    "domain": "marin.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/ddosguard.png",
+    "is_new": false,
+    "pros": [
+      "High quality videos",
+      "Reliable video server"
+    ],
+    "cons": [
+      "Small library",
+      "Barebone website features"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animefreak",
+    "rank": 19,
+    "name": "Animefreak",
+    "url": "https://animefreak.tv/",
+    "domain": "animefreak.tv",
+    "icon_url": "https://static.everythingmoe.com/icons/animefreak.png",
+    "is_new": false,
+    "pros": [
+      "Very long track record",
+      "Large library"
+    ],
+    "cons": [
+      "A bit old interface"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animerush",
+    "rank": 20,
+    "name": "AnimeRush",
+    "url": "https://www.animerush.tv/",
+    "domain": "animerush.tv",
+    "icon_url": "https://static.everythingmoe.com/icons/rush.png",
+    "is_new": false,
+    "pros": [
+      "Very long track record",
+      "Large library"
+    ],
+    "cons": [
+      "Old interface",
+      "Use third party host"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "simplyaweeb",
+    "rank": 21,
+    "name": "Simplyaweeb",
+    "url": "https://simplyaweeb.to/",
+    "domain": "simplyaweeb.to",
+    "icon_url": "https://static.everythingmoe.com/icons/simplyaweeb.png",
+    "is_new": false,
+    "pros": [
+      "Proxy gogoanime video",
+      "Combine various otaku tools & media from other sites (Youtube, music, manga, memes, etc)"
+    ],
+    "cons": [
+      "Content depends on Gogoanime and other media sources"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "anidbstream",
+    "rank": 22,
+    "name": "AniDB",
+    "url": "https://anidb.app/home",
+    "domain": "anidb.app",
+    "icon_url": "https://static.everythingmoe.com/icons/anidbapp.png",
+    "is_new": false,
+    "pros": [
+      "Same content as animepahe",
+      "Medium-large library",
+      "Small data usage"
+    ],
+    "cons": [
+      "Add watermark",
+      "No comments section"
+    ],
+    "note": "note: Contents are exactly the same as animepahe with few additions, everything on their own host (doesn't rely on animepahe).",
+    "alt_links": [
+      {
+        "label": "ani-cli",
+        "url": "https://github.com/pystardust/ani-cli"
+      }
+    ],
+    "comment_count": 77,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "kuudereto",
+    "rank": 23,
+    "name": "Kuudere",
+    "url": "https://kuudere.to/home",
+    "domain": "kuudere.to",
+    "icon_url": "https://static.everythingmoe.com/icons/kuudereto.png",
+    "is_new": false,
+    "pros": [
+      "Both hard & soft subtitles supported",
+      "Uploads to multiple third party servers",
+      "Actively updated"
+    ],
+    "cons": [
+      "Medium library",
+      "Old / unpopular show are unavailable"
+    ],
+    "note": "note: Some anime have rich typesetting soft-sub.",
+    "alt_links": [
+      {
+        "label": ".ru",
+        "url": "https://kuudere.ru/home"
+      },
+      {
+        "label": ".lol",
+        "url": "https://kuudere.lol/"
+      },
+      {
+        "label": "DDL",
+        "url": "https://kuudere.ru/download"
+      }
+    ],
+    "comment_count": 19,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "senshi",
+    "rank": 24,
+    "name": "Senshi",
+    "url": "https://senshi.to/",
+    "domain": "senshi.to",
+    "icon_url": "https://static.everythingmoe.com/icons/senshinotfinal.png",
+    "is_new": false,
+    "pros": [
+      "Modern site design",
+      "Reliable stream server",
+      "Rich subtitle typesetting",
+      "Medium library"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": ".wtf",
+        "url": "https://senshi.wtf/"
+      }
+    ],
+    "comment_count": 53,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animetsu",
+    "rank": 25,
+    "name": "Animetsu",
+    "url": "https://animetsu.live/",
+    "domain": "animetsu.live",
+    "icon_url": "https://static.everythingmoe.com/icons/animetsu.png",
+    "is_new": false,
+    "pros": [
+      "Multiple sources & language",
+      "Long track record",
+      "Modern interface"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": ".net",
+        "url": "https://animetsu.net/"
+      },
+      {
+        "label": ".bz",
+        "url": "https://animetsu.bz/"
+      },
+      {
+        "label": ".cc",
+        "url": "https://animetsu.cc/"
+      }
+    ],
+    "comment_count": 102,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animeverse",
+    "rank": 26,
+    "name": "AnimeVerse",
+    "url": "https://animeverse.to/",
+    "domain": "animeverse.to",
+    "icon_url": "https://static.everythingmoe.com/icons/animeverse.png",
+    "is_new": false,
+    "pros": [
+      "Medium-large library",
+      "Self hosted server",
+      "Simple mp4 stream"
+    ],
+    "cons": [
+      "No video quality option",
+      "New site"
+    ],
+    "note": "note: Also embed third party stream as additional option",
+    "alt_links": [],
+    "comment_count": 23,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "123animes",
+    "rank": 27,
+    "name": "aniwaves.tv",
+    "url": "https://aniwaves.tv/home",
+    "domain": "aniwaves.tv",
+    "icon_url": "https://static.everythingmoe.com/icons/animetto2.png",
+    "is_new": false,
+    "pros": [
+      "Very large library (was reupload Gogoanime videos)",
+      "Long track record",
+      "Self hosted server"
+    ],
+    "cons": [
+      "Some server have low audio quality",
+      "Some anime only have 720p",
+      "Bad ads"
+    ],
+    "note": "note: It has many alt domain and brand names. It usually copies other websites. unrelated with original <a href=\"/s/AniWave\">AniWave</a>. This site also provide several third party stream options",
+    "alt_links": [
+      {
+        "label": "aniwaves.tv lite",
+        "url": "https://lite.aniwaves.tv/home"
+      },
+      {
+        "label": "hianimes.ru",
+        "url": "https://hianimes.ru/home"
+      },
+      {
+        "label": "guts.to",
+        "url": "https://guts.to/"
+      }
+    ],
+    "comment_count": 73,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "funimation",
+    "rank": 28,
+    "name": "Funimation",
+    "url": "https://www.funimation.com/",
+    "domain": "funimation.com",
+    "icon_url": "https://static.everythingmoe.com/icons/funimation.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Has some exclusive anime missing on Crunchyroll"
+    ],
+    "cons": [
+      "Subscription required",
+      "License restricted",
+      "Region locked"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "anixl",
+    "rank": 29,
+    "name": "AniXL",
+    "url": "https://anixl.to/",
+    "domain": "anixl.to",
+    "icon_url": "https://static.everythingmoe.com/icons/anixl.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Soft subtitle multi languages multi audio"
+    ],
+    "cons": [
+      "Subtitles typesetting very limited"
+    ],
+    "note": "note: Made by people from <a href=\"/s/batoto\">Bato</a>.",
+    "alt_links": [],
+    "comment_count": 9,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "anitakuto",
+    "rank": 30,
+    "name": "AniNeko",
+    "url": "https://anineko.to/",
+    "domain": "anineko.to",
+    "icon_url": "https://static.everythingmoe.com/icons/anineko.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Reliable stream servers",
+      "Provide both soft-sub and Hard-sub"
+    ],
+    "cons": [
+      "Hard subtitles formatted improperly",
+      "Bad ads"
+    ],
+    "note": "note: It has many alt domain which copies other websites brand and interface.",
+    "alt_links": [
+      {
+        "label": "anidao.to",
+        "url": "https://anidao.to/"
+      },
+      {
+        "label": "anikai.cc",
+        "url": "https://anikai.cc/home"
+      },
+      {
+        "label": "anitaku.online",
+        "url": "https://anitaku.online/"
+      },
+      {
+        "label": "hianime.ad",
+        "url": "https://hianime.ad/home"
+      },
+      {
+        "label": "anivibe.live",
+        "url": "https://anivibe.live/"
+      },
+      {
+        "label": "gogoanimez.cc",
+        "url": "https://gogoanimez.cc/home"
+      },
+      {
+        "label": "aniwatch.icu",
+        "url": "https://aniwatch.icu/"
+      }
+    ],
+    "comment_count": 44,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "kanae",
+    "rank": 31,
+    "name": "Kanae",
+    "url": "https://kanae.to/",
+    "domain": "kanae.to",
+    "icon_url": "https://static.everythingmoe.com/icons/kanae.png",
+    "is_new": false,
+    "pros": [
+      "Self hosted server",
+      "Soft subtitles (multi language supported)",
+      "High video bitrate"
+    ],
+    "cons": [
+      "Very very small library",
+      "New site"
+    ],
+    "note": "note: Made by people from <a href=\"/s/kagane\">Kagane</a>. Require DRM to be enabled in browser.",
+    "alt_links": [],
+    "comment_count": 15,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animeui",
+    "rank": 32,
+    "name": "Sudatchi",
+    "url": "https://sudatchi.com/",
+    "domain": "sudatchi.com",
+    "icon_url": "https://static.everythingmoe.com/icons/sudatchi.png",
+    "is_new": false,
+    "pros": [
+      "Soft subtittle (Multi languages)",
+      "Original rich subtitle typesetting",
+      "Decent video quality",
+      "Modern interface"
+    ],
+    "cons": [
+      "Some device can't render subtitles",
+      "Medium-small library"
+    ],
+    "note": "note: Formerly known as AnimeUI. This site also provide a lot of nsfw anime behind filter.",
+    "alt_links": [],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "AnimeHub",
+    "rank": 33,
+    "name": "AnimeHub",
+    "url": "https://animehub.ac/",
+    "domain": "animehub.ac",
+    "icon_url": "https://static.everythingmoe.com/icons/anihub.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Large library"
+    ],
+    "cons": [
+      "Very bad ads",
+      "Confusing brand name"
+    ],
+    "note": "note: It has many domain and brand names. It usually copies other websites.",
+    "alt_links": [
+      {
+        "label": "Waifora",
+        "url": "https://waifora.com/"
+      },
+      {
+        "label": "kissanime.help",
+        "url": "https://kissanime.help/"
+      },
+      {
+        "label": "animefever.cc",
+        "url": "https://animefever.cc/"
+      },
+      {
+        "label": "anime8",
+        "url": "https://anime8.ru/"
+      },
+      {
+        "label": "animefreak.to",
+        "url": "https://animefreak.to"
+      },
+      {
+        "label": "9animes.ru",
+        "url": "https://9animes.ru"
+      },
+      {
+        "label": "hianimeac",
+        "url": "https://hianime.ac/home"
+      },
+      {
+        "label": "masteranime.tv",
+        "url": "https://masteranime.tv"
+      },
+      {
+        "label": "animedao.com.ru",
+        "url": "https://animedao.com.ru/"
+      },
+      {
+        "label": "animeheaven.pl",
+        "url": "https://animeheaven.pl/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animixplaytube",
+    "rank": 34,
+    "name": "animixplay.name",
+    "url": "https://animixplay.name/",
+    "domain": "animixplay.name",
+    "icon_url": "https://static.everythingmoe.com/icons/animixplay.png",
+    "is_new": false,
+    "pros": [
+      "Reupload Gogoanime videos",
+      "Self hosted server"
+    ],
+    "cons": [
+      "No quality change",
+      "Confusing brand name"
+    ],
+    "note": "note: this is different with original <a href=\"/s/animixplay\">Animixplay</a>. Older series reupload Gogoanime videos.",
+    "alt_links": [],
+    "comment_count": 10,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animeedge",
+    "rank": 35,
+    "name": "AnimeEdge",
+    "url": "https://www.anime-edge.com/",
+    "domain": "anime-edge.com",
+    "icon_url": "https://static.everythingmoe.com/icons/animeedge.png",
+    "is_new": false,
+    "pros": [
+      "Multiple sources & language",
+      "Modern interface"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "Short track record"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "Anify",
+    "rank": 36,
+    "name": "Anify",
+    "url": "https://anify.tv/anime",
+    "domain": "anify.tv",
+    "icon_url": "https://static.everythingmoe.com/icons/anify.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options",
+      "Modern interface"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "Sometimes broken",
+      "No quick way to change source",
+      "Intro before video playing"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "kemonopro",
+    "rank": 37,
+    "name": "Kemono",
+    "url": "https://kemono.pro/",
+    "domain": "kemono.pro",
+    "icon_url": "https://static.everythingmoe.com/icons/kemonopro.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options",
+      "Modern interface"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "Very short track record",
+      "Site still in beta"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "anivibe",
+    "rank": 38,
+    "name": "Anivibe",
+    "url": "https://anivibe.net/",
+    "domain": "anivibe.net",
+    "icon_url": "https://static.everythingmoe.com/icons/anivibe.png",
+    "is_new": false,
+    "pros": [
+      "Very large library (similar with Gogoanime)"
+    ],
+    "cons": [
+      "Barebone site features (also sometimes buggy)",
+      "No download",
+      "Newest episode often missing subtitles",
+      "Default server is currently error"
+    ],
+    "note": "note: recently main player error on old series (you still can use alt players)",
+    "alt_links": [
+      {
+        "label": "anixsh",
+        "url": "https://anix.sh/home"
+      },
+      {
+        "label": "aniwavech",
+        "url": "https://aniwave.ch/home"
+      }
+    ],
+    "comment_count": 29,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "aninowto",
+    "rank": 39,
+    "name": "AniNow",
+    "url": "https://aninow.tv/",
+    "domain": "aninow.tv",
+    "icon_url": "https://static.everythingmoe.com/icons/aninowto.png",
+    "is_new": false,
+    "pros": [
+      "Multiple sources options",
+      "Nice interface"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "Short track record"
+    ],
+    "note": "note: Also self host some anime",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animerealms",
+    "rank": 40,
+    "name": "Anime Realms",
+    "url": "https://www.animerealms.org/",
+    "domain": "animerealms.org",
+    "icon_url": "https://static.everythingmoe.com/icons/animerealms.png",
+    "is_new": false,
+    "pros": [
+      "Multiple sources options",
+      "Nice interface"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/xenmods/animerealms.org"
+      }
+    ],
+    "comment_count": 12,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "fireanime",
+    "rank": 41,
+    "name": "FireAnime",
+    "url": "https://fireani.me/",
+    "domain": "fireani.me",
+    "icon_url": "https://static.everythingmoe.com/icons/fireanime.png",
+    "is_new": false,
+    "pros": [
+      "Multiple languages (DE, EN, JP)"
+    ],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": "note : Mostly provide german sub/dub and english sub",
+    "alt_links": [
+      {
+        "label": "app",
+        "url": "https://fireani.me/app"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animeland",
+    "rank": 42,
+    "name": "Animeland",
+    "url": "https://animeland.net/",
+    "domain": "animeland.net",
+    "icon_url": "https://static.everythingmoe.com/icons/animeland.png",
+    "is_new": false,
+    "pros": [
+      "Reliable self hosted server"
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": "note: New website",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "hianimeac",
+    "rank": 43,
+    "name": "hianime.ac",
+    "url": "https://hianime.ac/home",
+    "domain": "hianime.ac",
+    "icon_url": "https://static.everythingmoe.com/icons/hianime.png",
+    "is_new": false,
+    "pros": [
+      "Very large library",
+      "Multiple servers options (third party)",
+      "Some self-host"
+    ],
+    "cons": [
+      "Confusing brand name",
+      "Inconsistent server options"
+    ],
+    "note": "note: unrelated with original HiAnime.",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "Kawaiifu",
+    "rank": 44,
+    "name": "Kawaiifu",
+    "url": "https://kawaiifu.com/",
+    "domain": "kawaiifu.com",
+    "icon_url": "https://static.everythingmoe.com/icons/kawaiifu.png",
+    "is_new": false,
+    "pros": [
+      "Unique flying comment feature",
+      "Provides uncensored animes",
+      "Stream work well when it works"
+    ],
+    "cons": [
+      "Delete some old episodes & anime",
+      "Some video server didn't work",
+      "No new episode since 7 Sept 2023"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animarusite",
+    "rank": 45,
+    "name": "Animaru",
+    "url": "https://animaru.site/",
+    "domain": "animaru.site",
+    "icon_url": "https://static.everythingmoe.com/icons/animarusite.png",
+    "is_new": false,
+    "pros": [
+      "Reupload to third party host"
+    ],
+    "cons": [
+      "Short track record"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animeultima",
+    "rank": 46,
+    "name": "AnimeUltima",
+    "url": "https://animeultima.to/",
+    "domain": "animeultima.to",
+    "icon_url": "https://static.everythingmoe.com/icons/animeultima.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Long-running free anime streaming site that launched in December 2008 and was one of the bigger players alongside the original GogoAnime, AnimeFreak, etc. Known for a relatively clean UI (especially in the revival era), solid sub/dub coverage, and later an official app. Original owner (Meowmix) shut it down in 2017 from inactivity, then fully rewrote and relaunched it in 2018. It also had a sister project (Animeflix) and was affiliated with AnimeRush (run by a former staffer). Died for good in 2021 after the team couldn't cover hosting costs. Nostalgic classic of the mid-2010s piracy scene.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "rawranime",
+    "rank": 47,
+    "name": "RawrAnime",
+    "url": "https://rawranime.tv/",
+    "domain": "rawranime.tv",
+    "icon_url": "https://static.everythingmoe.com/icons/rawranime.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Quality-focused free anime streaming site that prioritized higher encodes instead of the usual low-bitrate garbage common at the time. Had a dedicated community (active subreddit, Facebook page) and tracking features users liked. Shut down in late November 2016 by the owner after major video hosts it relied on went offline, key uploaders quit, and server costs became unsustainable. Explicitly not a copyright/legal shutdown — pure resource burnout. Brief revival interest appeared in 2020 but never materialized. Fondly remembered by people who used it as a cleaner alternative to KissAnime-era sites.",
+    "alt_links": [
+      {
+        "label": "ArkVid",
+        "url": "https://arkvid.tv/"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "aniwatcher",
+    "rank": 48,
+    "name": "AniWatcher",
+    "url": "https://aniwatcher.com/",
+    "domain": "aniwatcher.com",
+    "icon_url": "https://static.everythingmoe.com/icons/aniwatcher.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Large library"
+    ],
+    "cons": [
+      "Bad user interface",
+      "Most of contents in low resolution",
+      "Use third party video host"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "ngewibutv",
+    "rank": 49,
+    "name": "NGTV",
+    "url": "https://unpai.red/",
+    "domain": "unpai.red",
+    "icon_url": "https://static.everythingmoe.com/icons/ngewibutv.png",
+    "is_new": false,
+    "pros": [
+      "Soft subtitles",
+      "Multi languages (EN available)",
+      "Simple interface"
+    ],
+    "cons": [
+      "Site in Indonesian language",
+      "Mobile interface only",
+      "Default playing is error"
+    ],
+    "note": "note: You need to enable 'Bypass video cors' in settings page to fix error",
+    "alt_links": [
+      {
+        "label": "Settings",
+        "url": "https://unpai.red/settings"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "anineww",
+    "rank": 50,
+    "name": "Anineww",
+    "url": "https://anineww.com/",
+    "domain": "anineww.com",
+    "icon_url": "https://static.everythingmoe.com/icons/9ani.png",
+    "is_new": false,
+    "pros": [
+      "Reliable self hosted server"
+    ],
+    "cons": [
+      "Very small library",
+      "Short track record",
+      "Barebone website features",
+      "No quality change"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "anikuro",
+    "rank": 51,
+    "name": "Anikuro",
+    "url": "https://anikuro.ru/",
+    "domain": "anikuro.ru",
+    "icon_url": "https://static.everythingmoe.com/icons/anikuro.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Multiple sources options",
+      "Self-host on most anime"
+    ],
+    "cons": [
+      "Some content depends on the websites it scrapes"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": ".to",
+        "url": "https://anikuro.to/"
+      },
+      {
+        "label": "mirrors",
+        "url": "https://anikuro.site/"
+      }
+    ],
+    "comment_count": 8,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "zenkai",
+    "rank": 52,
+    "name": "Zenkai",
+    "url": "https://zenkai.to/home",
+    "domain": "zenkai.to",
+    "icon_url": "https://static.everythingmoe.com/icons/aniflow.png",
+    "is_new": false,
+    "pros": [
+      "Reupload Anikoto videos"
+    ],
+    "cons": [
+      "Sometimes broken"
+    ],
+    "note": "note: Possible it's just proxies, but more likely it's reuploaded.",
+    "alt_links": [
+      {
+        "label": "KotoTV",
+        "url": "https://kototv.to/"
+      },
+      {
+        "label": "other sites",
+        "url": "https://hianime.help/"
+      }
+    ],
+    "comment_count": 25,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "luffytv",
+    "rank": 53,
+    "name": "LuffyTV",
+    "url": "https://luffytv.live/",
+    "domain": "luffytv.live",
+    "icon_url": "https://static.everythingmoe.com/icons/luffytv.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options",
+      "Nice interface",
+      "Medium library"
+    ],
+    "cons": [
+      "Some content depends on the websites it scrapes",
+      "Relatively new site"
+    ],
+    "note": "note: Self host some anime with shonen.to. also provides scraper option.",
+    "alt_links": [
+      {
+        "label": ".online",
+        "url": "https://luffytv.online"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "kuroanime",
+    "rank": 54,
+    "name": "Kuroko",
+    "url": "https://kuroko.cc/home",
+    "domain": "kuroko.cc",
+    "icon_url": "https://static.everythingmoe.com/icons/kuroko.png",
+    "is_new": true,
+    "pros": [
+      "Multiple sources options",
+      "Large library"
+    ],
+    "cons": [
+      "Relatively new site",
+      "Sometimes broken"
+    ],
+    "note": "note: Self-hosted but also provide scraper server options.",
+    "alt_links": [
+      {
+        "label": "KuroAnime",
+        "url": "https://kuroanime.lol/"
+      }
+    ],
+    "comment_count": 7,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "123anime",
+    "rank": 55,
+    "name": "123anime",
+    "url": "https://123animehub.cc/home",
+    "domain": "123animehub.cc",
+    "icon_url": "https://static.everythingmoe.com/icons/animetto2.png",
+    "is_new": false,
+    "pros": [
+      "Very large library (was reupload Gogoanime videos)",
+      "Self hosted server"
+    ],
+    "cons": [
+      "No quality change",
+      "Sometimes broken",
+      "Bad ads"
+    ],
+    "note": "note: Related with aniwaves.tv",
+    "alt_links": [],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "anitakusite",
+    "rank": 56,
+    "name": "AniTaku",
+    "url": "https://anitaku.site/",
+    "domain": "anitaku.site",
+    "icon_url": "https://static.everythingmoe.com/icons/anitakusite.png",
+    "is_new": false,
+    "pros": [
+      "Soft subtitles",
+      "Decent anime library size"
+    ],
+    "cons": [
+      "Short track record",
+      "Video server not that reliable"
+    ],
+    "note": "note: this is different with GogoAnime",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animode",
+    "rank": 57,
+    "name": "AniMode",
+    "url": "https://animode.co/",
+    "domain": "animode.co",
+    "icon_url": "https://static.everythingmoe.com/icons/animode.png",
+    "is_new": false,
+    "pros": [
+      "Proxy HiAnime video",
+      "Modern interface"
+    ],
+    "cons": [
+      "Small library",
+      "Content depends on HiAnime",
+      "Bad ads"
+    ],
+    "note": "note: Despite scraping HiAnime, this website have smaller library and doesn't update new anime.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "okarunws",
+    "rank": 58,
+    "name": "Okarun",
+    "url": "https://okarun.to/home",
+    "domain": "okarun.to",
+    "icon_url": "https://static.everythingmoe.com/icons/okarun.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "animefreakcc",
+        "url": "https://animefreak.cc/home"
+      },
+      {
+        "label": "animesugevip",
+        "url": "https://animesuge.vip/home"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animiatv",
+    "rank": 59,
+    "name": "Animia",
+    "url": "https://animia.buzz/",
+    "domain": "animia.buzz",
+    "icon_url": "https://static.everythingmoe.com/icons/animiatv.png",
+    "is_new": false,
+    "pros": [
+      "Multiple sources options",
+      "Reupload to own third party host"
+    ],
+    "cons": [
+      "Basic UI"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "anipulse",
+    "rank": 60,
+    "name": "Anipulse",
+    "url": "https://anipulse.to/",
+    "domain": "anipulse.to",
+    "icon_url": "https://static.everythingmoe.com/icons/anipulse.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "Short track record"
+    ],
+    "note": "note: This site also reupload video to third party host, giving more options / backup.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "aniplaynow",
+    "rank": 61,
+    "name": "AniPlay",
+    "url": "https://aniplay.lol/",
+    "domain": "aniplay.lol",
+    "icon_url": "https://static.everythingmoe.com/icons/aniplaynow.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options",
+      "Modern interface"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "Often broken"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": ".live",
+        "url": "https://aniplaynow.live/"
+      }
+    ],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "nekomiru",
+    "rank": 62,
+    "name": "Nekomiru",
+    "url": "https://nekomiru.com/",
+    "domain": "nekomiru.com",
+    "icon_url": "https://static.everythingmoe.com/icons/nekomiru.png",
+    "is_new": false,
+    "pros": [
+      "Customized subtitles",
+      "Transcript provided",
+      "Live dictionary"
+    ],
+    "cons": [
+      "Videos depends on the websites it scrapes",
+      "Sometimes broken"
+    ],
+    "note": "note: Similar with <a href=\"/s/bettermelon\">bettermelon</a> and <a href=\"/s/Animelon\">Animelon</a>",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "kazora",
+    "rank": 63,
+    "name": "Kazora",
+    "url": "https://kazora.cc/",
+    "domain": "kazora.cc",
+    "icon_url": "https://static.everythingmoe.com/icons/kazora.png",
+    "is_new": false,
+    "pros": [
+      "Multiple sources options"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes"
+    ],
+    "note": "note: Similar interface with Kuroiru",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "lunastream",
+    "rank": 64,
+    "name": "Luna",
+    "url": "https://luna-stream.me/",
+    "domain": "luna-stream.me",
+    "icon_url": "https://static.everythingmoe.com/icons/lunastream.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options",
+      "Modern interface"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animelover",
+    "rank": 65,
+    "name": "Hideout",
+    "url": "https://anime.hideout.rip/home",
+    "domain": "anime.hideout.rip",
+    "icon_url": "https://static.everythingmoe.com/icons/animelover.png",
+    "is_new": false,
+    "pros": [
+      "Multiple sources options"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes"
+    ],
+    "note": "note: Formerly known as AnimeLover.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animerulz",
+    "rank": 66,
+    "name": "Animelok",
+    "url": "https://animelok.live/",
+    "domain": "animelok.live",
+    "icon_url": "https://static.everythingmoe.com/icons/animelok.png",
+    "is_new": false,
+    "pros": [
+      "Various stream sources",
+      "Provides multi language dubs on several anime",
+      "Soft subtitle supported"
+    ],
+    "cons": [
+      "Bad ads",
+      "Medium-small library",
+      "Content depends on the websites it scrapes"
+    ],
+    "note": "note: formerly known as HiddenLeaf and Animerulz.",
+    "alt_links": [
+      {
+        "label": ".to",
+        "url": "https://animelok.to/"
+      }
+    ],
+    "comment_count": 14,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "gganime",
+    "rank": 67,
+    "name": "GGanime",
+    "url": "https://gganime.ru/",
+    "domain": "gganime.ru",
+    "icon_url": "https://static.everythingmoe.com/icons/gganime.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options",
+      "Modern interface"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "Often broken"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "rivekun",
+    "rank": 68,
+    "name": "Rive Anime",
+    "url": "https://rivestream.org/anime",
+    "domain": "rivestream.org",
+    "icon_url": "https://static.everythingmoe.com/icons/rivekun.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options",
+      "Modern interface"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "No comments section"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "aniflow",
+    "rank": 69,
+    "name": "Aniflow",
+    "url": "https://aniflow.cc/home",
+    "domain": "aniflow.cc",
+    "icon_url": "https://static.everythingmoe.com/icons/aniflow.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options",
+      "Modern interface"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "Some servers are slow / broken"
+    ],
+    "note": "note: Have a lot of alt brands, some copied other site brand.",
+    "alt_links": [
+      {
+        "label": "full mirrors",
+        "url": "https://weeblist.live/"
+      },
+      {
+        "label": "AnimeZoo",
+        "url": "https://animezoo.cc/home"
+      },
+      {
+        "label": "OtakuGo",
+        "url": "https://otakugo.cc/home"
+      },
+      {
+        "label": "Anivibecc",
+        "url": "https://anivibe.cc/home"
+      }
+    ],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animelibre",
+    "rank": 70,
+    "name": "Anime Libre",
+    "url": "https://animelibre.com/en",
+    "domain": "animelibre.com",
+    "icon_url": "https://static.everythingmoe.com/icons/vercel.png",
+    "is_new": false,
+    "pros": [
+      "Self-hosted server"
+    ],
+    "cons": [
+      "New site",
+      "Very small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "anivibeto",
+    "rank": 71,
+    "name": "AniVibe",
+    "url": "https://anivibe.to/",
+    "domain": "anivibe.to",
+    "icon_url": "https://static.everythingmoe.com/icons/anivibeto.png",
+    "is_new": false,
+    "pros": [
+      "Self-hosted server",
+      "Multi audio & subs support"
+    ],
+    "cons": [
+      "New site",
+      "Very small library"
+    ],
+    "note": "note: unrelated with the original <a href=\"/s/anivibe\">Anivibe.net</a>.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "Animelon",
+    "rank": 72,
+    "name": "Animelon",
+    "url": "https://animelon.com/",
+    "domain": "animelon.com",
+    "icon_url": "https://static.everythingmoe.com/icons/animelon.png",
+    "is_new": false,
+    "pros": [
+      "Multiple subtitles",
+      "Transcript provided",
+      "Live dictionary",
+      "Long track record"
+    ],
+    "cons": [
+      "Small library",
+      "Bad user interface",
+      "Not actively developed anymore"
+    ],
+    "note": "note: Main purpose of this website is for learning japanese. Check out similar site <a href=\"/s/bettermelon\">bettermelon</a>",
+    "alt_links": [
+      {
+        "label": "YT Demo",
+        "url": "https://www.youtube.com/watch?v=meUmHCcjlcQ"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animetto",
+    "rank": 73,
+    "name": "zoroxxto",
+    "url": "https://zoroxx.to/home",
+    "domain": "zoroxx.to",
+    "icon_url": "https://static.everythingmoe.com/icons/zoro.png",
+    "is_new": false,
+    "pros": [
+      "Proxy gogoanime video",
+      "Provides multiple server selections"
+    ],
+    "cons": [
+      "Content depends on Gogoanime",
+      "Confusing brand name"
+    ],
+    "note": "note: All of this site have same stream system / template. The frontend mostly copy other site brand. Some site are owned by different people.",
+    "alt_links": [
+      {
+        "label": "zoroxx",
+        "url": "https://zoroxx.to/home"
+      },
+      {
+        "label": "animoetv",
+        "url": "https://animoetv.to/home"
+      },
+      {
+        "label": "aniwavex",
+        "url": "https://aniwavex.to/home"
+      },
+      {
+        "label": "hianimebe",
+        "url": "https://hianime.be/"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "aninow",
+    "rank": 74,
+    "name": "Aninow",
+    "url": "https://aninow.in/",
+    "domain": "aninow.in",
+    "icon_url": "https://static.everythingmoe.com/icons/aninow.png",
+    "is_new": false,
+    "pros": [
+      "Proxy gogoanime video",
+      "Provides multiple server selections",
+      "Sometimes also provides hindi dub"
+    ],
+    "cons": [
+      "Content depends on Gogoanime"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "animoein",
+        "url": "https://animoe.in/home"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "kotakanime",
+    "rank": 75,
+    "name": "KotakAnime",
+    "url": "https://kotakanime.net/",
+    "domain": "kotakanime.net",
+    "icon_url": "https://static.everythingmoe.com/icons/kotakanime.png",
+    "is_new": false,
+    "pros": [
+      "Proxy gogoanime video",
+      "Decent interface"
+    ],
+    "cons": [
+      "Content depends on Gogoanime",
+      "Proxy video sometimes slow"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "amvstr",
+    "rank": 76,
+    "name": "amvstrm",
+    "url": "https://amvstr.me/",
+    "domain": "amvstr.me",
+    "icon_url": "https://static.everythingmoe.com/icons/amvstr.png",
+    "is_new": false,
+    "pros": [
+      "Provides various player options",
+      "Modern interface"
+    ],
+    "cons": [
+      "Short track record",
+      "Content depends on Gogoanime"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "aniyou",
+    "rank": 77,
+    "name": "AniYOU",
+    "url": "https://aniyou.live/",
+    "domain": "aniyou.live",
+    "icon_url": "https://static.everythingmoe.com/icons/aniyou.png",
+    "is_new": false,
+    "pros": [
+      "Proxy HiAnime video",
+      "Soft subtitle, can be changed"
+    ],
+    "cons": [
+      "Content depends on HiAnime",
+      "No comments section",
+      "Short track record"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "vhopmarks",
+    "rank": 78,
+    "name": "Vanime",
+    "url": "https://v.hopmarks.com/",
+    "domain": "v.hopmarks.com",
+    "icon_url": "https://static.everythingmoe.com/icons/vhopmarks.png",
+    "is_new": false,
+    "pros": [
+      "Proxy gogoanime video",
+      "Simple interface, Dub friendly"
+    ],
+    "cons": [
+      "Content depends on Gogoanime"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "anigoco",
+    "rank": 79,
+    "name": "AniGo",
+    "url": "https://anigo.co/",
+    "domain": "anigo.co",
+    "icon_url": "https://static.everythingmoe.com/icons/anigoco.png",
+    "is_new": false,
+    "pros": [
+      "Proxy HiAnime video",
+      "Simple interface"
+    ],
+    "cons": [
+      "Content depends on HiAnime",
+      "Short track record"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "anidey",
+    "rank": 80,
+    "name": "Anidey",
+    "url": "https://anidey.fun/",
+    "domain": "anidey.fun",
+    "icon_url": "https://static.everythingmoe.com/icons/anidey.png",
+    "is_new": false,
+    "pros": [
+      "Proxy HiAnime video"
+    ],
+    "cons": [
+      "Content depends on HiAnime",
+      "Often broken / incorrect anime",
+      "Very short track record"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "xyxanime",
+    "rank": 81,
+    "name": "XyXAnime",
+    "url": "https://xyxanime.site/",
+    "domain": "xyxanime.site",
+    "icon_url": "https://static.everythingmoe.com/icons/xyxanime.png",
+    "is_new": false,
+    "pros": [
+      "Proxy HiAnime video"
+    ],
+    "cons": [
+      "Content depends on HiAnime"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "weani",
+    "rank": 82,
+    "name": "WeAnime",
+    "url": "https://www.weani.me/",
+    "domain": "weani.me",
+    "icon_url": "https://static.everythingmoe.com/icons/weani.png",
+    "is_new": false,
+    "pros": [
+      "Proxy HiAnime video"
+    ],
+    "cons": [
+      "Content depends on HiAnime"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animestar",
+    "rank": 83,
+    "name": "AnimeStar",
+    "url": "https://animestar.cc/",
+    "domain": "animestar.cc",
+    "icon_url": "https://static.everythingmoe.com/icons/animestar.png",
+    "is_new": false,
+    "pros": [
+      "Proxy HiAnime video"
+    ],
+    "cons": [
+      "Content depends on HiAnime"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 5,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "hopmarks",
+    "rank": 84,
+    "name": "a.214hz",
+    "url": "https://a.214hz.com/",
+    "domain": "a.214hz.com",
+    "icon_url": "https://static.everythingmoe.com/icons/a214hz.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options",
+      "Nice interface"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes"
+    ],
+    "note": "note: Formerly known as Vanime and Hopcorn.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "otakubinge",
+    "rank": 85,
+    "name": "Otakubinge",
+    "url": "https://otakubinge.com/",
+    "domain": "otakubinge.com",
+    "icon_url": "https://static.everythingmoe.com/icons/default.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "anikitty",
+    "rank": 86,
+    "name": "AniKitty",
+    "url": "https://anikitty.moe/",
+    "domain": "anikitty.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/anikitty.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options",
+      "Lot of server options"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "onianime",
+    "rank": 87,
+    "name": "Onianime",
+    "url": "https://onianime.eu/home",
+    "domain": "onianime.eu",
+    "icon_url": "https://static.everythingmoe.com/icons/onianime.png",
+    "is_new": false,
+    "pros": [
+      "Multiple sources & language",
+      "Nice interface"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "1anime",
+    "rank": 88,
+    "name": "1Anime",
+    "url": "https://1anime.app/",
+    "domain": "1anime.app",
+    "icon_url": "https://static.everythingmoe.com/icons/1anime.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options",
+      "Modern interface"
+    ],
+    "cons": [
+      "Some content depends on the websites it scrapes",
+      "Sometimes broken"
+    ],
+    "note": "note: Also self host some anime.",
+    "alt_links": [],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "Moopa",
+    "rank": 89,
+    "name": "Shiroko",
+    "url": "https://shiroko.co/",
+    "domain": "shiroko.co",
+    "icon_url": "https://static.everythingmoe.com/icons/shiroko.png",
+    "is_new": false,
+    "pros": [
+      "Multiple sources & language",
+      "Modern interface"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes"
+    ],
+    "note": "note: Formerly known as Moopa. Now affilated with <a href=\"/s/1anime\">1Anime</a>",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "tsukuyomi",
+    "rank": 90,
+    "name": "Tsukuyomi",
+    "url": "https://tsukuyomi.tv/",
+    "domain": "tsukuyomi.tv",
+    "icon_url": "https://static.everythingmoe.com/icons/tsukuyomi.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes"
+    ],
+    "note": "note: Also self host some anime",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animehi",
+    "rank": 91,
+    "name": "AnimeHi",
+    "url": "https://animehi.live/",
+    "domain": "animehi.live",
+    "icon_url": "https://static.everythingmoe.com/icons/animehi.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options",
+      "Modern interface"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "Some servers are broken"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "shizuru",
+    "rank": 92,
+    "name": "Shizuru",
+    "url": "https://shizuru.app/",
+    "domain": "shizuru.app",
+    "icon_url": "https://static.everythingmoe.com/icons/shizuru.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "bingoanime",
+    "rank": 93,
+    "name": "BingoAnime",
+    "url": "https://bingoanime.net/",
+    "domain": "bingoanime.net",
+    "icon_url": "https://static.everythingmoe.com/icons/bingoanime.png",
+    "is_new": false,
+    "pros": [
+      "Modern interface",
+      "Multiple source options"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes"
+    ],
+    "note": "note: Scrap <a href=\"/s/AllAnime\">MKissa</a> and use anikoto stream",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "enimoelive",
+    "rank": 94,
+    "name": "Enimoe",
+    "url": "https://enimoe.live/",
+    "domain": "enimoe.live",
+    "icon_url": "https://static.everythingmoe.com/icons/enimoelive.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "anixtvin",
+    "rank": 95,
+    "name": "Anitaro",
+    "url": "https://anitaro.top/home",
+    "domain": "anitaro.top",
+    "icon_url": "https://static.everythingmoe.com/icons/anixtvin.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "Sometimes broken"
+    ],
+    "note": "use various third party scraper api",
+    "alt_links": [],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "aniversehd",
+    "rank": 96,
+    "name": "AniverseHD",
+    "url": "https://aniversehd.com/",
+    "domain": "aniversehd.com",
+    "icon_url": "https://static.everythingmoe.com/icons/aniversehd.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options",
+      "Modern interface"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "Sometimes broken"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 17,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "bestdubbedanime",
+    "rank": 97,
+    "name": "BestDubbedAnime",
+    "url": "https://bestdubbedanime.com/",
+    "domain": "bestdubbedanime.com",
+    "icon_url": "https://static.everythingmoe.com/icons/bestdubbedanime.png",
+    "is_new": false,
+    "pros": [
+      "Simple & consistent interface",
+      "Fast stream server"
+    ],
+    "cons": [
+      "Dub only",
+      "Medium-small library",
+      "Old series video mostly broken"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animyne",
+    "rank": 98,
+    "name": "Animyne",
+    "url": "https://animyne.com/",
+    "domain": "animyne.com",
+    "icon_url": "https://static.everythingmoe.com/icons/animyne.png",
+    "is_new": false,
+    "pros": [
+      "Very large library"
+    ],
+    "cons": [
+      "Bad ads",
+      "Short track record",
+      "Server are broken most of the time"
+    ],
+    "note": "note: Video player block some VPN IP.",
+    "alt_links": [
+      {
+        "label": "API",
+        "url": "https://animeapi.skin/"
+      },
+      {
+        "label": "animesugeskin",
+        "url": "https://animesuge.skin/"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "anisaga",
+    "rank": 99,
+    "name": "Anisaga",
+    "url": "https://anisaga.org/",
+    "domain": "anisaga.org",
+    "icon_url": "https://static.everythingmoe.com/icons/anisaga.png",
+    "is_new": false,
+    "pros": [
+      "Multi audio (JP, EN, IN)",
+      "Soft subtitles"
+    ],
+    "cons": [
+      "Very small library",
+      "Short track record"
+    ],
+    "note": "note: Formerly known as Animesaga and Anplay.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "makima",
+    "rank": 100,
+    "name": "Makima",
+    "url": "https://makima.xyz/",
+    "domain": "makima.xyz",
+    "icon_url": "https://static.everythingmoe.com/icons/makima.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options",
+      "Modern interface"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "Medium-short track record",
+      "Sometimes broken"
+    ],
+    "note": "note: This site are forked from old version of AniPlay. Each hosted by different people",
+    "alt_links": [
+      {
+        "label": "animedey",
+        "url": "https://animedey.com/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "aniprosite",
+    "rank": 101,
+    "name": "AniPro",
+    "url": "https://anipro.site/",
+    "domain": "anipro.site",
+    "icon_url": "https://static.everythingmoe.com/icons/aniprosite.png",
+    "is_new": false,
+    "pros": [
+      "Multiple sources options"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "Short track record",
+      "Slow to load"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "masteranimevip",
+    "rank": 102,
+    "name": "masteranime.vip",
+    "url": "https://masteranime.vip/masterani.me",
+    "domain": "masteranime.vip",
+    "icon_url": "https://static.everythingmoe.com/icons/masteranime.png",
+    "is_new": false,
+    "pros": [
+      "Self-hosted server",
+      "Very large library"
+    ],
+    "cons": [
+      "Slow / unreliable server",
+      "Bad ads",
+      "Confusing brand name"
+    ],
+    "note": "note: This is different with masterani.me",
+    "alt_links": [
+      {
+        "label": "kissanime.cool",
+        "url": "https://kissanime.cool/kissanime"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animet",
+    "rank": 103,
+    "name": "AnimetTV",
+    "url": "https://animet.site/",
+    "domain": "animet.site",
+    "icon_url": "https://static.everythingmoe.com/icons/animet.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options",
+      "Modern interface",
+      "Multiple anime related features"
+    ],
+    "cons": [
+      "Require login",
+      "Lot of features are broken/disabled",
+      "Content depends on the websites it scrapes"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "zenitsu",
+    "rank": 104,
+    "name": "Zenitsu",
+    "url": "https://zenitsu.lol/",
+    "domain": "zenitsu.lol",
+    "icon_url": "https://static.everythingmoe.com/icons/zenitsu.png",
+    "is_new": false,
+    "pros": [
+      "Multiple sources options"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "Short track record"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animenow",
+    "rank": 105,
+    "name": "AnimeNow",
+    "url": "https://animixplay.sc/homepage/",
+    "domain": "animixplay.sc",
+    "icon_url": "https://static.everythingmoe.com/icons/animenowto.png",
+    "is_new": false,
+    "pros": [
+      "Modern interface",
+      "Reliable player",
+      "Encode its own video"
+    ],
+    "cons": [
+      "Only medium library",
+      "Low popularity",
+      "Often late to upload latest episiode"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": ".to",
+        "url": "https://animenow.to/homepage/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "anime"
+  },
+  {
+    "slug": "animeh",
+    "rank": 1,
+    "name": "AnimeH",
+    "url": "https://animeh.to/anime-home?language=all",
+    "domain": "animeh.to",
+    "icon_url": "https://static.everythingmoe.com/icons/animeh.png",
+    "is_new": false,
+    "pros": [
+      "Very large library",
+      "Ripping various other sites"
+    ],
+    "cons": [
+      "Hard to use interface"
+    ],
+    "note": "note: Made by same people who made Allanime, previously known as 999Hentai.",
+    "alt_links": [
+      {
+        "label": "tags",
+        "url": "https://animeh.to/tags?format=episode"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentai"
+  },
+  {
+    "slug": "hentaibar",
+    "rank": 2,
+    "name": "HentaiBar",
+    "url": "https://hentaibar.com/",
+    "domain": "hentaibar.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaibar.png",
+    "is_new": false,
+    "pros": [
+      "Mostly HD videos",
+      "Nice interface"
+    ],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 5,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentai"
+  },
+  {
+    "slug": "hentaistreamme",
+    "rank": 3,
+    "name": "HentaiStream.me",
+    "url": "https://www.hentaistream.me/",
+    "domain": "hentaistream.me",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaistreamme.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Decent library size"
+    ],
+    "cons": [
+      "Use third-party players"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "A-Z list",
+        "url": "https://www.hentaistream.me/sample-page/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentai"
+  },
+  {
+    "slug": "hentaiworldtv",
+    "rank": 4,
+    "name": "HentaiWorld",
+    "url": "https://hentaiworld.tv/",
+    "domain": "hentaiworld.tv",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaiworldtv.png",
+    "is_new": false,
+    "pros": [
+      "Provides download",
+      "Simple multi quality mp4 stream"
+    ],
+    "cons": [
+      "Lock download behind login",
+      "Lock higher resolution behind login"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentai"
+  },
+  {
+    "slug": "anipmhentai",
+    "rank": 5,
+    "name": "ani.pm",
+    "url": "https://ani.pm/",
+    "domain": "ani.pm",
+    "icon_url": "https://static.everythingmoe.com/icons/anipm.png",
+    "is_new": false,
+    "pros": [
+      "Multiple source options"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentai"
+  },
+  {
+    "slug": "hentaivideoworld",
+    "rank": 6,
+    "name": "HentaiVideoWorld",
+    "url": "https://hentaivideoworld.com/",
+    "domain": "hentaivideoworld.com",
+    "icon_url": "https://static.everythingmoe.com/icons/default.png",
+    "is_new": false,
+    "pros": [
+      "Curated contents",
+      "Reliable stream",
+      "Very long track record"
+    ],
+    "cons": [
+      "Only have old hentai",
+      "Lock content behind login",
+      "Medium-small library",
+      "Old interface"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentai"
+  },
+  {
+    "slug": "mitestream",
+    "rank": 7,
+    "name": "MiteStream",
+    "url": "https://mitestream.com/",
+    "domain": "mitestream.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mitestream.png",
+    "is_new": false,
+    "pros": [
+      "Reliable server"
+    ],
+    "cons": [
+      "Small library",
+      "Short track record",
+      "No quality change"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentai"
+  },
+  {
+    "slug": "toonbaba",
+    "rank": 8,
+    "name": "AnimePlex",
+    "url": "https://animeplex.fun/",
+    "domain": "animeplex.fun",
+    "icon_url": "https://static.everythingmoe.com/icons/animeplex.png",
+    "is_new": false,
+    "pros": [
+      "Provides multi audio (EN, JP, IN)"
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": "note: formerly known as Toonbaba.",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentai"
+  },
+  {
+    "slug": "999hentai",
+    "rank": 1,
+    "name": "AnimeH",
+    "url": "https://animeh.to/manga-home?language=all",
+    "domain": "animeh.to",
+    "icon_url": "https://static.everythingmoe.com/icons/animeh.png",
+    "is_new": false,
+    "pros": [
+      "Very large library",
+      "Ripping various other sites"
+    ],
+    "cons": [
+      "Hard to use interface"
+    ],
+    "note": "note: Made by same people who made Allanime, previously known as 999Hentai.",
+    "alt_links": [
+      {
+        "label": "Official rips",
+        "url": "https://animeh.to/hentai-manga?tags=official"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentairead"
+  },
+  {
+    "slug": "manytoon",
+    "rank": 2,
+    "name": "ManyToon",
+    "url": "https://manytoon.com/home",
+    "domain": "manytoon.com",
+    "icon_url": "https://static.everythingmoe.com/icons/manytoon.png",
+    "is_new": false,
+    "pros": [
+      "Very large library",
+      "Mostly webtoons, but also contain others like regular manga"
+    ],
+    "cons": [
+      "Basic reader"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentairead"
+  },
+  {
+    "slug": "myreadingmangato",
+    "rank": 3,
+    "name": "MyReadingManga",
+    "url": "https://myreadingmanga.to/",
+    "domain": "myreadingmanga.to",
+    "icon_url": "https://static.everythingmoe.com/icons/myreadingmangato.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Same layout & interface as nHentai"
+    ],
+    "cons": [
+      "Slightly smaller library than nHentai"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentairead"
+  },
+  {
+    "slug": "tsumino",
+    "rank": 4,
+    "name": "Tsumino",
+    "url": "https://www.tsumino.com/",
+    "domain": "tsumino.com",
+    "icon_url": "https://static.everythingmoe.com/icons/tsumino.png",
+    "is_new": false,
+    "pros": [
+      "Medium-large library",
+      "Long track record"
+    ],
+    "cons": [
+      "Rarely updated"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentairead"
+  },
+  {
+    "slug": "mangamonks",
+    "rank": 5,
+    "name": "MangaMonks",
+    "url": "https://mangamonks.com/",
+    "domain": "mangamonks.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangamonks.png",
+    "is_new": false,
+    "pros": [
+      "Community focused"
+    ],
+    "cons": [
+      "Medium library"
+    ],
+    "note": "note: Made by same people who made readm.org",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentairead"
+  },
+  {
+    "slug": "hentai4manga",
+    "rank": 6,
+    "name": "Hentai Manga",
+    "url": "http://hentai4manga.com/",
+    "domain": "hentai4manga.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentai4manga.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Detailed tags filtering"
+    ],
+    "cons": [
+      "Old interface",
+      "Basic reader",
+      "Doesn't support https"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentairead"
+  },
+  {
+    "slug": "sukidesumoe",
+    "rank": 7,
+    "name": "Sukidesu",
+    "url": "https://sukidesu.moe/",
+    "domain": "sukidesu.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/sukidesumoe.png",
+    "is_new": false,
+    "pros": [
+      "Medium library",
+      "Simple interface"
+    ],
+    "cons": [
+      "Relatively short track record"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentairead"
+  },
+  {
+    "slug": "mangaspa",
+    "rank": 8,
+    "name": "Mangaspa",
+    "url": "https://mangaspa.com/",
+    "domain": "mangaspa.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangaspa.png",
+    "is_new": false,
+    "pros": [
+      "Medium library"
+    ],
+    "cons": [
+      "Basic reader"
+    ],
+    "note": "note: Made by same people who made MangaGojo",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentairead"
+  },
+  {
+    "slug": "xhentais",
+    "rank": 9,
+    "name": "Xhentais",
+    "url": "https://xhentais.com/",
+    "domain": "xhentais.com",
+    "icon_url": "https://static.everythingmoe.com/icons/xhentais.png",
+    "is_new": false,
+    "pros": [
+      "Medium-small library"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentairead"
+  },
+  {
+    "slug": "hentaipal",
+    "rank": 10,
+    "name": "HentaiPal",
+    "url": "https://hentaipal.com/",
+    "domain": "hentaipal.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaipal.png",
+    "is_new": false,
+    "pros": [
+      "Medium library"
+    ],
+    "cons": [
+      "Bad user interface",
+      "Basic reader"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentairead"
+  },
+  {
+    "slug": "doujinen",
+    "rank": 11,
+    "name": "Pornhwa",
+    "url": "https://pornhwa.top/",
+    "domain": "pornhwa.top",
+    "icon_url": "https://static.everythingmoe.com/icons/wordpress.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [
+      "Medium-small library",
+      "Mostly just webtoon",
+      "Basic reader"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentairead"
+  },
+  {
+    "slug": "okhentai",
+    "rank": 12,
+    "name": "okhentai",
+    "url": "https://okhentai.net/",
+    "domain": "okhentai.net",
+    "icon_url": "https://static.everythingmoe.com/icons/default.png",
+    "is_new": false,
+    "pros": [
+      "Medium library"
+    ],
+    "cons": [],
+    "note": "note: no review yet",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "hentairead"
+  },
+  {
+    "slug": "comick",
+    "rank": 1,
+    "name": "ComicK",
+    "url": "https://comick.io/home2",
+    "domain": "comick.io",
+    "icon_url": "https://static.everythingmoe.com/icons/comick.png",
+    "is_new": false,
+    "pros": [
+      "Very large library",
+      "Large language selection options",
+      "Scanlators hub",
+      "Advanced manga info & filtering",
+      "Detailed tags filtering",
+      "Minimal image compression"
+    ],
+    "cons": [
+      "Need login to access NSFW manga",
+      "Some new chapters delayed for 3h"
+    ],
+    "note": "note: Several scanlators directly upload here.",
+    "alt_links": [],
+    "comment_count": 177,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "batoto",
+    "rank": 2,
+    "name": "Bato.to",
+    "url": "https://xbato.com/",
+    "domain": "xbato.com",
+    "icon_url": "https://static.everythingmoe.com/icons/bato.png",
+    "is_new": false,
+    "pros": [
+      "Scanlators hub (also have official TL)",
+      "Very large library",
+      "Large language selection options",
+      "Very popular",
+      "Contain some rare/exclusive content"
+    ],
+    "cons": [
+      "A bit hard to search / explore",
+      "Each language are separate entry",
+      "A bit outdated user interface"
+    ],
+    "note": "note: There is new identical site which likely rebrand of Bato called <a href=\"/s/xbatcat\">XBATCAT</a>.<br>Recent Bato is different with the original 2018 <a href=\"https://vatoto.com/forums/\" target=\"_blank\">Batoto forum</a>, site reworked to be similar with Mangapark. Many scanlators directly upload here.",
+    "alt_links": [
+      {
+        "label": ".si",
+        "url": "https://bato.si/"
+      },
+      {
+        "label": "mangatoto",
+        "url": "https://mangatoto.com"
+      },
+      {
+        "label": "batotoo",
+        "url": "https://batotoo.com/"
+      },
+      {
+        "label": "jto",
+        "url": "https://jto.to"
+      },
+      {
+        "label": "Full mirrors",
+        "url": "https://everythingmoe.com/post/batodomains.html"
+      }
+    ],
+    "comment_count": 191,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "xbatcat",
+    "rank": 3,
+    "name": "XBATCAT",
+    "url": "https://xbatcat.com/",
+    "domain": "xbatcat.com",
+    "icon_url": "https://static.everythingmoe.com/icons/xbatcat.png",
+    "is_new": false,
+    "pros": [
+      "Scanlators hub (also have official TL)",
+      "Very large library",
+      "Large language selection options",
+      "Contain some rare/exclusive content"
+    ],
+    "cons": [
+      "A bit hard to search / explore",
+      "Each language are separate entry",
+      "A bit outdated user interface"
+    ],
+    "note": "note: This site is identical with <a href=\"/s/batoto\">Bato.to</a> only with different name. Although very likely, it still unknown if it made by the same people. There is also similar site <a href=\"https://everythingmoe.com/s/xcomic\">XComic</a>",
+    "alt_links": [
+      {
+        "label": ".net",
+        "url": "https://xbatcat.net/"
+      },
+      {
+        "label": ".org",
+        "url": "https://xbatcat.org/"
+      },
+      {
+        "label": ".la",
+        "url": "https://xbat.la/"
+      },
+      {
+        "label": ".io",
+        "url": "https://xbat.io/"
+      },
+      {
+        "label": ".app",
+        "url": "https://xbat.app/"
+      },
+      {
+        "label": ".me",
+        "url": "https://xbat.me/"
+      },
+      {
+        "label": ".tv",
+        "url": "https://xbat.tv/"
+      },
+      {
+        "label": "xcat",
+        "url": "https://xcat.si/"
+      },
+      {
+        "label": "xcattv",
+        "url": "https://xcat.tv/"
+      }
+    ],
+    "comment_count": 1042,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "weebdex",
+    "rank": 4,
+    "name": "WeebDex",
+    "url": "https://weebdex.org/",
+    "domain": "weebdex.org",
+    "icon_url": "https://static.everythingmoe.com/icons/weebdex.png",
+    "is_new": false,
+    "pros": [
+      "Medium library",
+      "Nice interface",
+      "Multi language selection",
+      "Best image quality"
+    ],
+    "cons": [
+      "No official TL",
+      "No manhwa"
+    ],
+    "note": "note: This is new site. Focused on preserving and providing scanlation-related features. Multiple scanlators directly upload here. Made by same people from <a href=\"/s/kskmoe\">Schale Network</a>.",
+    "alt_links": [],
+    "comment_count": 15,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangapark",
+    "rank": 5,
+    "name": "MangaPark",
+    "url": "https://mangapark.net/",
+    "domain": "mangapark.net",
+    "icon_url": "https://static.everythingmoe.com/icons/mangapark.png",
+    "is_new": false,
+    "pros": [
+      "Very large library",
+      "Large language selection options",
+      "Support upload for scanlators",
+      "Long track record"
+    ],
+    "cons": [
+      "Cluttered interface",
+      "Uploads sometimes have a mistake"
+    ],
+    "note": "note: Some image currently broken, see <a target=\"_blank\" href=\"https://mangapark.org/u/1324582-electricfreeze/info\">fix guide</a>. Most uploads are automated by bots. Some scanlators directly upload here.",
+    "alt_links": [
+      {
+        "label": ".io",
+        "url": "https://mangapark.io/"
+      },
+      {
+        "label": ".org",
+        "url": "https://mangapark.org/"
+      },
+      {
+        "label": ".to",
+        "url": "https://mangapark.to"
+      },
+      {
+        "label": "mpark",
+        "url": "https://mpark.to/"
+      },
+      {
+        "label": "comicpark",
+        "url": "https://comicpark.org"
+      },
+      {
+        "label": "Full mirrors",
+        "url": "https://mangaparkmirrors.pages.dev/"
+      }
+    ],
+    "comment_count": 129,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "originalmanganato",
+    "rank": 6,
+    "name": "Manganato",
+    "url": "https://www.manganato.com/",
+    "domain": "manganato.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mnato.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Long track record",
+      "Very popular"
+    ],
+    "cons": [
+      "Bad ads",
+      "Low image quality",
+      "Old user interface"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": ".com",
+        "url": "https://manganato.com/"
+      },
+      {
+        "label": "mangairo",
+        "url": "https://mangairo.com/home"
+      },
+      {
+        "label": "chapmanganato",
+        "url": "https://chapmanganato.com/"
+      },
+      {
+        "label": "mangakakalot",
+        "url": "https://mangakakalot.com/"
+      },
+      {
+        "label": "mangabat",
+        "url": "https://mangabat.com/"
+      },
+      {
+        "label": "manganelo",
+        "url": "https://m.manganelo.com/wwww"
+      },
+      {
+        "label": "comicasura",
+        "url": "ttps://comicasura.net/official"
+      }
+    ],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangahasu",
+    "rank": 7,
+    "name": "MangaHasu",
+    "url": "https://mangahasu.me/",
+    "domain": "mangahasu.me",
+    "icon_url": "https://static.everythingmoe.com/icons/mangahasu.png",
+    "is_new": false,
+    "pros": [
+      "Medium-Large library",
+      "Detailed genres",
+      "Long track record"
+    ],
+    "cons": [
+      "Barebone reader features",
+      "Standard image quality"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "manhuascan",
+    "rank": 8,
+    "name": "KaliScan",
+    "url": "https://kaliscan.io/home",
+    "domain": "kaliscan.io",
+    "icon_url": "https://static.everythingmoe.com/icons/manhuascan.png",
+    "is_new": false,
+    "pros": [
+      "Very large library",
+      "Mirror other big sites"
+    ],
+    "cons": [
+      "Bad search engine",
+      "Barebone reader features",
+      "Sometimes late updates"
+    ],
+    "note": "note: Formerly known as ManhuaScan. Removed some popular manga",
+    "alt_links": [
+      {
+        "label": ".com",
+        "url": "https://kaliscan.com/"
+      },
+      {
+        "label": ".io",
+        "url": "https://kaliscan.io/"
+      },
+      {
+        "label": ".me",
+        "url": "https://kaliscan.me/"
+      },
+      {
+        "label": "mgjinx",
+        "url": "https://mgjinx.com/"
+      }
+    ],
+    "comment_count": 26,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "scansgg",
+    "rank": 9,
+    "name": "Scans.gg",
+    "url": "https://scans.gg/",
+    "domain": "scans.gg",
+    "icon_url": "https://static.everythingmoe.com/icons/scansgg.png",
+    "is_new": false,
+    "pros": [
+      "Multi scan/TL support",
+      "Nice interface",
+      "Decent upload features"
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": "note: Some scanlators upload here.",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "readmorg",
+    "rank": 10,
+    "name": "readm.org",
+    "url": "https://readmanga.app/",
+    "domain": "readmanga.app",
+    "icon_url": "https://static.everythingmoe.com/icons/readm.png",
+    "is_new": false,
+    "pros": [
+      "Medium library",
+      "Decently popular"
+    ],
+    "cons": [
+      "Barebone reader features"
+    ],
+    "note": "note: This site very often change brand name & domain",
+    "alt_links": [
+      {
+        "label": "rmanga",
+        "url": "https://rmanga.app/"
+      },
+      {
+        "label": "readmanga",
+        "url": "https://readmanga.app/"
+      },
+      {
+        "label": ".today",
+        "url": "https://readm.today/"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "readmng",
+    "rank": 11,
+    "name": "readmng.com",
+    "url": "https://www.readmng.com/",
+    "domain": "readmng.com",
+    "icon_url": "https://static.everythingmoe.com/icons/readmng.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Long track record"
+    ],
+    "cons": [
+      "Barebone reader features",
+      "No tags filtering"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "mngdoom",
+        "url": "https://www.mngdoom.com/"
+      },
+      {
+        "label": "funmanga",
+        "url": "https://www.funmanga.com/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangamonster",
+    "rank": 12,
+    "name": "MangaMonster",
+    "url": "https://mangamonster.net/home",
+    "domain": "mangamonster.net",
+    "icon_url": "https://static.everythingmoe.com/icons/mangamonster.png",
+    "is_new": false,
+    "pros": [
+      "Easy to use interface",
+      "Medium library"
+    ],
+    "cons": [
+      "Short track record",
+      "Limited manga info & filtering"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "earlymorg",
+    "rank": 13,
+    "name": "EarlyManga",
+    "url": "https://earlym.org/",
+    "domain": "earlym.org",
+    "icon_url": "https://static.everythingmoe.com/icons/earlymorg.png",
+    "is_new": false,
+    "pros": [
+      "Nice interface mobile optimized",
+      "Detailed filtering"
+    ],
+    "cons": [
+      "Relatively short track record"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "bilibilicomics",
+    "rank": 14,
+    "name": "BiliBili Comics",
+    "url": "https://www.bilibilicomics.com/",
+    "domain": "bilibilicomics.com",
+    "icon_url": "https://static.everythingmoe.com/icons/bilibilicomics.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "A lot of content are free even without sign in",
+      "Native platform for authors"
+    ],
+    "cons": [
+      "Manhua only",
+      "Latest chapters are only available in App",
+      "Limited library"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Char Index",
+        "url": "https://www.bilibilicomics.com/topic-list/1"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "comikuro",
+    "rank": 15,
+    "name": "ComiKuro",
+    "url": "https://comikuro.to/",
+    "domain": "comikuro.to",
+    "icon_url": "https://static.everythingmoe.com/icons/anikuro.png",
+    "is_new": false,
+    "pros": [
+      "Support multiple websites sources",
+      "Modern inteface"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "New site"
+    ],
+    "note": "note: Same dev with Anikuro",
+    "alt_links": [],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangatab",
+    "rank": 16,
+    "name": "MangaPub",
+    "url": "https://mangapub.com/home",
+    "domain": "mangapub.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangapub.png",
+    "is_new": false,
+    "pros": [
+      "Medium library"
+    ],
+    "cons": [
+      "Medium track record",
+      "Basic reader"
+    ],
+    "note": "note: Affilated with Novelable. Previously known as MangaTab and MangaSSS.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "fenyk",
+    "rank": 17,
+    "name": "Fenyk",
+    "url": "https://fenyk.org/",
+    "domain": "fenyk.org",
+    "icon_url": "https://static.everythingmoe.com/icons/fenyk.png",
+    "is_new": true,
+    "pros": [
+      "Nice interface"
+    ],
+    "cons": [
+      "New site",
+      "Medium library"
+    ],
+    "note": "note: Similar with atsumaru, the contents also.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "otakuumanga",
+    "rank": 18,
+    "name": "AnimeX Manga",
+    "url": "https://animex.one/manga",
+    "domain": "animex.one",
+    "icon_url": "https://static.everythingmoe.com/icons/animexone.png",
+    "is_new": false,
+    "pros": [
+      "Medium library",
+      "Decent user interface"
+    ],
+    "cons": [
+      "Not focus on manga (also provide anime)"
+    ],
+    "note": "note: Images reuploaded from multiple sources. Formerly known as Otakuu.",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangajarpro",
+    "rank": 19,
+    "name": "MangaJar",
+    "url": "https://mangajar.pro/",
+    "domain": "mangajar.pro",
+    "icon_url": "https://static.everythingmoe.com/icons/mangajarpro.png",
+    "is_new": false,
+    "pros": [
+      "Medium library",
+      "Simple interface",
+      "Give estimated new chapter release time"
+    ],
+    "cons": [
+      "Basic reader features"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangabtt",
+    "rank": 20,
+    "name": "MangaBTT",
+    "url": "https://manhwabtt.cc/",
+    "domain": "manhwabtt.cc",
+    "icon_url": "https://static.everythingmoe.com/icons/mangabtt.png",
+    "is_new": false,
+    "pros": [
+      "Simple interface",
+      "Relatively popular with some comments"
+    ],
+    "cons": [
+      "Medium-small library",
+      "Lot of missing JP manga",
+      "Basic reader features"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangatoonzone",
+    "rank": 21,
+    "name": "Mangatoonzone",
+    "url": "https://www.mangatoonzone.com/",
+    "domain": "mangatoonzone.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangatoonzone.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Mirror other big sites (bato & mangago)"
+    ],
+    "cons": [
+      "Short track record",
+      "Basic reader"
+    ],
+    "note": "note: Manga2 is a similar but different websites. This sites mix NSFW & SFW contents.",
+    "alt_links": [
+      {
+        "label": "Manga2",
+        "url": "https://manga2.net/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangafunme",
+    "rank": 22,
+    "name": "MangaFun",
+    "url": "https://mangafun.me/",
+    "domain": "mangafun.me",
+    "icon_url": "https://static.everythingmoe.com/icons/mangafunme.png",
+    "is_new": false,
+    "pros": [
+      "Simple interface",
+      "Medium library"
+    ],
+    "cons": [
+      "Short track record",
+      "Low image quality",
+      "Very basic reader"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "A-Z list",
+        "url": "https://mangafun.me/title"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangayeh",
+    "rank": 23,
+    "name": "MangaYeh",
+    "url": "https://mangayeh.com/",
+    "domain": "mangayeh.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangayeh.png",
+    "is_new": false,
+    "pros": [
+      "Simple & Easy to use interface",
+      "Medium library"
+    ],
+    "cons": [
+      "No tags filtering",
+      "Barebone reader features"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangamiso",
+    "rank": 24,
+    "name": "MangaMiso",
+    "url": "https://mangamiso.net/",
+    "domain": "mangamiso.net",
+    "icon_url": "https://static.everythingmoe.com/icons/mangamiso.png",
+    "is_new": false,
+    "pros": [
+      "Nice user interface",
+      "Medium library"
+    ],
+    "cons": [
+      "Short track record",
+      "Less popular",
+      "Missing some popular titles"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "hachimoe",
+    "rank": 25,
+    "name": "hachi",
+    "url": "https://hachi.moe/",
+    "domain": "hachi.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/hachimoe.png",
+    "is_new": false,
+    "pros": [
+      "Nice interface",
+      "Customized reader"
+    ],
+    "cons": [
+      "Short track record",
+      "Relatively small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangko",
+    "rank": 26,
+    "name": "Mangko",
+    "url": "https://mangko.net/",
+    "domain": "mangko.net",
+    "icon_url": "https://static.everythingmoe.com/icons/mangko.png",
+    "is_new": false,
+    "pros": [
+      "Nice interface",
+      "Customized reader"
+    ],
+    "cons": [
+      "Small library",
+      "Short track record"
+    ],
+    "note": "note: Allow scanlator direct upload.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "holymanga",
+    "rank": 27,
+    "name": "HolyManga",
+    "url": "https://holymanga.net/",
+    "domain": "holymanga.net",
+    "icon_url": "https://static.everythingmoe.com/icons/holymanga.png",
+    "is_new": false,
+    "pros": [
+      "Medium library",
+      "Decent track record",
+      "Simple interface"
+    ],
+    "cons": [
+      "Low popularity",
+      "Bad overlay & popup ads",
+      "Basic reader"
+    ],
+    "note": "note: Might display NSFW manhwa.",
+    "alt_links": [
+      {
+        "label": "mytoon",
+        "url": "https://mytoon.net/"
+      },
+      {
+        "label": "manhwafull",
+        "url": "https://manhwafull.net/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "novamanga",
+    "rank": 28,
+    "name": "NovaManga",
+    "url": "https://novamanga.com/",
+    "domain": "novamanga.com",
+    "icon_url": "https://static.everythingmoe.com/icons/novamanga.png",
+    "is_new": false,
+    "pros": [
+      "Nice Interface"
+    ],
+    "cons": [
+      "Medium-small library",
+      "Relatively short track record"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangafive",
+    "rank": 29,
+    "name": "MangaFive",
+    "url": "https://mangafive.com/",
+    "domain": "mangafive.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangafive.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "yaoifun",
+    "rank": 30,
+    "name": "yaoi.fun",
+    "url": "https://yaoi.fun/",
+    "domain": "yaoi.fun",
+    "icon_url": "https://static.everythingmoe.com/icons/yaoifun.png",
+    "is_new": false,
+    "pros": [
+      "Focus mostly on Yaoi manga",
+      "Decent library for this genre"
+    ],
+    "cons": [
+      "Buggy website",
+      "Basic reader"
+    ],
+    "note": "note: Images reuploaded from multiple sources",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "readallmanga",
+    "rank": 31,
+    "name": "ReadAllManga",
+    "url": "https://readallmanga.com/",
+    "domain": "readallmanga.com",
+    "icon_url": "https://static.everythingmoe.com/icons/readallmanga.png",
+    "is_new": false,
+    "pros": [
+      "Simple & Easy to use interface"
+    ],
+    "cons": [
+      "Short track record",
+      "Very basic reader"
+    ],
+    "note": "note: This site use image from multiple other websites",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "kissmangain",
+    "rank": 32,
+    "name": "Kissmanga.in",
+    "url": "https://kissmanga.in/",
+    "domain": "kissmanga.in",
+    "icon_url": "https://static.everythingmoe.com/icons/kissmangain.png",
+    "is_new": false,
+    "pros": [
+      "Medium library",
+      "Decently popular"
+    ],
+    "cons": [
+      "Generic website"
+    ],
+    "note": "note: This site affilated with wuxiaworld.site, and totally unrelated with original Kissmanga.",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "moopamanga",
+    "rank": 33,
+    "name": "Shiroko Manga",
+    "url": "https://shiroko.co/en/search/manga/",
+    "domain": "shiroko.co",
+    "icon_url": "https://static.everythingmoe.com/icons/shiroko.png",
+    "is_new": false,
+    "pros": [
+      "Multiple sources",
+      "Nice Interface",
+      "Large library"
+    ],
+    "cons": [
+      "Content depends on the websites it scrapes",
+      "Medium track record"
+    ],
+    "note": "note: Formerly known as Moopa Manga",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "anipacamanga",
+    "rank": 34,
+    "name": "anipaca Manga",
+    "url": "https://anipaca.fun/manga",
+    "domain": "anipaca.fun",
+    "icon_url": "https://static.everythingmoe.com/icons/anipaca.png",
+    "is_new": false,
+    "pros": [
+      "Proxy Manganato images"
+    ],
+    "cons": [
+      "Content depends on Manganato"
+    ],
+    "note": "note: Template site. animearise run by different people.",
+    "alt_links": [
+      {
+        "label": "animearise",
+        "url": "https://animearise.com/manga"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "comicmanga",
+    "rank": 35,
+    "name": "ComicManga",
+    "url": "https://comicmanga.cc/",
+    "domain": "comicmanga.cc",
+    "icon_url": "https://static.everythingmoe.com/icons/comicmanga.png",
+    "is_new": false,
+    "pros": [
+      "Simple & Mobile friendly"
+    ],
+    "cons": [
+      "Old UI",
+      "Small library"
+    ],
+    "note": "note: Display NSFW Manhwa with unblurred cover",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangareader",
+    "rank": 36,
+    "name": "MangaReader",
+    "url": "https://mangareader.to/home",
+    "domain": "mangareader.to",
+    "icon_url": "https://static.everythingmoe.com/icons/mangar.png",
+    "is_new": false,
+    "pros": [
+      "Modern user interface",
+      "High quality image",
+      "Medium library"
+    ],
+    "cons": [
+      "Site partially broken",
+      "Comments section combined all chapter as one",
+      "Add watermark",
+      "Slow update new chapters"
+    ],
+    "note": "note: Made by same people who made HiAnime. Looks like this site is abandoned.",
+    "alt_links": [
+      {
+        "label": "mangakakalot.to",
+        "url": "https://mangakakalot.to"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "manganyaa",
+    "rank": 37,
+    "name": "MangaNyaa",
+    "url": "https://manganyaa.com/",
+    "domain": "manganyaa.com",
+    "icon_url": "https://static.everythingmoe.com/icons/manganyaa.png",
+    "is_new": false,
+    "pros": [
+      "Contain mostly popular manga"
+    ],
+    "cons": [
+      "Barebone features & interface"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "bilingualmanga",
+    "rank": 38,
+    "name": "BilingualManga",
+    "url": "https://bilingualmanga.org/",
+    "domain": "bilingualmanga.org",
+    "icon_url": "https://static.everythingmoe.com/icons/bilingualmanga.png",
+    "is_new": false,
+    "pros": [
+      "Provides both offical rips & raws.",
+      "Also have english TL version"
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "rawmanga",
+    "rank": 39,
+    "name": "MangaRaw",
+    "url": "https://rawmanga.su/",
+    "domain": "rawmanga.su",
+    "icon_url": "https://static.everythingmoe.com/icons/rawmanga.png",
+    "is_new": false,
+    "pros": [
+      "Provides both offical rips & raws."
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangajp",
+    "rank": 40,
+    "name": "漫画RAW",
+    "url": "https://mangajp.top/",
+    "domain": "mangajp.top",
+    "icon_url": "https://static.everythingmoe.com/icons/mangajp.png",
+    "is_new": false,
+    "pros": [
+      "Provides both offical rips & raws."
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "happymh",
+    "rank": 41,
+    "name": "Happymh",
+    "url": "https://happymh.com/",
+    "domain": "happymh.com",
+    "icon_url": "https://static.everythingmoe.com/icons/happymh.png",
+    "is_new": false,
+    "pros": [
+      "Provides up-to-date raw Manhua"
+    ],
+    "cons": [
+      "Untranslated Manhua (RAW)",
+      "Also mixed with chinese translated manga"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "colamanga",
+    "rank": 42,
+    "name": "ColaManga",
+    "url": "https://www.yoyomanga.com/",
+    "domain": "yoyomanga.com",
+    "icon_url": "https://static.everythingmoe.com/icons/colamanga.png",
+    "is_new": false,
+    "pros": [
+      "Provides raw Manhua"
+    ],
+    "cons": [
+      "Untranslated Manhua (RAW)",
+      "Also mixed with chinese translated manga"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangamate",
+    "rank": 43,
+    "name": "MangaMate",
+    "url": "https://manga-mate.org/",
+    "domain": "manga-mate.org",
+    "icon_url": "https://static.everythingmoe.com/icons/mangamate.png",
+    "is_new": false,
+    "pros": [
+      "Provides both offical rips & raws."
+    ],
+    "cons": [
+      "Very small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "coffeemangato",
+    "rank": 44,
+    "name": "Coffeemanga.to",
+    "url": "https://coffeemanga.to/",
+    "domain": "coffeemanga.to",
+    "icon_url": "https://static.everythingmoe.com/icons/coffeemangato.png",
+    "is_new": false,
+    "pros": [
+      "Medium library"
+    ],
+    "cons": [
+      "Barebone features & interface",
+      "Sometimes down"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "manganatoinfo",
+    "rank": 45,
+    "name": "MangaBiz",
+    "url": "https://mangabiz.com/",
+    "domain": "mangabiz.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangabiz.png",
+    "is_new": false,
+    "pros": [
+      "Medium library"
+    ],
+    "cons": [
+      "Confusing brand name"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "neloinfo",
+        "url": "https://manganelo.info/"
+      },
+      {
+        "label": "natoinfo",
+        "url": "https://manganato.info/"
+      },
+      {
+        "label": "kakalotinfo",
+        "url": "https://mangakakalot.info/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "onimanga",
+    "rank": 46,
+    "name": "OniManga",
+    "url": "https://onimanga.com/",
+    "domain": "onimanga.com",
+    "icon_url": "https://static.everythingmoe.com/icons/onimanga.png",
+    "is_new": false,
+    "pros": [
+      "Simple interface",
+      "Medium library"
+    ],
+    "cons": [
+      "Barebone features & interface",
+      "Search & explore locked behind login",
+      "No cover preview"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "16reaperscans",
+    "rank": 47,
+    "name": "ReaperScans",
+    "url": "https://reaperscans.com/",
+    "domain": "reaperscans.com",
+    "icon_url": "https://static.everythingmoe.com/icons/reaperscans.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "anigliscans",
+    "rank": 48,
+    "name": "AnigliScans",
+    "url": "https://anigliscans.xyz/",
+    "domain": "anigliscans.xyz",
+    "icon_url": "https://static.everythingmoe.com/icons/anigliscans.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: no review yet",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "17luminousscans",
+    "rank": 49,
+    "name": "Luminous Scans",
+    "url": "https://lumitoon.com/",
+    "domain": "lumitoon.com",
+    "icon_url": "https://static.everythingmoe.com/icons/luminousscans.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "leviatanscans",
+    "rank": 50,
+    "name": "LSComic",
+    "url": "https://lscomic.com/",
+    "domain": "lscomic.com",
+    "icon_url": "https://static.everythingmoe.com/icons/leviatanscans.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: no review yet",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangaowl",
+    "rank": 51,
+    "name": "MangaOwl",
+    "url": "https://mangaowl.to/10-home",
+    "domain": "mangaowl.to",
+    "icon_url": "https://static.everythingmoe.com/icons/mangaowl.png",
+    "is_new": false,
+    "pros": [
+      "Large library"
+    ],
+    "cons": [
+      "Bad ads",
+      "Short track record",
+      "Basic reader",
+      "Low popularity"
+    ],
+    "note": "note: Different with original old MangaOwl site",
+    "alt_links": [
+      {
+        "label": "toonily.to",
+        "url": "https://toonily.to/1-home"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "akarimanga",
+    "rank": 52,
+    "name": "Akari Manga",
+    "url": "https://akarimanga.dpdns.org/",
+    "domain": "akarimanga.dpdns.org",
+    "icon_url": "https://static.everythingmoe.com/icons/akarimanga.png",
+    "is_new": false,
+    "pros": [
+      "Proxy Atsumaru images",
+      "Open source"
+    ],
+    "cons": [
+      "Content depends on Atsumaru",
+      "Short track record"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "comicfans",
+    "rank": 53,
+    "name": "ComicFans",
+    "url": "https://comicfans.io/",
+    "domain": "comicfans.io",
+    "icon_url": "https://static.everythingmoe.com/icons/comicfans.png",
+    "is_new": false,
+    "pros": [
+      "backup of Bilibili Comics"
+    ],
+    "cons": [
+      "only contain manhua from Bilibili Comics"
+    ],
+    "note": "note: Bilibili Comics is licensed manhua reading site that already shutdown.",
+    "alt_links": [
+      {
+        "label": ".net",
+        "url": "https://bilibilicomics.net/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "nineanime",
+    "rank": 54,
+    "name": "Nine Anime",
+    "url": "https://www.nineanime.com/",
+    "domain": "nineanime.com",
+    "icon_url": "https://static.everythingmoe.com/icons/nineanime.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Detailed genre filtering",
+      "Large library"
+    ],
+    "cons": [
+      "Bad user interface",
+      "Bad ads",
+      "Basic reader"
+    ],
+    "note": "note: This site affilated with novelcool.com, and NineManga.",
+    "alt_links": [
+      {
+        "label": "niadd",
+        "url": "https://www.niadd.com/"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangasail",
+    "rank": 55,
+    "name": "Mangasail",
+    "url": "https://www.sailmg.com/",
+    "domain": "sailmg.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangasail.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Simple website"
+    ],
+    "cons": [
+      "A bit old interface",
+      "Only medium-small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangasaki",
+    "rank": 56,
+    "name": "MangaSaki",
+    "url": "https://www.mangasaki.net/",
+    "domain": "mangasaki.net",
+    "icon_url": "https://static.everythingmoe.com/icons/mangasaki.png",
+    "is_new": false,
+    "pros": [
+      "Decent track record",
+      "Simple website"
+    ],
+    "cons": [
+      "A bit old interface",
+      "Only medium-small library"
+    ],
+    "note": "note: This site very similar with mangasail but the images aren't exactly the same",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mentalmanga",
+    "rank": 57,
+    "name": "MentalManga",
+    "url": "https://www.mentalmanga.com/",
+    "domain": "mentalmanga.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mentalmanga.png",
+    "is_new": false,
+    "pros": [
+      "Long track record"
+    ],
+    "cons": [
+      "Medium-small library",
+      "Very basic reader",
+      "No continuous scroll"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangagojo",
+    "rank": 58,
+    "name": "MangaGojo",
+    "url": "https://mangagojo.com/",
+    "domain": "mangagojo.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangagojo.png",
+    "is_new": false,
+    "pros": [
+      "Decently popular"
+    ],
+    "cons": [
+      "Short track record",
+      "Medium-small library",
+      "Very basic reader"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "A-Z list",
+        "url": "https://mangagojo.com/manga/list-mode/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "pawmanga",
+    "rank": 59,
+    "name": "PAWMANGA",
+    "url": "https://pawmanga.com/",
+    "domain": "pawmanga.com",
+    "icon_url": "https://static.everythingmoe.com/icons/pawmanga.png",
+    "is_new": false,
+    "pros": [
+      "Focus mostly on Yaoi manga"
+    ],
+    "cons": [
+      "Basic reader features"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangaclash",
+    "rank": 60,
+    "name": "Mangaclash",
+    "url": "https://toonclash.com/",
+    "domain": "toonclash.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangaclash.png",
+    "is_new": false,
+    "pros": [
+      "Decently popular",
+      "Medium library"
+    ],
+    "cons": [
+      "Basic reader"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "comicless",
+    "rank": 61,
+    "name": "Comicless",
+    "url": "https://comicless.com/library/?cid=3",
+    "domain": "comicless.com",
+    "icon_url": "https://static.everythingmoe.com/icons/comicless.png",
+    "is_new": false,
+    "pros": [
+      "Large library"
+    ],
+    "cons": [
+      "Some chapters are broken",
+      "Mix some western comics"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "easttale",
+        "url": "https://easttale.com/"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangaready",
+    "rank": 62,
+    "name": "Mangaready",
+    "url": "https://mangaready.com/",
+    "domain": "mangaready.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangaready.png",
+    "is_new": false,
+    "pros": [
+      "Multi language support",
+      "Medium library"
+    ],
+    "cons": [
+      "Some manga are only raw",
+      "Buggy website"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "onlinemanga",
+    "rank": 63,
+    "name": "onlinemanga.xyz",
+    "url": "https://onlinemanga.xyz/",
+    "domain": "onlinemanga.xyz",
+    "icon_url": "https://static.everythingmoe.com/icons/onlinemanga.png",
+    "is_new": false,
+    "pros": [
+      "Medium library"
+    ],
+    "cons": [
+      "Buggy website",
+      "Basic reader"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "xxx",
+        "url": "https://xxx.onlinemanga.xyz/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangagoio",
+    "rank": 64,
+    "name": "Mangago.io",
+    "url": "https://mangago.io/",
+    "domain": "mangago.io",
+    "icon_url": "https://static.everythingmoe.com/icons/mangagoio.png",
+    "is_new": false,
+    "pros": [
+      "Simple interface"
+    ],
+    "cons": [
+      "Very basic reader",
+      "Mostly broken images"
+    ],
+    "note": "note: This site also mirror some HotComics contents.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangasub",
+    "rank": 65,
+    "name": "Mangasub",
+    "url": "https://www.mangasub.com/",
+    "domain": "mangasub.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangasub.png",
+    "is_new": false,
+    "pros": [
+      "Medium library"
+    ],
+    "cons": [
+      "Generic website",
+      "Very short track record"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "coloredmanga",
+    "rank": 66,
+    "name": "ColoredManga",
+    "url": "https://coloredmanga.com/",
+    "domain": "coloredmanga.com",
+    "icon_url": "https://static.everythingmoe.com/icons/coloredmanga.png",
+    "is_new": false,
+    "pros": [
+      "High quality images",
+      "Community & focused content"
+    ],
+    "cons": [
+      "Very small library",
+      "Site often down"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "manhwas",
+        "url": "https://manhwas.com/"
+      },
+      {
+        "label": "glmanga",
+        "url": "https://glmanga.com/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangaclan",
+    "rank": 67,
+    "name": "Manga Clan",
+    "url": "https://mangaclan.online/",
+    "domain": "mangaclan.online",
+    "icon_url": "https://static.everythingmoe.com/icons/mangaclan.png",
+    "is_new": false,
+    "pros": [
+      "Large library"
+    ],
+    "cons": [
+      "Short track record",
+      "Basic reader"
+    ],
+    "note": "note: This site scrap & proxy Manganato images.",
+    "alt_links": [
+      {
+        "label": "manhwanest",
+        "url": "https://www.manhwanest.fun/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangakakalottv",
+    "rank": 68,
+    "name": "MangaPanda",
+    "url": "https://www.mangapanda.in/",
+    "domain": "mangapanda.in",
+    "icon_url": "https://static.everythingmoe.com/icons/mangazoro.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [
+      "Small library",
+      "Basic reader",
+      "Confusing brand name",
+      "Most image are broken"
+    ],
+    "note": "note: this site group have many domains & brand that copies other large sites",
+    "alt_links": [
+      {
+        "label": "isekaiscan",
+        "url": "https://isekaiscan.top/"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangablaze",
+    "rank": 69,
+    "name": "MangaBlaze",
+    "url": "https://mangablaze.com/",
+    "domain": "mangablaze.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangablaze.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [
+      "Small library",
+      "Coins system"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "retsu",
+    "rank": 70,
+    "name": "Retsu",
+    "url": "https://retsu.org/",
+    "domain": "retsu.org",
+    "icon_url": "https://static.everythingmoe.com/icons/retsu.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  },
+  {
+    "slug": "mangakomi",
+    "rank": 71,
+    "name": "MangaKomi",
+    "url": "https://mangakomi.io/",
+    "domain": "mangakomi.io",
+    "icon_url": "https://static.everythingmoe.com/icons/mangakomi.png",
+    "is_new": false,
+    "pros": [
+      "Medium library"
+    ],
+    "cons": [
+      "Low popularity",
+      "Basic reader"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z",
+    "graveyard_category": "manga"
+  }
+]

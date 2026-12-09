@@ -1,0 +1,319 @@
+[
+  {
+    "slug": "prydwengg",
+    "rank": 1,
+    "name": "Prydwen.gg",
+    "url": "https://www.prydwen.gg/",
+    "domain": "prydwen.gg",
+    "icon_url": "https://static.everythingmoe.com/icons/prydwengg.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "news, tier lists and detailed guides for several Gacha games.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "gacharevenue",
+    "rank": 2,
+    "name": "Gacha Revenue Tracker",
+    "url": "https://revenue.ennead.cc/revenue",
+    "domain": "revenue.ennead.cc",
+    "icon_url": "https://static.everythingmoe.com/icons/gacharevenue.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Track and list gacha games revenue each month, view upcoming game releases, also view live streams gacha games",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "seelie",
+    "rank": 3,
+    "name": "SEELIE.me",
+    "url": "https://seelie.me/",
+    "domain": "seelie.me",
+    "icon_url": "https://static.everythingmoe.com/icons/seelie.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Database, event tracker, ascension planner, etc for several Hoyoverse games.",
+    "alt_links": [
+      {
+        "label": "HSR",
+        "url": "https://hsr.seelie.me/"
+      },
+      {
+        "label": "ZZZ",
+        "url": "https://zzz.seelie.me/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "wishsimulator",
+    "rank": 4,
+    "name": "Wish Simulator",
+    "url": "https://wishsimulator.app/",
+    "domain": "wishsimulator.app",
+    "icon_url": "https://static.everythingmoe.com/icons/wishsimulator.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Simulate pulling Genshin and Honkai Star Rail banners",
+    "alt_links": [
+      {
+        "label": "Star Rail",
+        "url": "https://hsr.wishsimulator.app/"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/Mantan21/Genshin-Impact-Wish-Simulator"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "umamoe",
+    "rank": 5,
+    "name": "uma.moe",
+    "url": "https://uma.moe/",
+    "domain": "uma.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/umamoe.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Uma Musume database, trainer search, and various other tools related with Uma Musume.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "wuwatracker",
+    "rank": 6,
+    "name": "WuWa Tracker",
+    "url": "https://wuwatracker.com/",
+    "domain": "wuwatracker.com",
+    "icon_url": "https://static.everythingmoe.com/icons/wuwatracker.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Wuthering Waves Resource & Companion. Pull tracker, statistics, event timeline, ascension planner, etc",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "game8",
+    "rank": 7,
+    "name": "Game8",
+    "url": "https://game8.co/",
+    "domain": "game8.co",
+    "icon_url": "https://static.everythingmoe.com/icons/game8.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "news, tier lists and detailed guides for several Gacha games. Not focused only on gacha but mostly it is.",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "stardb",
+    "rank": 8,
+    "name": "stardb.gg",
+    "url": "https://stardb.gg/",
+    "domain": "stardb.gg",
+    "icon_url": "https://static.everythingmoe.com/icons/stardb.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Hoyoverse games completionist community with tools, guides, stats, and leaderboards",
+    "alt_links": [
+      {
+        "label": "Guides",
+        "url": "https://stardb.gg/en/posts"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "wuwawiki",
+    "rank": 9,
+    "name": "WuWaWiki",
+    "url": "https://wuwawiki.com/",
+    "domain": "wuwawiki.com",
+    "icon_url": "https://static.everythingmoe.com/icons/wuwawiki.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Wuthering Waves team builder. Pull tracker, advice, tier list, etc",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "genshingg",
+    "rank": 10,
+    "name": "Genshin.gg",
+    "url": "https://genshin.gg/",
+    "domain": "genshin.gg",
+    "icon_url": "https://static.everythingmoe.com/icons/genshingg.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Database and Tier List for several HoYoverse games",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "encoremoe",
+    "rank": 11,
+    "name": "encore.moe",
+    "url": "https://encore.moe/",
+    "domain": "encore.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/encoremoe.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Wuthering Waves/Punishing Gray Raven database",
+    "alt_links": [
+      {
+        "label": "PGR",
+        "url": "https://pgr.encore.moe/"
+      },
+      {
+        "label": "Music",
+        "url": "https://doro.encore.moe/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "gachareddit",
+    "rank": 12,
+    "name": "r/gachagaming",
+    "url": "https://www.reddit.com/r/gachagaming/wiki/resource/related_subreddits/",
+    "domain": "reddit.com",
+    "icon_url": "https://static.everythingmoe.com/icons/reddit.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Subreddit for gacha gaming, also list of other related subreddit.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "ennead",
+    "rank": 13,
+    "name": "torikushiii",
+    "url": "https://ennead.cc/projects",
+    "domain": "ennead.cc",
+    "icon_url": "https://static.everythingmoe.com/icons/ennead.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Various tools about gacha games",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "gongeous",
+    "rank": 14,
+    "name": "gongeo.us",
+    "url": "https://gongeo.us/",
+    "domain": "gongeo.us",
+    "icon_url": "https://static.everythingmoe.com/icons/gongeous.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Infinity Nikki Resonance Tracker, History, and Statistics",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mygachalist",
+    "rank": 15,
+    "name": "MyGachaList",
+    "url": "https://mygachalist.com/",
+    "domain": "mygachalist.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mygachalist.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Gacha tracker site, kinda like MAL. Very few contents.",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "twintaillauncher",
+    "rank": 16,
+    "name": "Twintail Launcher",
+    "url": "https://twintaillauncher.app/",
+    "domain": "twintaillauncher.app",
+    "icon_url": "https://static.everythingmoe.com/icons/twintaillauncher.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Third-party desktop launcher for HoYoverse & KuroGame games",
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/TwintailTeam/TwintailLauncher"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "collapselauncher",
+    "rank": 17,
+    "name": "Collapse Launcher",
+    "url": "https://collapselauncher.com/",
+    "domain": "collapselauncher.com",
+    "icon_url": "https://static.everythingmoe.com/icons/collapselauncher.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Third-party desktop launcher for HoYoverse games",
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/CollapseLauncher/Collapse"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "launchermoe",
+    "rank": 18,
+    "name": "Launcher.moe",
+    "url": "https://launcher.moe/",
+    "domain": "launcher.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/default.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Third-party linux launcher for HoYoverse games",
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/an-anime-team"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]

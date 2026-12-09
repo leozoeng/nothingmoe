@@ -1,0 +1,535 @@
+[
+  {
+    "slug": "vndb",
+    "rank": 1,
+    "name": "Visual Novel DB",
+    "url": "https://vndb.org/",
+    "domain": "vndb.org",
+    "icon_url": "https://static.everythingmoe.com/icons/vndborg.png",
+    "is_new": false,
+    "pros": [
+      "Largest VN database",
+      "Detailed information & tags filtering",
+      "Provides links to download page / official store"
+    ],
+    "cons": [
+      "Very old UI",
+      "Hard to use"
+    ],
+    "note": "note : This website provides complete list of game releases. official, unofficial, everything. VNDB Lite is an unofficial android app",
+    "alt_links": [
+      {
+        "label": "VN index",
+        "url": "https://vndb.org/v"
+      },
+      {
+        "label": "VNDB Lite App",
+        "url": "https://daniel-c-j.github.io/vndb-lite/"
+      }
+    ],
+    "comment_count": 5,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "dlsite",
+    "rank": 2,
+    "name": "DLsite",
+    "url": "https://www.dlsite.com/",
+    "domain": "dlsite.com",
+    "icon_url": "https://static.everythingmoe.com/icons/dlsite.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Large library",
+      "Safe no virus",
+      "Free demo available"
+    ],
+    "cons": [
+      "Need to pay for each item"
+    ],
+    "note": "Official store for downloading Japanese Doujin games, and H-Games",
+    "alt_links": [],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangagamer",
+    "rank": 3,
+    "name": "MangaGamer",
+    "url": "https://www.mangagamer.com/",
+    "domain": "mangagamer.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangagamer.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "DRM free",
+      "Safe no virus",
+      "Some free option available"
+    ],
+    "cons": [
+      "Need to pay for each item",
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "NSFW Section",
+        "url": "https://www.mangagamer.com/r18/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "avn",
+    "rank": 13,
+    "name": "AndroidVisualNovels",
+    "url": "https://avn2pointzero.wordpress.com/",
+    "domain": "avn2pointzero.wordpress.com",
+    "icon_url": "https://static.everythingmoe.com/icons/androidvisualnovels2.png",
+    "is_new": false,
+    "pros": [
+      "Android VN DDL",
+      "Provides direct link (no shrotlink)"
+    ],
+    "cons": [
+      "DL using third party provider",
+      "Android only"
+    ],
+    "note": "note: Main blog require sign-in to bypass blogspot age restriction",
+    "alt_links": [
+      {
+        "label": "Main blog",
+        "url": "https://androidvisualnovels.blogspot.com/"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "rroms",
+    "rank": 14,
+    "name": "r/Roms Megathread",
+    "url": "https://r-roms.github.io/",
+    "domain": "r-roms.github.io",
+    "icon_url": "https://static.everythingmoe.com/icons/rroms.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "Contain various info & links to download and play ROM / emulation games from Internet Archive, Erista, or other places",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hshop",
+    "rank": 15,
+    "name": "Erista",
+    "url": "https://erista.me/",
+    "domain": "erista.me",
+    "icon_url": "https://static.everythingmoe.com/icons/hshop.png",
+    "is_new": false,
+    "pros": [
+      "ROM games preservation",
+      "Large collection"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "hShop",
+        "url": "https://hshop.erista.me/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "jastusa",
+    "rank": 21,
+    "name": "JAST",
+    "url": "https://jastusa.com/",
+    "domain": "jastusa.com",
+    "icon_url": "https://static.everythingmoe.com/icons/jastusa.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "DRM free",
+      "Safe no virus"
+    ],
+    "cons": [
+      "Need to pay for each item",
+      "Small library"
+    ],
+    "note": "note: This localizer's own website",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "desonovel",
+    "rank": 22,
+    "name": "Deso Novel",
+    "url": "https://desonovel.vnlx.org/",
+    "domain": "desonovel.vnlx.org",
+    "icon_url": "https://static.everythingmoe.com/icons/desonovelvnlx.png",
+    "is_new": false,
+    "pros": [
+      "Provides GD DL links",
+      "Focus on Visual Novel"
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "doujinstylegame",
+    "rank": 23,
+    "name": "DoujinStyle",
+    "url": "https://doujinstyle.com/",
+    "domain": "doujinstyle.com",
+    "icon_url": "https://static.everythingmoe.com/icons/doujinstyle.png",
+    "is_new": false,
+    "pros": [
+      "Super easy & quick to download",
+      "Large collection for its niche",
+      "Community focused"
+    ],
+    "cons": [
+      "Doujin games only"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "yinghu",
+    "rank": 24,
+    "name": "yinghu.asia",
+    "url": "https://galsakura.kdns.fr/",
+    "domain": "galsakura.kdns.fr",
+    "icon_url": "https://static.everythingmoe.com/icons/yinghu.png",
+    "is_new": false,
+    "pros": [
+      "Provides direct DDL (FTP style)",
+      "Focus on galgame & VN"
+    ],
+    "cons": [
+      "A bit hard to navigate"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "nav index",
+        "url": "https://nav.yinghu.asia/"
+      },
+      {
+        "label": "links",
+        "url": "https://auroralili.cloudns.ch/"
+      },
+      {
+        "label": "freem backup",
+        "url": "https://auroralili.cloudns.ch/freem.html"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "betterrepack",
+    "rank": 25,
+    "name": "BetterRepack",
+    "url": "https://dl.betterrepack.com/",
+    "domain": "dl.betterrepack.com",
+    "icon_url": "https://static.everythingmoe.com/icons/betterrepack.png",
+    "is_new": false,
+    "pros": [
+      "Provides updates patch",
+      "Good track record"
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "public dl",
+        "url": "https://dl.betterrepack.com/public/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "japanesepccompendium",
+    "rank": 28,
+    "name": "JP Compendium",
+    "url": "https://japanesepccompendium.blogspot.com/",
+    "domain": "japanesepccompendium.blogspot.com",
+    "icon_url": "https://static.everythingmoe.com/icons/japanesepccompendium.png",
+    "is_new": false,
+    "pros": [
+      "Japanese retro games & emulator DDL"
+    ],
+    "cons": [
+      "Very niche",
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Emulators",
+        "url": "https://japanesepccompendium.blogspot.com/p/emulators.html"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "craneanime",
+    "rank": 29,
+    "name": "Craneanime",
+    "url": "https://blog.craneanime.xyz/",
+    "domain": "blog.craneanime.xyz",
+    "icon_url": "https://static.everythingmoe.com/icons/craneanime.png",
+    "is_new": false,
+    "pros": [
+      "Mostly no shortlink"
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": "note: Download & extract require password, it's provided in the FAQ of the site",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "visualdise",
+    "rank": 30,
+    "name": "VisualDise",
+    "url": "https://visualdise.blogspot.com/",
+    "domain": "visualdise.blogspot.com",
+    "icon_url": "https://static.everythingmoe.com/icons/visualdise.png",
+    "is_new": false,
+    "pros": [
+      "Direct GD & mirror link",
+      "Detailed install guide"
+    ],
+    "cons": [
+      "Very small library (just personal blog)",
+      "Android only"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "qooapp",
+    "rank": 31,
+    "name": "QooApp",
+    "url": "https://www.qoo-app.com/en",
+    "domain": "qoo-app.com",
+    "icon_url": "https://static.everythingmoe.com/icons/qooapp.png",
+    "is_new": false,
+    "pros": [
+      "Discover anime themed games",
+      "Community focused"
+    ],
+    "cons": [
+      "Focus only on mobile games"
+    ],
+    "note": "This is a platform specializing in ACG and otaku cultures (mostly gacha games)",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "g123jp",
+    "rank": 32,
+    "name": "G123",
+    "url": "https://g123.jp/",
+    "domain": "g123.jp",
+    "icon_url": "https://static.everythingmoe.com/icons/g123jp.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Play anime browser games without install"
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "sekaiproject",
+    "rank": 35,
+    "name": "SekaiProject",
+    "url": "https://sekaiproject.com/",
+    "domain": "sekaiproject.com",
+    "icon_url": "https://static.everythingmoe.com/icons/sekaiproject.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Safe no virus"
+    ],
+    "cons": [
+      "Need to pay for each item",
+      "Small library"
+    ],
+    "note": "note: This localizer's own website",
+    "alt_links": [
+      {
+        "label": "nsfw",
+        "url": "https://denpasoft.com/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kaguragames",
+    "rank": 36,
+    "name": "KaguraGames",
+    "url": "https://www.kaguragames.com/shop/?orderby=popularity",
+    "domain": "kaguragames.com",
+    "icon_url": "https://static.everythingmoe.com/icons/kaguragames.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Safe no virus"
+    ],
+    "cons": [
+      "Need to pay for each item",
+      "Small library"
+    ],
+    "note": "note: This localizer's own website",
+    "alt_links": [
+      {
+        "label": "Home",
+        "url": "https://www.kaguragames.com/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "shiravune",
+    "rank": 37,
+    "name": "Shiravune",
+    "url": "https://shiravune.com/",
+    "domain": "shiravune.com",
+    "icon_url": "https://static.everythingmoe.com/icons/shiravune.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Safe no virus"
+    ],
+    "cons": [
+      "Need to pay for each item",
+      "Very small library"
+    ],
+    "note": "note: This localizer's own website",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "retrogametalk",
+    "rank": 38,
+    "name": "RetroGameTalk",
+    "url": "https://retrogametalk.com/",
+    "domain": "retrogametalk.com",
+    "icon_url": "https://static.everythingmoe.com/icons/retrogametalk.png",
+    "is_new": false,
+    "pros": [
+      "Extensive guide & discussion",
+      "Decent library"
+    ],
+    "cons": [
+      "Must register to view links and repository",
+      "Forum format",
+      "Retro game only"
+    ],
+    "note": "note: Formerly known as CDromance",
+    "alt_links": [
+      {
+        "label": "Repository",
+        "url": "https://retrogametalk.com/repository/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "axekin",
+    "rank": 39,
+    "name": "Axekin",
+    "url": "https://www.axekin.com/",
+    "domain": "axekin.com",
+    "icon_url": "https://static.everythingmoe.com/icons/axekin.png",
+    "is_new": false,
+    "pros": [
+      "Console games & emulator DDL"
+    ],
+    "cons": [
+      "New site"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "epicroms",
+    "rank": 40,
+    "name": "EpicRoms",
+    "url": "https://epicroms.net/",
+    "domain": "epicroms.net",
+    "icon_url": "https://static.everythingmoe.com/icons/epicroms.png",
+    "is_new": false,
+    "pros": [
+      "Console games & emulator DDL"
+    ],
+    "cons": [
+      "Use third party host"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "romshq",
+    "rank": 41,
+    "name": "Romslab",
+    "url": "https://romslab.com/",
+    "domain": "romslab.com",
+    "icon_url": "https://static.everythingmoe.com/icons/romshq.png",
+    "is_new": false,
+    "pros": [
+      "Console games & emulator DDL"
+    ],
+    "cons": [
+      "Use third party host"
+    ],
+    "note": "note: RomsHQ is different and less general site",
+    "alt_links": [
+      {
+        "label": "RomsHQ",
+        "url": "https://romshq.com/"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "external_id": "413182215",
+    "site_slug": "4anime",
+    "parent_id": null,
+    "username": "x:agreatchaos",
+    "avatar_url": "XRF9R3UWFM",
+    "message": "missing u rn </3",
+    "votes": 1,
+    "created_at": "2026-05-12T22:40:25.000Z",
+    "first_seen_at": "2026-12-09T00:45:25.824Z",
+    "last_seen_at": "2026-12-09T00:45:25.824Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "297186155",
+    "site_slug": "4anime",
+    "parent_id": "6538188201",
+    "username": "d:emmaforever.187",
+    "avatar_url": null,
+    "message": "https://aniwatch.co.at/attack-on-titan-season-3-episode-1-english-subbed/           i got a new website",
+    "votes": 1,
+    "created_at": "2026-05-12T09:20:50.000Z",
+    "first_seen_at": "2026-12-09T00:45:25.824Z",
+    "last_seen_at": "2026-12-09T00:45:25.824Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "825608770",
+    "site_slug": "4anime",
+    "parent_id": "6538188201",
+    "username": "x:never_mind_you",
+    "avatar_url": null,
+    "message": "it is okay to use the 4anime.gg website then? to make an account and everything",
+    "votes": 0,
+    "created_at": "2026-03-15T19:05:47.000Z",
+    "first_seen_at": "2026-12-09T00:45:25.824Z",
+    "last_seen_at": "2026-12-09T00:45:25.824Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "6538188201",
+    "site_slug": "4anime",
+    "parent_id": "6537968981",
+    "username": "everythingmoe",
+    "avatar_url": "D3FPE9SH9Y",
+    "message": "<p>no, it's HiAnime, the branding is fake, that site is not 4anime.<br> <a href=\"https://everythingmoe.com/s/Aniwatch\" rel=\"nofollow noopener\" target=\"_blank\" title=\"https://everythingmoe.com/s/Aniwatch\">https://everythingmoe.com/s/Aniwatch</a></p>",
+    "votes": 1,
+    "created_at": "2024-08-29T09:17:01.000Z",
+    "first_seen_at": "2026-12-09T00:45:25.824Z",
+    "last_seen_at": "2026-12-09T00:45:25.824Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "6537968981",
+    "site_slug": "4anime",
+    "parent_id": null,
+    "username": "Xeogin",
+    "avatar_url": "LCGJG1TNVQ",
+    "message": "<p>Looks like it's back:  <a href=\"https://4anime.gg/recently-updated\" rel=\"nofollow noopener\" target=\"_blank\" title=\"https://4anime.gg/recently-updated\">https://4anime.gg/recently-updated</a></p>",
+    "votes": -1,
+    "created_at": "2024-08-28T23:10:27.000Z",
+    "first_seen_at": "2026-12-09T00:45:25.824Z",
+    "last_seen_at": "2026-12-09T00:45:25.824Z",
+    "deleted_upstream": false
+  }
+]

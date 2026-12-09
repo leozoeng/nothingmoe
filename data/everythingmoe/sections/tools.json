@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "ublockorigin",
+    "rank": 1,
+    "name": "uBlock Origin",
+    "url": "https://ublockorigin.com/",
+    "domain": "ublockorigin.com",
+    "icon_url": "https://static.everythingmoe.com/icons/ublockorigin.png",
+    "is_new": false,
+    "pros": [
+      "Block ads & trackers",
+      "Very effective & efficient",
+      "Open source"
+    ],
+    "cons": [
+      "Low support on mobile devices"
+    ],
+    "note": "note: You can install extension on Firefox android. Lite version is not as good.",
+    "alt_links": [
+      {
+        "label": "Lite",
+        "url": "https://github.com/uBlockOrigin/uBOL-home"
+      }
+    ],
+    "comment_count": 6,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "vpnservice",
+    "rank": 2,
+    "name": "VPN Service",
+    "url": "https://en.wikipedia.org/wiki/VPN_service",
+    "domain": "en.wikipedia.org",
+    "icon_url": "https://static.everythingmoe.com/icons/wiki.png",
+    "is_new": false,
+    "pros": [
+      "Bypass region locked content",
+      "Bypass government censorship",
+      "Hide activity from your ISP"
+    ],
+    "cons": [
+      "Good VPN require paid subscription",
+      "Some licensed websites block VPN usage"
+    ],
+    "note": "VPN is also used to avoid problem with your ISP when torrenting.",
+    "alt_links": [
+      {
+        "label": "ProtonVPN",
+        "url": "https://protonvpn.com/"
+      },
+      {
+        "label": "1.1.1.1",
+        "url": "https://one.one.one.one/"
+      },
+      {
+        "label": "Mullvad",
+        "url": "https://mullvad.net/en"
+      },
+      {
+        "label": "IVPN",
+        "url": "https://ivpn.net/"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "adguard",
+    "rank": 3,
+    "name": "AdGuard",
+    "url": "https://adguard.com/",
+    "domain": "adguard.com",
+    "icon_url": "https://static.everythingmoe.com/icons/adguard.png",
+    "is_new": false,
+    "pros": [
+      "Block ads & trackers",
+      "Cross platform support"
+    ],
+    "cons": [
+      "Less effective than uBlock Origin"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "AdGuard DNS",
+        "url": "https://adguard-dns.io/"
+      }
+    ],
+    "comment_count": 5,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]

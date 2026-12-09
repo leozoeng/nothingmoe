@@ -1,0 +1,369 @@
+[
+  {
+    "slug": "animekhor",
+    "rank": 1,
+    "name": "AnimeKhor",
+    "url": "https://animekhor.org/",
+    "domain": "animekhor.org",
+    "icon_url": "https://static.everythingmoe.com/icons/animekhor.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Large donghua library",
+      "Multiple player options"
+    ],
+    "cons": [],
+    "note": "note: its own original fansub",
+    "alt_links": [
+      {
+        "label": "A-Z List",
+        "url": "https://animekhor.org/a-z-lists/"
+      }
+    ],
+    "comment_count": 12,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "AnimeXin",
+    "rank": 2,
+    "name": "AnimeXin",
+    "url": "https://animexin.dev/",
+    "domain": "animexin.dev",
+    "icon_url": "https://static.everythingmoe.com/icons/animexin.jpg",
+    "is_new": false,
+    "pros": [
+      "High quality subs",
+      "Multiple player options",
+      "Multiple language supported"
+    ],
+    "cons": [
+      "Not as many language options as LManime",
+      "Bad ads"
+    ],
+    "note": "note: its own original fansub",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "youtubedonghua",
+    "rank": 3,
+    "name": "YouTube",
+    "url": "https://youtube.com/",
+    "domain": "youtube.com",
+    "icon_url": "https://static.everythingmoe.com/icons/yt.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Free donghua available",
+      "Easy to use & very popular"
+    ],
+    "cons": [
+      "License restricted / region lock",
+      "Need membership on some donghua episodes"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Bilibili",
+        "url": "https://www.youtube.com/@MadeByBilibili"
+      },
+      {
+        "label": "Tencent",
+        "url": "https://www.youtube.com/@TencentVideoAnimation/playlists"
+      },
+      {
+        "label": "YOUKU",
+        "url": "https://www.youtube.com/@youkuanimation"
+      },
+      {
+        "label": "iQIYI",
+        "url": "https://www.youtube.com/@iQIYIAnimation"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "LManime",
+    "rank": 4,
+    "name": "LManime",
+    "url": "https://lmanime.com/",
+    "domain": "lmanime.com",
+    "icon_url": "https://static.everythingmoe.com/icons/lmanime.png",
+    "is_new": false,
+    "pros": [
+      "High quality subs",
+      "Multiple player options",
+      "Multiple language supported"
+    ],
+    "cons": [
+      "Slow release",
+      "Smaller library",
+      "Bad ads"
+    ],
+    "note": "note: its own original fansub",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "donghuastream",
+    "rank": 5,
+    "name": "DonghuaStream",
+    "url": "https://donghuastream.org/",
+    "domain": "donghuastream.org",
+    "icon_url": "https://static.everythingmoe.com/icons/donghuastream.png",
+    "is_new": false,
+    "pros": [
+      "Soft-sub, multi languages",
+      "Provide 4k resolution"
+    ],
+    "cons": [
+      "Low quality subs"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 12,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animecube",
+    "rank": 6,
+    "name": "Anime Cube",
+    "url": "https://animecube.live/",
+    "domain": "animecube.live",
+    "icon_url": "https://static.everythingmoe.com/icons/animecube.png",
+    "is_new": false,
+    "pros": [
+      "Decent translations",
+      "Nice interface",
+      "Original fansub"
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": "note: Good for watching recent release.",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "donghuanation",
+    "rank": 7,
+    "name": "DonghuaNation",
+    "url": "https://donghuanation.com/",
+    "domain": "donghuanation.com",
+    "icon_url": "https://static.everythingmoe.com/icons/donghuanation.png",
+    "is_new": false,
+    "pros": [
+      "Multiple player options",
+      "Multiple language supported"
+    ],
+    "cons": [],
+    "note": "note: incomplete review. This site use their own videos with third party players.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animekill",
+    "rank": 8,
+    "name": "AnimeKill",
+    "url": "https://animekill.com/",
+    "domain": "animekill.com",
+    "icon_url": "https://static.everythingmoe.com/icons/animekill.png",
+    "is_new": false,
+    "pros": [
+      "Large donghua library",
+      "Multiple player options"
+    ],
+    "cons": [
+      "Buggy website"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "luciferdonghua",
+    "rank": 9,
+    "name": "LuciferDonghua",
+    "url": "https://luciferdonghua.org/",
+    "domain": "luciferdonghua.org",
+    "icon_url": "https://static.everythingmoe.com/icons/luciferdonghua.png",
+    "is_new": false,
+    "pros": [
+      "Fast release",
+      "Long track record",
+      "Original fansub"
+    ],
+    "cons": [
+      "Bad ads"
+    ],
+    "note": "note: Other domain is likely just copycat.",
+    "alt_links": [
+      {
+        "label": ".in",
+        "url": "https://luciferdonghua.in"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anime4i",
+    "rank": 10,
+    "name": "Anime4i",
+    "url": "https://anime4i.com/",
+    "domain": "anime4i.com",
+    "icon_url": "https://static.everythingmoe.com/icons/anime4i.png",
+    "is_new": false,
+    "pros": [
+      "Fast release",
+      "Original fansub",
+      "Couple server options"
+    ],
+    "cons": [
+      "Low quality subs"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "naruldonghua",
+    "rank": 11,
+    "name": "NarulDonghua",
+    "url": "https://naruldonghua.com/",
+    "domain": "naruldonghua.com",
+    "icon_url": "https://static.everythingmoe.com/icons/naruldonghua.png",
+    "is_new": false,
+    "pros": [
+      "Larger library",
+      "Decent translation",
+      "Also provides chinese anicomics"
+    ],
+    "cons": [
+      "Bad ads",
+      "Some show isn't translated"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "chikianimation",
+    "rank": 12,
+    "name": "ChikiAnimation",
+    "url": "https://chikianimation.online/",
+    "domain": "chikianimation.online",
+    "icon_url": "https://static.everythingmoe.com/icons/chikianimation.png",
+    "is_new": false,
+    "pros": [
+      "Split site focus on 2D (Anicomics) and Donghua",
+      "Keeps up with latest episodes"
+    ],
+    "cons": [
+      "Low quality translations",
+      "Anti-adblock"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "2D",
+        "url": "https://chikianimation.com/"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "donghuaworld",
+    "rank": 13,
+    "name": "DonghuaWorld",
+    "url": "https://donghuaworld.com/",
+    "domain": "donghuaworld.com",
+    "icon_url": "https://static.everythingmoe.com/icons/donghuaworld.png",
+    "is_new": false,
+    "pros": [
+      "Also provides chinese anicomics"
+    ],
+    "cons": [
+      "Low quality subs",
+      "Few server options"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "dongstream",
+    "rank": 14,
+    "name": "Dongstream",
+    "url": "https://dongstream.com/",
+    "domain": "dongstream.com",
+    "icon_url": "https://static.everythingmoe.com/icons/dongstream.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: no review yet.",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "cksub",
+    "rank": 15,
+    "name": "Donghua4K",
+    "url": "https://donghua4k.net/",
+    "domain": "donghua4k.net",
+    "icon_url": "https://static.everythingmoe.com/icons/dongsub.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: no review yet. Previously known as CKSub",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "wowtopix",
+    "rank": 16,
+    "name": "WowTopix",
+    "url": "https://wowtopix.com/",
+    "domain": "wowtopix.com",
+    "icon_url": "https://static.everythingmoe.com/icons/wowtopix.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: Most likely scrape / re-embed <a href=\"/s/anime4i\">Anime4i</a>",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mydonghua",
+    "rank": 17,
+    "name": "MyDonghua",
+    "url": "https://mydonghua.com/",
+    "domain": "mydonghua.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mydonghua.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: Was redirect to reeak, which embed Anime4i stream",
+    "alt_links": [
+      {
+        "label": "ReeAK",
+        "url": "https://www.reeak.com/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]

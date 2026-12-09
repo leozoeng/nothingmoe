@@ -1,0 +1,249 @@
+[
+  {
+    "slug": "ezcosplay",
+    "rank": 1,
+    "name": "EZ Cosplay",
+    "url": "https://ezcosplay.com/",
+    "domain": "ezcosplay.com",
+    "icon_url": "https://static.everythingmoe.com/icons/ezcosplay.png",
+    "is_new": false,
+    "pros": [
+      "High Variety",
+      "Strong Anime focus",
+      "Custom sizing",
+      "Gender Options"
+    ],
+    "cons": [
+      "Overwhelming Website",
+      "Inconsistent Quality",
+      "Long processing times",
+      "Slow Customer Service",
+      "2-4 weeks production for non in-stock items"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "miccostumes",
+    "rank": 2,
+    "name": "MicCostumes",
+    "url": "https://miccostumes.com/",
+    "domain": "miccostumes.com",
+    "icon_url": "https://static.everythingmoe.com/icons/miccostumes.png",
+    "is_new": false,
+    "pros": [
+      "High variety",
+      "Fast shipping",
+      "Good Customer Service",
+      "Affordable prices",
+      "Gender Options"
+    ],
+    "cons": [
+      "Preorder and delivery issues",
+      "Inconsistent quality control",
+      "Problems with returns"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "moeflavor",
+    "rank": 3,
+    "name": "MoeFlavor",
+    "url": "https://moeflavor.com/",
+    "domain": "moeflavor.com",
+    "icon_url": "https://static.everythingmoe.com/icons/moeflavor.png",
+    "is_new": false,
+    "pros": [
+      "Exceptional quality & unique Designs",
+      "Comfortable and adjustable",
+      "Plus-size friendly",
+      "Good customer service",
+      "Fast shipping"
+    ],
+    "cons": [
+      "Occasional minor quality issues",
+      "Tracking inaccuracies"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "MoeFlavor International",
+        "url": "https://intl.moeflavor.com"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "uwowocosplay",
+    "rank": 4,
+    "name": "Uwowo Cosplay",
+    "url": "https://uwowocosplay.com/",
+    "domain": "uwowocosplay.com",
+    "icon_url": "https://static.everythingmoe.com/icons/uwowocosplay.png",
+    "is_new": false,
+    "pros": [
+      "Good Quality",
+      "Good customer service",
+      "Fast shipping"
+    ],
+    "cons": [
+      "Decline in quality recently",
+      "Sizing inaccuracies",
+      "Poor customer service for refunds"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "rolecosplay",
+    "rank": 5,
+    "name": "Role Cosplay",
+    "url": "https://rolecosplay.com/",
+    "domain": "rolecosplay.com",
+    "icon_url": "https://static.everythingmoe.com/icons/rolecosplay.png",
+    "is_new": false,
+    "pros": [
+      "High Variety",
+      "Strong Anime focus",
+      "Good Quality",
+      "Fast Shipping",
+      "Flexible payments",
+      "Gender Options"
+    ],
+    "cons": [
+      "Shipping delays",
+      "Poor customer service",
+      "Damaged products occasionally"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "dokidokicos",
+    "rank": 6,
+    "name": "DokiDoki Cosplay",
+    "url": "https://dokidokicos.com/",
+    "domain": "dokidokicos.com",
+    "icon_url": "https://static.everythingmoe.com/icons/dokidokicos.png",
+    "is_new": false,
+    "pros": [
+      "Excellent quality in Special Rare line",
+      "High Quality designs",
+      "Good wigs as specialty",
+      "Affordable options",
+      "Fast shipping"
+    ],
+    "cons": [
+      "Mixed customer service",
+      "Delays with Deliveries and Refunds",
+      "Broken accessories",
+      "Difficult returns"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "cosrea",
+    "rank": 7,
+    "name": "CosRea",
+    "url": "https://cosrea.com/",
+    "domain": "cosrea.com",
+    "icon_url": "https://static.everythingmoe.com/icons/cosrea.png",
+    "is_new": false,
+    "pros": [
+      "Very High quality",
+      "High Variety",
+      "Free Custom Sizing"
+    ],
+    "cons": [
+      "No filtering options",
+      "2-4 weeks production time",
+      "Mixed ratings"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "meowcos",
+    "rank": 8,
+    "name": "Meowcos",
+    "url": "https://www.meowcos.com/",
+    "domain": "meowcos.com",
+    "icon_url": "https://static.everythingmoe.com/icons/meowcos.png",
+    "is_new": false,
+    "pros": [
+      "Wide range of gothic and kawaii clothing",
+      "Features well-known and indie brands",
+      "Unique alternative fashion focus"
+    ],
+    "cons": [
+      "Potential NSFW content not clearly labeled",
+      "Limited cosplay-specific items"
+    ],
+    "note": "Specializes in gothic dresses and kawaii fashion",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "simcosplay",
+    "rank": 9,
+    "name": "Sim Cosplay",
+    "url": "https://simcosplay.com/",
+    "domain": "simcosplay.com",
+    "icon_url": "https://static.everythingmoe.com/icons/simcosplay.png",
+    "is_new": false,
+    "pros": [
+      "Easy navigation",
+      "Very High Quality",
+      "Quick Shipping for in-stock items",
+      "Competitive pricing"
+    ],
+    "cons": [
+      "No custom sizing",
+      "Polarized reviews on service",
+      "Smaller selection"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "procosplay",
+    "rank": 10,
+    "name": "Pro Cosplay",
+    "url": "https://www.procosplay.com/",
+    "domain": "procosplay.com",
+    "icon_url": "https://static.everythingmoe.com/icons/procosplay.png",
+    "is_new": false,
+    "pros": [
+      "Costumes for all ages",
+      "Custom sizing"
+    ],
+    "cons": [
+      "Long turnaround times",
+      "Strict refund policy",
+      "High shipping costs",
+      "Mixed quality reviews"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]

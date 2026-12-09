@@ -1,0 +1,1564 @@
+[
+  {
+    "slug": "novelarchive",
+    "rank": 1,
+    "name": "NovelArchive",
+    "url": "https://novelarchive.st/",
+    "domain": "novelarchive.st",
+    "icon_url": "https://static.everythingmoe.com/icons/novelarchive.png",
+    "is_new": false,
+    "pros": [
+      "Very large library",
+      "Archiving from multiple sources"
+    ],
+    "cons": [
+      "Basic reader"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 64,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "novelarrow",
+    "rank": 2,
+    "name": "Novel Ping",
+    "url": "https://novelping.com/",
+    "domain": "novelping.com",
+    "icon_url": "https://static.everythingmoe.com/icons/novelping.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Decently popular",
+      "Customizable reader"
+    ],
+    "cons": [
+      "Paywall some chapters"
+    ],
+    "note": "note: Related with Novel Bin",
+    "alt_links": [
+      {
+        "label": "Novel Arrow",
+        "url": "https://novelarrow.com/"
+      }
+    ],
+    "comment_count": 5,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "lightnovelworldorg",
+    "rank": 3,
+    "name": "Chikari Novel",
+    "url": "https://chikari.moe/search?type=novel",
+    "domain": "chikari.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/chikari.png",
+    "is_new": false,
+    "pros": [
+      "Decent interface",
+      "Good text-to-speech support",
+      "Medium library"
+    ],
+    "cons": [],
+    "note": "note: Previously known as lightnovelworld.org, site merged with Chikari. This is unrelated with original <a href=\"/s/lightnovelpub\">LightNovelWorld</a>. Merge didn't transfer all the content.",
+    "alt_links": [
+      {
+        "label": "lightnovelworld.org",
+        "url": "https://lightnovelworld.org/"
+      }
+    ],
+    "comment_count": 15,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "novelfire",
+    "rank": 4,
+    "name": "Novel Phoenix",
+    "url": "https://novelphoenix.com/",
+    "domain": "novelphoenix.com",
+    "icon_url": "https://static.everythingmoe.com/icons/novelfire.png",
+    "is_new": false,
+    "pros": [
+      "Similar with LightNovelWorld",
+      "Large library",
+      "Text-to-speech support",
+      "Multi language support",
+      "Decently popular"
+    ],
+    "cons": [
+      "Text-to-speech low quality",
+      "Remove some korean novels"
+    ],
+    "note": "note: Formerly known as NovelFire",
+    "alt_links": [
+      {
+        "label": "NovelFire",
+        "url": "https://novelfire.net/home"
+      },
+      {
+        "label": "findnovel",
+        "url": "https://findnovel.net/home"
+      },
+      {
+        "label": "pandanovel",
+        "url": "https://pandanovel.co/home"
+      }
+    ],
+    "comment_count": 49,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "bunkobon",
+    "rank": 5,
+    "name": "bunkobon",
+    "url": "https://bunkobon.moe/",
+    "domain": "bunkobon.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/bunkobon.png",
+    "is_new": true,
+    "pros": [
+      "Very large JP novels library",
+      "Provides EPUB download & reader",
+      "Nice interface & reader"
+    ],
+    "cons": [
+      "New site"
+    ],
+    "note": "note: Mostly JP Novel RAWs, but EN TL also available, mostly official TL.",
+    "alt_links": [],
+    "comment_count": 6,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "novelbuddy",
+    "rank": 6,
+    "name": "NovelBuddy",
+    "url": "https://novelbuddy.me/home",
+    "domain": "novelbuddy.me",
+    "icon_url": "https://static.everythingmoe.com/icons/novelbuddy.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Text-to-speech support",
+      "Tag filtering"
+    ],
+    "cons": [
+      "Some are low quality translation"
+    ],
+    "note": "note: Made by same people who made mangabuddy.",
+    "alt_links": [
+      {
+        "label": "novelbuddy.io",
+        "url": "https://novelbuddy.io/"
+      },
+      {
+        "label": "lightnovelpub.io",
+        "url": "https://lightnovelpub.io/"
+      },
+      {
+        "label": "novelfab",
+        "url": "https://novelfab.com/"
+      }
+    ],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "bookwalker2",
+    "rank": 7,
+    "name": "Bookwalker",
+    "url": "https://bookwalker.com/",
+    "domain": "bookwalker.com",
+    "icon_url": "https://static.everythingmoe.com/icons/bookwalker.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "High quality",
+      "Free to read some light novel/manga",
+      "No monthly subscription"
+    ],
+    "cons": [
+      "Per-item based purchase",
+      "Need to pay for most content"
+    ],
+    "note": "note: Official store from KADOKAWA. JP website have more content. Manga can be read offline with any reader that supports LCP DRM.",
+    "alt_links": [
+      {
+        "label": "JP ver",
+        "url": "https://bookwalker.jp/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "jnovelclub",
+    "rank": 8,
+    "name": "J-Novel Club",
+    "url": "https://j-novel.club/",
+    "domain": "j-novel.club",
+    "icon_url": "https://static.everythingmoe.com/icons/jnovelclub.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "High quality",
+      "Free preview available for all",
+      "Read parts as they're translated before published"
+    ],
+    "cons": [
+      "Small library",
+      "Require membership to read all parts",
+      "Completed series require purchase per-item"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "How it works",
+        "url": "https://www.reddit.com/r/LightNovels/comments/8c91v7/considering_to_sign_up_for_a_subscription_at/"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "noveli",
+    "rank": 9,
+    "name": "Novelito",
+    "url": "https://noveli.to/",
+    "domain": "noveli.to",
+    "icon_url": "https://static.everythingmoe.com/icons/noveli.png",
+    "is_new": true,
+    "pros": [
+      "Large library",
+      "Reupload from multiple sources",
+      "text-to-speech support"
+    ],
+    "cons": [
+      "Very new site"
+    ],
+    "note": "note: Some of the novels are exclusive and translated by AI",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "lnori",
+    "rank": 10,
+    "name": "Lnori",
+    "url": "https://lnori.com/",
+    "domain": "lnori.com",
+    "icon_url": "https://static.everythingmoe.com/icons/lnori.png",
+    "is_new": false,
+    "pros": [
+      "High quality curated LN",
+      "Provide EPUB download"
+    ],
+    "cons": [
+      "Very small library"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "DDL index",
+        "url": "https://files.lnori.com/"
+      }
+    ],
+    "comment_count": 8,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "cyrisia",
+    "rank": 11,
+    "name": "Cyrisia",
+    "url": "https://cyrisia.com/",
+    "domain": "cyrisia.com",
+    "icon_url": "https://static.everythingmoe.com/icons/cyrisia.png",
+    "is_new": false,
+    "pros": [
+      "High quality LN and ton of Web novel",
+      "Well organized",
+      "Nice interface"
+    ],
+    "cons": [],
+    "note": "note: Also provides some manga",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "noveldex",
+    "rank": 12,
+    "name": "NovelDex",
+    "url": "https://noveldex.io/",
+    "domain": "noveldex.io",
+    "icon_url": "https://static.everythingmoe.com/icons/noveldex.png",
+    "is_new": false,
+    "pros": [
+      "Relatively maintained translation quality",
+      "Medium library",
+      "Text-to-speech support"
+    ],
+    "cons": [
+      "Missing several popular novels",
+      "Paywal a lot of recent chapters"
+    ],
+    "note": "note: Mostly only korean novels. Translation quality vary between translators. Also have some official TL.",
+    "alt_links": [],
+    "comment_count": 9,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "innread",
+    "rank": 13,
+    "name": "FreeWebNovel",
+    "url": "https://freewebnovel.com/",
+    "domain": "freewebnovel.com",
+    "icon_url": "https://static.everythingmoe.com/icons/freewebnovel.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Medium library",
+      "Customizable reader"
+    ],
+    "cons": [
+      "Basic features"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "BedNovel",
+        "url": "https://bednovel.com/"
+      },
+      {
+        "label": "LibRead",
+        "url": "https://libread.com/"
+      },
+      {
+        "label": "novellive",
+        "url": "https://novellive.app/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "wuxiap",
+    "rank": 14,
+    "name": "Wuxia Box",
+    "url": "https://www.wuxiabox.com/",
+    "domain": "wuxiabox.com",
+    "icon_url": "https://static.everythingmoe.com/icons/wuxiap.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Customizable reader"
+    ],
+    "cons": [
+      "Very basic filtering",
+      "Hard to use search"
+    ],
+    "note": "note: Formerly known as readwn.com & WuxiaP",
+    "alt_links": [
+      {
+        "label": "fanmtl",
+        "url": "https://www.fanmtl.com/"
+      },
+      {
+        "label": "wuxiaspot",
+        "url": "https://www.wuxiaspot.com/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "wuxiaclick",
+    "rank": 15,
+    "name": "WuxiaClick",
+    "url": "https://wuxia.click/",
+    "domain": "wuxia.click",
+    "icon_url": "https://static.everythingmoe.com/icons/wuxiaclick.png",
+    "is_new": false,
+    "pros": [
+      "Large library",
+      "Text-to-speech support",
+      "Simple interface",
+      "Tag filtering"
+    ],
+    "cons": [
+      "Some are low quality translation",
+      "Text formatting sometimes broken",
+      "Floating ads",
+      "Focus only mobile interface"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "ReadNovelEU",
+        "url": "https://readnovel.eu/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "xnovel",
+    "rank": 16,
+    "name": "Xnovel",
+    "url": "https://xnovel.me/",
+    "domain": "xnovel.me",
+    "icon_url": "https://static.everythingmoe.com/icons/xnovel.png",
+    "is_new": true,
+    "pros": [
+      "Customizable reader",
+      "Text-to-speech support",
+      "Large library"
+    ],
+    "cons": [
+      "New site"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": ".app",
+        "url": "https://xnovel.app/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "fucknovelpia",
+    "rank": 17,
+    "name": "FUCKNOVELPIA",
+    "url": "https://fucknovelpia.com/",
+    "domain": "fucknovelpia.com",
+    "icon_url": "https://static.everythingmoe.com/icons/fucknovelpia.png",
+    "is_new": false,
+    "pros": [
+      "Host novels that have been removed from their original source.",
+      "Provide user uploads and open request",
+      "Provide quick EPUB download"
+    ],
+    "cons": [],
+    "note": "note: Some download is zipped with universal password, you can get it from telegram or discord",
+    "alt_links": [
+      {
+        "label": "Raws",
+        "url": "https://raw-fucknovelpia.com/"
+      },
+      {
+        "label": "novelfinder",
+        "url": "https://novelfinder.net/"
+      }
+    ],
+    "comment_count": 11,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "atsunovel",
+    "rank": 18,
+    "name": "Atsumaru Novel",
+    "url": "https://atsu.moe/explore?mediums=Novel",
+    "domain": "atsu.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/atsu.png",
+    "is_new": false,
+    "pros": [
+      "Text to speech support",
+      "Customizable reader",
+      "Medium library"
+    ],
+    "cons": [
+      "Site mixed with manga"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mvlempyr",
+    "rank": 19,
+    "name": "MVLEMPYR",
+    "url": "https://www.mvlempyr.com/",
+    "domain": "mvlempyr.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mvlempyr.png",
+    "is_new": false,
+    "pros": [
+      "Decent interface",
+      "Medium library"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "lightnovelto",
+    "rank": 20,
+    "name": "lightnovel.to",
+    "url": "https://lightnovel.to/",
+    "domain": "lightnovel.to",
+    "icon_url": "https://static.everythingmoe.com/icons/lightnovelto.png",
+    "is_new": true,
+    "pros": [
+      "Large library",
+      "Nice interface"
+    ],
+    "cons": [
+      "New site"
+    ],
+    "note": "note: related with <a href=\"/s/toonz\">Toonz</a>.",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "thenovel",
+    "rank": 21,
+    "name": "TheNovel",
+    "url": "https://thenovel.net/",
+    "domain": "thenovel.net",
+    "icon_url": "https://static.everythingmoe.com/icons/thenovel.png",
+    "is_new": true,
+    "pros": [
+      "Large library",
+      "Nice interface"
+    ],
+    "cons": [
+      "Very new site"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "novelcool",
+    "rank": 22,
+    "name": "NovelCool",
+    "url": "https://www.novelcool.com/category/popular.html",
+    "domain": "novelcool.com",
+    "icon_url": "https://static.everythingmoe.com/icons/novelcool.png",
+    "is_new": false,
+    "pros": [
+      "Decent reader interface",
+      "Large library"
+    ],
+    "cons": [
+      "Hard to use search",
+      "Mix both manga & Light Novel"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "wtrlab",
+    "rank": 23,
+    "name": "WTR-LAB",
+    "url": "https://wtr-lab.com/",
+    "domain": "wtr-lab.com",
+    "icon_url": "https://static.everythingmoe.com/icons/wtrlab.png",
+    "is_new": false,
+    "pros": [
+      "Text to speech support",
+      "Multi-translator switch",
+      "Nice interface"
+    ],
+    "cons": [
+      "Machine Translation",
+      "Require login to access raw version",
+      "Paywall some content"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "randomtranslator",
+    "rank": 24,
+    "name": "Random Translator",
+    "url": "https://randomtranslator.com/",
+    "domain": "randomtranslator.com",
+    "icon_url": "https://static.everythingmoe.com/icons/randomtranslator.png",
+    "is_new": false,
+    "pros": [
+      "Large chinese novel library",
+      "LLM translation",
+      "Text to speech support",
+      "Chapter sumaries"
+    ],
+    "cons": [
+      "Machine Translation",
+      "Paywall some content"
+    ],
+    "note": "note: related with <a href=\"/s/daosearch\">DaoSearch</a>.",
+    "alt_links": [
+      {
+        "label": "Limits",
+        "url": "https://randomtranslator.com/docs/start/pricing-and-limits"
+      },
+      {
+        "label": "Sources",
+        "url": "https://randomtranslator.com/docs/start/supported-sources"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "lncrawler",
+    "rank": 25,
+    "name": "LnCrawler",
+    "url": "https://lncrawler.monster/",
+    "domain": "lncrawler.monster",
+    "icon_url": "https://static.everythingmoe.com/icons/lncrawler.png",
+    "is_new": false,
+    "pros": [
+      "Open source",
+      "Multiple sources"
+    ],
+    "cons": [
+      "Not many library on website version"
+    ],
+    "note": "note: This website version is a fork of the original application",
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/lncrawl/lightnovel-crawler"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "bakatsuki",
+    "rank": 26,
+    "name": "Baka-Tsuki",
+    "url": "https://www.baka-tsuki.org/project/index.php?title=Main_Page",
+    "domain": "baka-tsuki.org",
+    "icon_url": "https://static.everythingmoe.com/icons/bakatsuki.png",
+    "is_new": false,
+    "pros": [
+      "High quality translation",
+      "Long track record"
+    ],
+    "cons": [
+      "Small library",
+      "Remove non-permitted licensed translations"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "novelhall",
+    "rank": 27,
+    "name": "Novelhall",
+    "url": "https://www.novelhall.com/",
+    "domain": "novelhall.com",
+    "icon_url": "https://static.everythingmoe.com/icons/novelhall.png",
+    "is_new": false,
+    "pros": [
+      "Kindle compatible",
+      "Medium library",
+      "Simple interface"
+    ],
+    "cons": [
+      "Slow updates",
+      "Basic filtering"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "elscioneserver",
+    "rank": 28,
+    "name": "server.elscione",
+    "url": "https://server.elscione.com/",
+    "domain": "server.elscione.com",
+    "icon_url": "https://static.everythingmoe.com/icons/elscioneserver.png",
+    "is_new": false,
+    "pros": [
+      "High quality PDF & EPUB",
+      "Easy FTP interface",
+      "Medium library",
+      "No ads"
+    ],
+    "cons": [],
+    "note": "note: content are provided as epub and pdf, it also have epub reader.",
+    "alt_links": [
+      {
+        "label": "mirror",
+        "url": "https://server.elsci.one/"
+      }
+    ],
+    "comment_count": 6,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "annasarchive",
+    "rank": 29,
+    "name": "Anna's Archive",
+    "url": "https://annas-archive.gl/",
+    "domain": "annas-archive.gl",
+    "icon_url": "https://static.everythingmoe.com/icons/annasarchive.png",
+    "is_new": false,
+    "pros": [
+      "High quality EPUB, PDF, etc",
+      "Very large library"
+    ],
+    "cons": [
+      "Hard to search",
+      "Result mixed with non-LN books"
+    ],
+    "note": "note: This is ideal if you already know the ISBN of the LN you want",
+    "alt_links": [
+      {
+        "label": ".pk",
+        "url": "https://annas-archive.pk"
+      },
+      {
+        "label": ".gd",
+        "url": "https://annas-archive.gd"
+      },
+      {
+        "label": "Openlib",
+        "url": "https://github.com/warreth/OpenlibExtended"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "foxaholic",
+    "rank": 30,
+    "name": "Foxaholic",
+    "url": "https://www.foxaholic.com/",
+    "domain": "foxaholic.com",
+    "icon_url": "https://static.everythingmoe.com/icons/foxaholic.png",
+    "is_new": false,
+    "pros": [
+      "Relatively maintained translation quality"
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": "note: Translation quality vary between translators",
+    "alt_links": [
+      {
+        "label": "global",
+        "url": "https://global.foxaholic.com/"
+      },
+      {
+        "label": "nsfw",
+        "url": "https://18.foxaholic.com/"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kurehaone",
+    "rank": 31,
+    "name": "Kureha One forum",
+    "url": "http://www.vn-meido.com/k1/index.php?board=17.0",
+    "domain": "vn-meido.com",
+    "icon_url": "https://static.everythingmoe.com/icons/kurehaone.png",
+    "is_new": false,
+    "pros": [
+      "Long track record",
+      "Provide EPUB / PDF download",
+      "Actively updated",
+      "Medium-large library"
+    ],
+    "cons": [
+      "Old forum format",
+      "Contents are provided by members",
+      "Use shortlink ads"
+    ],
+    "note": "note: THe site doesn't support HTTPS",
+    "alt_links": [
+      {
+        "label": "Index",
+        "url": "http://www.vn-meido.com/k1/index.php?topic=3084.0"
+      },
+      {
+        "label": "Other indexes",
+        "url": "http://www.vn-meido.com/k1/index.php?board=33.0"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "jnovels",
+    "rank": 32,
+    "name": "jnovels",
+    "url": "https://jnovels.com/",
+    "domain": "jnovels.com",
+    "icon_url": "https://static.everythingmoe.com/icons/jnovels.png",
+    "is_new": false,
+    "pros": [
+      "Actively updated",
+      "Medium library"
+    ],
+    "cons": [
+      "Download only",
+      "Use shortlink ads",
+      "Complicated process to pass linkvertise (read guide)"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "FAQ/Guide",
+        "url": "https://jnovels.com/faq/"
+      },
+      {
+        "label": "A-Z list",
+        "url": "https://jnovels.com/11light-1novel27-pdf/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "knoxt",
+    "rank": 33,
+    "name": "KnoxT",
+    "url": "https://knoxt.space/",
+    "domain": "knoxt.space",
+    "icon_url": "https://static.everythingmoe.com/icons/knoxt.png",
+    "is_new": false,
+    "pros": [
+      "Good translation quality"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "armaelllib",
+    "rank": 34,
+    "name": "Armaell's Library",
+    "url": "https://armaell-library.net/",
+    "domain": "armaell-library.net",
+    "icon_url": "https://static.everythingmoe.com/icons/armaelllib.png",
+    "is_new": false,
+    "pros": [
+      "Simple direct EPUB / PDF download",
+      "High quality"
+    ],
+    "cons": [
+      "Download only",
+      "Very small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "justlightnovels",
+    "rank": 35,
+    "name": "JustLightNovel",
+    "url": "https://www.justlightnovels.com/",
+    "domain": "justlightnovels.com",
+    "icon_url": "https://static.everythingmoe.com/icons/justlightnovels.png",
+    "is_new": false,
+    "pros": [
+      "Provide EPUB / PDF download",
+      "Medium library"
+    ],
+    "cons": [
+      "Download only",
+      "Use shortlink ads",
+      "Not updated"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "A-Z list",
+        "url": "https://www.justlightnovels.com/light-novels-list/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "jpbookstoreln",
+    "rank": 36,
+    "name": "JP Book Store",
+    "url": "https://jpbookstore.com/collections/light-novel",
+    "domain": "jpbookstore.com",
+    "icon_url": "https://static.everythingmoe.com/icons/jpbookstore.png",
+    "is_new": false,
+    "pros": [
+      "Official store",
+      "Sell physical LN volumes & Set boxes",
+      "Shipping to a lot of countries"
+    ],
+    "cons": [
+      "No online reading"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Sets",
+        "url": "https://jpbookstore.com/collections/manga-set-all-volumes-set/1-genre_light-novel-set"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "yenpress",
+    "rank": 37,
+    "name": "Yen Press",
+    "url": "https://yenpress.com/",
+    "domain": "yenpress.com",
+    "icon_url": "https://static.everythingmoe.com/icons/yenpress.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "High quality",
+      "Sell physical and digital LN volumes"
+    ],
+    "cons": [
+      "Small library",
+      "Digital ver provided by external stores"
+    ],
+    "note": "note: This is the publisher's site",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "scrollerspub",
+    "rank": 38,
+    "name": "ScrollersPub",
+    "url": "https://www.scrollerspub.com/",
+    "domain": "scrollerspub.com",
+    "icon_url": "https://static.everythingmoe.com/icons/scrollerspub.png",
+    "is_new": false,
+    "pros": [
+      "Large library"
+    ],
+    "cons": [
+      "New site"
+    ],
+    "note": "note: Lock advanced search and 18+ novel behind login",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "novelusb",
+    "rank": 39,
+    "name": "Novel Bin",
+    "url": "https://novel-bin.com/",
+    "domain": "novel-bin.com",
+    "icon_url": "https://static.everythingmoe.com/icons/novelbin.png",
+    "is_new": false,
+    "pros": [
+      "Medium library",
+      "Customizable reader"
+    ],
+    "cons": [
+      "Basic features",
+      "Removed some novel from library"
+    ],
+    "note": "note: Formerly known as Novel Usb. New site unknown if made by same people. This is not the original <a href=\"/s/novelarrow\">Novel Bin</a>",
+    "alt_links": [
+      {
+        "label": ".net",
+        "url": "https://novel-bin.net/"
+      },
+      {
+        "label": ".cc",
+        "url": "https://www.novelbin.cc/"
+      },
+      {
+        "label": "novelnice",
+        "url": "https://novelnice.com/"
+      }
+    ],
+    "comment_count": 5,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "wuxiaworld",
+    "rank": 40,
+    "name": "Wuxiaworld.site",
+    "url": "https://wuxiaworld.site/",
+    "domain": "wuxiaworld.site",
+    "icon_url": "https://static.everythingmoe.com/icons/wuxiaworld.png",
+    "is_new": false,
+    "pros": [
+      "Medium track record"
+    ],
+    "cons": [
+      "Medium library"
+    ],
+    "note": "note: This is not the old WuxiaWorld. The original now become licensed site rank below.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "katreadingarchive",
+    "rank": 41,
+    "name": "Kat Reading Cafe",
+    "url": "https://katreadingcafe.com/",
+    "domain": "katreadingcafe.com",
+    "icon_url": "https://static.everythingmoe.com/icons/katreadingarchive.png",
+    "is_new": false,
+    "pros": [
+      "Decent translation",
+      "Frequently updated"
+    ],
+    "cons": [
+      "Recent TL locked behind paywall"
+    ],
+    "note": "note: This site from a TL group. Host only CN & JP Novels. Also known as Kat Reading Archive",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "empirenovel",
+    "rank": 42,
+    "name": "Empire Novel",
+    "url": "https://www.empirenovel.com/",
+    "domain": "empirenovel.com",
+    "icon_url": "https://static.everythingmoe.com/icons/empirenovel.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: No review yet. Popular site",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "asianovelnet",
+    "rank": 43,
+    "name": "Asianovel",
+    "url": "https://www.asianovel.net/",
+    "domain": "asianovel.net",
+    "icon_url": "https://static.everythingmoe.com/icons/asianovelnet.png",
+    "is_new": false,
+    "pros": [
+      "Tags filtering",
+      "Decent interface"
+    ],
+    "cons": [
+      "Medium-small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "royalroad",
+    "rank": 44,
+    "name": "Royalroad",
+    "url": "https://www.royalroad.com/",
+    "domain": "royalroad.com",
+    "icon_url": "https://static.everythingmoe.com/icons/royalroad.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Native platform from authors",
+      "Free to read everything",
+      "Donation model"
+    ],
+    "cons": [
+      "Limited user generated library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "wuxiaworldcom",
+    "rank": 45,
+    "name": "Wuxiaworld",
+    "url": "https://www.wuxiaworld.com/",
+    "domain": "wuxiaworld.com",
+    "icon_url": "https://static.everythingmoe.com/icons/wuxiaworldcom.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Free to read some chapters",
+      "Good translation quality"
+    ],
+    "cons": [
+      "Chinese & korean novel only",
+      "Pay for each chapter model"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "webnovelcom",
+    "rank": 46,
+    "name": "Webnovel",
+    "url": "https://webnovel.com/",
+    "domain": "webnovel.com",
+    "icon_url": "https://static.everythingmoe.com/icons/webnovelcom.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Good reader interface",
+      "Read early chapters for free",
+      "Decently popular"
+    ],
+    "cons": [
+      "Need to pay for each other chapters",
+      "Bad quality reputation",
+      "Most of novel are independent user generated"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Android",
+        "url": "https://play.google.com/store/apps/details?id=com.qidian.Int.reader"
+      },
+      {
+        "label": "iOS",
+        "url": "https://apps.apple.com/app/id1234939196"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "scribblehub",
+    "rank": 47,
+    "name": "ScribbleHub",
+    "url": "https://www.scribblehub.com/",
+    "domain": "scribblehub.com",
+    "icon_url": "https://static.everythingmoe.com/icons/scribblehub.png",
+    "is_new": false,
+    "pros": [
+      "Native platform from authors",
+      "Free to read everything"
+    ],
+    "cons": [
+      "Limited user generated library"
+    ],
+    "note": "note: Run by same people from NovelUpdates",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "novelstime",
+    "rank": 48,
+    "name": "NovelsTime",
+    "url": "https://www.novelstime.com/",
+    "domain": "novelstime.com",
+    "icon_url": "https://static.everythingmoe.com/icons/novelstime.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: No review yet. Large library",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "novelcult",
+    "rank": 49,
+    "name": "Novelcult",
+    "url": "https://novelcult.com/",
+    "domain": "novelcult.com",
+    "icon_url": "https://static.everythingmoe.com/icons/novelcult.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: No review yet. Formerly known as Novelpedia",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "ranobestop",
+    "rank": 50,
+    "name": "Ranobes",
+    "url": "https://ranobes.com/",
+    "domain": "ranobes.com",
+    "icon_url": "https://static.everythingmoe.com/icons/ranobestop.png",
+    "is_new": false,
+    "pros": [
+      "Detailed tag & filtering",
+      "Customizable reader",
+      "Multi language switch",
+      "Medium-large library"
+    ],
+    "cons": [
+      "English version of the site is down"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "RU ver",
+        "url": "https://ranobes.com/"
+      },
+      {
+        "label": "EN ver",
+        "url": "https://ranobes.net/"
+      }
+    ],
+    "comment_count": 10,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "allnovelfull",
+    "rank": 51,
+    "name": "NovelFull",
+    "url": "https://novelfull.net/",
+    "domain": "novelfull.net",
+    "icon_url": "https://static.everythingmoe.com/icons/allnovelfull.png",
+    "is_new": false,
+    "pros": [
+      "Simple & easy to use",
+      "Customizable reader"
+    ],
+    "cons": [
+      "Basic features",
+      "Small library"
+    ],
+    "note": "note: Copies other sites brand and use novel bin layout",
+    "alt_links": [
+      {
+        "label": "allnovelfull",
+        "url": "https://allnovelfull.net/"
+      },
+      {
+        "label": "novgonet",
+        "url": "https://novgo.net/"
+      },
+      {
+        "label": "readnovelfullcom",
+        "url": "https://readnovelfull.com/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "woopread",
+    "rank": 52,
+    "name": "WoopRead",
+    "url": "https://woopread.com/",
+    "domain": "woopread.com",
+    "icon_url": "https://static.everythingmoe.com/icons/woopread.png",
+    "is_new": false,
+    "pros": [
+      "Good translation quality",
+      "Long track record"
+    ],
+    "cons": [
+      "Very small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "boxnovel",
+    "rank": 53,
+    "name": "Novgo",
+    "url": "https://novgo.net/",
+    "domain": "novgo.net",
+    "icon_url": "https://static.everythingmoe.com/icons/novgoco.png",
+    "is_new": false,
+    "pros": [
+      "Long track record"
+    ],
+    "cons": [
+      "Mostly chinese novel only",
+      "Barebone reader features"
+    ],
+    "note": "note: Formerly known as BoxNovel",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "ranovel",
+    "rank": 54,
+    "name": "Ranovel",
+    "url": "https://ranovel.com/",
+    "domain": "ranovel.com",
+    "icon_url": "https://static.everythingmoe.com/icons/ranovel.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: No review yet.",
+    "alt_links": [],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "wuxiadreams",
+    "rank": 55,
+    "name": "Wuxia Dreams",
+    "url": "https://wuxiadreams.com/",
+    "domain": "wuxiadreams.com",
+    "icon_url": "https://static.everythingmoe.com/icons/wuxiadreams.png",
+    "is_new": false,
+    "pros": [
+      "Specialized on chinese novels"
+    ],
+    "cons": [
+      "Small library"
+    ],
+    "note": "note: This site often link to other site where you can read them. sometimes only official untranslated version available, and sometimes no links available.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "fullnovels",
+    "rank": 56,
+    "name": "Full Novels",
+    "url": "https://fullnovels.com/",
+    "domain": "fullnovels.com",
+    "icon_url": "https://static.everythingmoe.com/icons/fullnovels.png",
+    "is_new": false,
+    "pros": [
+      "Similar with NovelUpdates but with less chapters hidden",
+      "Better search"
+    ],
+    "cons": [
+      "Doesn't host any contents",
+      "Lock links behind paywall"
+    ],
+    "note": "note: alt domains have less contents & features, unknown if made by same people.",
+    "alt_links": [
+      {
+        "label": "completenovel",
+        "url": "https://completenovel.com"
+      },
+      {
+        "label": "fullchapters",
+        "url": "https://fullchapters.com"
+      },
+      {
+        "label": "asianreads",
+        "url": "https://asianreads.com"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "novelpia",
+    "rank": 57,
+    "name": "Novelpia",
+    "url": "https://global.novelpia.com/",
+    "domain": "global.novelpia.com",
+    "icon_url": "https://static.everythingmoe.com/icons/novelpia.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Free to read some chapters"
+    ],
+    "cons": [
+      "Require Monthly subscription to unlock the rest"
+    ],
+    "note": "note: Most are MTL translations with some edited / with some translations bought from previous fan translations",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "wetriedtls",
+    "rank": 58,
+    "name": "We Tried TLs",
+    "url": "https://wetriedtls.com/",
+    "domain": "wetriedtls.com",
+    "icon_url": "https://static.everythingmoe.com/icons/wetriedtls.png",
+    "is_new": false,
+    "pros": [
+      "Own translation"
+    ],
+    "cons": [
+      "Recent TL locked behind paywall",
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "9kafe",
+    "rank": 59,
+    "name": "9Kafe",
+    "url": "https://9kafe.com/",
+    "domain": "9kafe.com",
+    "icon_url": "https://static.everythingmoe.com/icons/9kafe.png",
+    "is_new": false,
+    "pros": [
+      "Provide EPUB / PDF download"
+    ],
+    "cons": [
+      "Download only",
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "coffeemanga",
+    "rank": 60,
+    "name": "BunnyNovel",
+    "url": "https://bunnynovel.com/",
+    "domain": "bunnynovel.com",
+    "icon_url": "https://static.everythingmoe.com/icons/coffeemanga.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [
+      "Very small library",
+      "Basic reader"
+    ],
+    "note": "note: Formerly known as CoffeManga, new site have nothing in common other than old domain redirect.",
+    "alt_links": [],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "lnmtl",
+    "rank": 61,
+    "name": "LNMTL",
+    "url": "https://lnmtl.com/",
+    "domain": "lnmtl.com",
+    "icon_url": "https://static.everythingmoe.com/icons/lnmtl.png",
+    "is_new": false,
+    "pros": [
+      "Display original tooltip for certain phrase",
+      "Tags filtering"
+    ],
+    "cons": [
+      "Machine Translation"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mtlnation",
+    "rank": 62,
+    "name": "FictionZone",
+    "url": "https://fictionzone.net/",
+    "domain": "fictionzone.net",
+    "icon_url": "https://static.everythingmoe.com/icons/mtlnation.png",
+    "is_new": false,
+    "pros": [
+      "Text to speech support",
+      "More novel is available",
+      "Tags filtering"
+    ],
+    "cons": [
+      "Machine Translation",
+      "Short track record"
+    ],
+    "note": "note: Formerly known as MTLNation & MTLArchive",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "readnovelmtl",
+    "rank": 63,
+    "name": "ReadnovelMTL",
+    "url": "https://readnovelmtl.com/",
+    "domain": "readnovelmtl.com",
+    "icon_url": "https://static.everythingmoe.com/icons/readnovelmtl.png",
+    "is_new": false,
+    "pros": [
+      "Simple & clean interface",
+      "Can request Novels"
+    ],
+    "cons": [
+      "Machine Translation",
+      "Medium-small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "requiemtls",
+    "rank": 64,
+    "name": "Requiem Translations",
+    "url": "https://requiemtls.com/",
+    "domain": "requiemtls.com",
+    "icon_url": "https://static.everythingmoe.com/icons/requiemtls.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [
+      "Machine Translation",
+      "Medium-small library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "novelhi",
+    "rank": 65,
+    "name": "Novelhi",
+    "url": "https://novelhi.com/",
+    "domain": "novelhi.com",
+    "icon_url": "https://static.everythingmoe.com/icons/novelhi.png",
+    "is_new": false,
+    "pros": [
+      "Decent reader interface"
+    ],
+    "cons": [
+      "Machine Translation",
+      "Remove some novel"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mtlbooks",
+    "rank": 66,
+    "name": "MTL Books",
+    "url": "https://mtlbooks.com/",
+    "domain": "mtlbooks.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mtlbooks.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: No review yet.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]

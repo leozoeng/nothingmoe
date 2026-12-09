@@ -1,0 +1,1221 @@
+[
+  {
+    "slug": "nyaasi",
+    "rank": 1,
+    "name": "Nyaa",
+    "url": "https://nyaa.si/",
+    "domain": "nyaa.si",
+    "icon_url": "https://static.everythingmoe.com/icons/nyaa.jpg",
+    "is_new": false,
+    "pros": [
+      "Largest anime-related torrent site",
+      "Various otaku related contents available, not just anime",
+      "High activity & seeders",
+      "Very old & trusted site"
+    ],
+    "cons": [
+      "Closed registration",
+      "Provides only basic information",
+      "Torrent only"
+    ],
+    "note": "note: Other domains are proxy run by third parties",
+    "alt_links": [
+      {
+        "label": "nsfw",
+        "url": "https://sukebei.nyaa.si"
+      },
+      {
+        "label": ".one",
+        "url": "https://nyaa.iss.one/"
+      },
+      {
+        "label": ".ink",
+        "url": "https://nyaa.iss.ink/"
+      },
+      {
+        "label": ".land",
+        "url": "https://nyaa.land/"
+      }
+    ],
+    "comment_count": 37,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animetosho",
+    "rank": 2,
+    "name": "AnimeTosho",
+    "url": "https://animetosho.net/",
+    "domain": "animetosho.net",
+    "icon_url": "https://static.everythingmoe.com/icons/tosho.png",
+    "is_new": false,
+    "pros": [
+      "Open source",
+      "Provides DDL mirror of torrents",
+      "Provides NZB (Usenet) mirror of torrents",
+      "Also provides Torrent DL",
+      "Display detailed file information",
+      "Can view by each anime & episodes"
+    ],
+    "cons": [
+      "Anime only",
+      "No longer updated",
+      "Old dead DDL links are not fixed"
+    ],
+    "note": "note: This site aggregate torrent from multiple sources. Original is shutting down, all previous content still accessible, and code is public. There is New site which is similar but maintained by different people.",
+    "alt_links": [
+      {
+        "label": "Original",
+        "url": "https://animetosho.org/"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/animetosho?tab=repositories"
+      },
+      {
+        "label": "DB dump",
+        "url": "https://animetosho.org/about/data"
+      }
+    ],
+    "comment_count": 10,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "tsukihime",
+    "rank": 3,
+    "name": "TsukiHime",
+    "url": "https://tsukihime.org/",
+    "domain": "tsukihime.org",
+    "icon_url": "https://static.everythingmoe.com/icons/tsukihime.png",
+    "is_new": true,
+    "pros": [
+      "Provides DDL mirror of torrents",
+      "Provides NZB (Usenet) mirror of torrents",
+      "Also provides Torrent DL",
+      "Display detailed file information",
+      "Can view by each anime & episodes"
+    ],
+    "cons": [
+      "Anime only",
+      "New site"
+    ],
+    "note": "note: This site aggregate torrent from multiple sources. Similar features with AnimeTosho",
+    "alt_links": [],
+    "comment_count": 5,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "subsplease",
+    "rank": 4,
+    "name": "SubsPlease",
+    "url": "https://subsplease.org/",
+    "domain": "subsplease.org",
+    "icon_url": "https://static.everythingmoe.com/icons/subsplease.jpg",
+    "is_new": false,
+    "pros": [
+      "Fast release",
+      "Very structured & consistent",
+      "High quality",
+      "XDCC available"
+    ],
+    "cons": [
+      "Limited release options",
+      "Missing old series",
+      "Only provides limited anime"
+    ],
+    "note": "notes: Ripping official stream with minimal modification",
+    "alt_links": [
+      {
+        "label": "XDCC",
+        "url": "https://subsplease.org/xdcc/"
+      },
+      {
+        "label": "RSS",
+        "url": "https://subsplease.org/rss-feeds/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "tokyotosho",
+    "rank": 5,
+    "name": "Tokyo Toshokan",
+    "url": "https://www.tokyotosho.info/",
+    "domain": "tokyotosho.info",
+    "icon_url": "https://static.everythingmoe.com/icons/toshokan.png",
+    "is_new": false,
+    "pros": [
+      "Very old & trusted site",
+      "Various contents available, not just anime"
+    ],
+    "cons": [
+      "Old interface",
+      "Provides only basic details"
+    ],
+    "note": "note: Site focus on japanese media in general, not just anime/manga",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "cdjapan",
+    "rank": 6,
+    "name": "CDJapan",
+    "url": "https://www.cdjapan.co.jp/",
+    "domain": "cdjapan.co.jp",
+    "icon_url": "https://static.everythingmoe.com/icons/cdjapan.png",
+    "is_new": false,
+    "pros": [
+      "Official store",
+      "Sell physical Anime DVDs, Blu-rays, CDs, novel, games, etc",
+      "Shipping to a lot of countries"
+    ],
+    "cons": [
+      "Need to pay for each item"
+    ],
+    "note": "note: This is not download site. We put it here because the content is very similar with other download sites.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "nekobt",
+    "rank": 7,
+    "name": "nekoBT",
+    "url": "https://nekobt.to/",
+    "domain": "nekobt.to",
+    "icon_url": "https://static.everythingmoe.com/icons/nekobt.png",
+    "is_new": false,
+    "pros": [
+      "Torrent site designed by anime fansubs/groups",
+      "Can view by each anime"
+    ],
+    "cons": [
+      "Anime only",
+      "Torrent only"
+    ],
+    "note": "note: Most of the torrents are also on Nyaa, so seeders are fine.",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "releasesmoe",
+    "rank": 8,
+    "name": "SeaDex",
+    "url": "https://releases.moe/",
+    "domain": "releases.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/releasesmoe.png",
+    "is_new": false,
+    "pros": [
+      "Curated list of best torrent release for each anime",
+      "Provides notes & screenshot comparison"
+    ],
+    "cons": [
+      "Limited anime only",
+      "Torrent only"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anirena",
+    "rank": 9,
+    "name": "AniRena",
+    "url": "https://www.anirena.com/",
+    "domain": "anirena.com",
+    "icon_url": "https://static.everythingmoe.com/icons/anirena.png",
+    "is_new": false,
+    "pros": [
+      "Very long track record",
+      "Decent interface"
+    ],
+    "cons": [
+      "Smaller community",
+      "Torrent only"
+    ],
+    "note": "note: Site recently reworked",
+    "alt_links": [
+      {
+        "label": "Simple view",
+        "url": "https://www.anirena.com/minimal"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animeout",
+    "rank": 10,
+    "name": "AnimeOut",
+    "url": "https://animewat.ch/",
+    "domain": "animewat.ch",
+    "icon_url": "https://static.everythingmoe.com/icons/animeout.png",
+    "is_new": false,
+    "pros": [
+      "Provides direct DDL",
+      "Self host",
+      "Medium-large library"
+    ],
+    "cons": [
+      "Anime only"
+    ],
+    "note": "note : AnimeWatch is their public site, main site need login to view contents",
+    "alt_links": [
+      {
+        "label": "A-Z Index",
+        "url": "https://animewat.ch/all-releases/"
+      },
+      {
+        "label": "main site",
+        "url": "https://www.animeout.xyz/"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "asiamediablog",
+    "rank": 11,
+    "name": "Asia Media Blog",
+    "url": "https://asiamediablog.com/",
+    "domain": "asiamediablog.com",
+    "icon_url": "https://static.everythingmoe.com/icons/asiamediablog.png",
+    "is_new": false,
+    "pros": [
+      "Batch .rar download",
+      "Large library",
+      "Provides BD anime, manga, music, games, novel, books, magazine"
+    ],
+    "cons": [
+      "Non-translated (RAW)",
+      "Use third party host (slow & unreliable)"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangazip",
+    "rank": 12,
+    "name": "MangaZip",
+    "url": "https://manga-zip.is/post",
+    "domain": "manga-zip.is",
+    "icon_url": "https://static.everythingmoe.com/icons/mangazip.png",
+    "is_new": false,
+    "pros": [
+      "Provides manga & music",
+      "Batch .zip download",
+      "Very large library",
+      "Long track record"
+    ],
+    "cons": [
+      "Manga are non-translated (RAW)",
+      "Barebone search & filter feature"
+    ],
+    "note": "note: Searching use romanji (JP) title, english title not supported.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "dlraw",
+    "rank": 13,
+    "name": "DLRaw",
+    "url": "https://dlraw.to/",
+    "domain": "dlraw.to",
+    "icon_url": "https://static.everythingmoe.com/icons/dlraw.png",
+    "is_new": false,
+    "pros": [
+      "Batch .rar download",
+      "Very large library",
+      "Provides manga, novel, artbook, magazine"
+    ],
+    "cons": [
+      "Non-translated (RAW)",
+      "Use third party host (slow & unreliable)"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "manga-zip.tv",
+        "url": "https://manga-zip.tv"
+      },
+      {
+        "label": "manga-zip.app",
+        "url": "https://manga-zip.app/"
+      },
+      {
+        "label": "13dl",
+        "url": "https://13dl.me/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "dlrawse",
+    "rank": 14,
+    "name": "DL-Raw",
+    "url": "https://dl-raw.ac/",
+    "domain": "dl-raw.ac",
+    "icon_url": "https://static.everythingmoe.com/icons/dlrawse.png",
+    "is_new": false,
+    "pros": [
+      "Batch .rar download",
+      "Large library",
+      "Provides manga, novel, books, magazine"
+    ],
+    "cons": [
+      "Non-translated (RAW)",
+      "Use third party host",
+      "Files split into parts"
+    ],
+    "note": "note : Although this site very similar with DLRaw, the contents are different. dlraw.me & mangazip.co is another different sites.",
+    "alt_links": [
+      {
+        "label": "dlraw.me",
+        "url": "https://dlraw.me/home/"
+      },
+      {
+        "label": "mangazip.co",
+        "url": "https://mangazip.co/home/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animesakura",
+    "rank": 16,
+    "name": "AnimeToki",
+    "url": "https://animetoki.com/",
+    "domain": "animetoki.com",
+    "icon_url": "https://static.everythingmoe.com/icons/animetoki.png",
+    "is_new": false,
+    "pros": [
+      "Provides dual audio release",
+      "Proxy Google Drive"
+    ],
+    "cons": [
+      "Anime only",
+      "Depends on Google Drive"
+    ],
+    "note": "note: Formerly known as AnimeSakura and MKVseries.",
+    "alt_links": [
+      {
+        "label": "one piece",
+        "url": "https://piece.metaanimesh.workers.dev/0:/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kayoanime",
+    "rank": 17,
+    "name": "KayoAnime",
+    "url": "https://kayoanime.com/",
+    "domain": "kayoanime.com",
+    "icon_url": "https://static.everythingmoe.com/icons/kayo.png",
+    "is_new": false,
+    "pros": [
+      "Provides direct Google Drive links",
+      "Update each ep ongoing"
+    ],
+    "cons": [
+      "Anime only",
+      "Depends on Google Drive",
+      "Recent release mostly put on private Google Group"
+    ],
+    "note": "note: Still in recovery",
+    "alt_links": [],
+    "comment_count": 10,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "pandabackup",
+    "rank": 18,
+    "name": "Panda Backup",
+    "url": "https://panda.chaika.moe/",
+    "domain": "panda.chaika.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/pandabackup.png",
+    "is_new": false,
+    "pros": [
+      "Simple & direct DDL",
+      "Large collection of rare doujinshi"
+    ],
+    "cons": [
+      "Old interface",
+      "Doujinshi / magazines only"
+    ],
+    "note": "note: The purpose of this site is to provides backups from several sources that have been or could be removed from their original source.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "dlzip",
+    "rank": 19,
+    "name": "DL-Zip",
+    "url": "https://dl-zip.com/",
+    "domain": "dl-zip.com",
+    "icon_url": "https://static.everythingmoe.com/icons/default.png",
+    "is_new": false,
+    "pros": [
+      "Batch .rar download",
+      "Large library",
+      "Provides manga, novel, books, magazine"
+    ],
+    "cons": [
+      "Non-translated (RAW)",
+      "Use third party host",
+      "Files split into parts"
+    ],
+    "note": "note : zip-rar is very similar but different site.",
+    "alt_links": [
+      {
+        "label": "zip-rar",
+        "url": "https://www.zip-rar.com/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "bszip",
+    "rank": 20,
+    "name": "Book Share ZIP",
+    "url": "https://bszip.com/",
+    "domain": "bszip.com",
+    "icon_url": "https://static.everythingmoe.com/icons/bszip.png",
+    "is_new": false,
+    "pros": [
+      "Provides magazine, manga, novel, books",
+      "Batch .rar download",
+      "Large library"
+    ],
+    "cons": [
+      "Non-translated (RAW)",
+      "Use third party host",
+      "Inconsistent file servers used"
+    ],
+    "note": "note : Similar with DLRaw, but some contents are different.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "av1encodes",
+    "rank": 21,
+    "name": "AnimeAlpha",
+    "url": "https://animealpha.cc/",
+    "domain": "animealpha.cc",
+    "icon_url": "https://static.everythingmoe.com/icons/av1please.png",
+    "is_new": false,
+    "pros": [
+      "Small AV1 encodes",
+      "Self host"
+    ],
+    "cons": [
+      "Anime only",
+      "Small library"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "A-Z list",
+        "url": "https://animealpha.cc/anime"
+      }
+    ],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hi10anime",
+    "rank": 22,
+    "name": "Hi10Anime",
+    "url": "https://hi10anime.com/",
+    "domain": "hi10anime.com",
+    "icon_url": "https://static.everythingmoe.com/icons/hi10anime.png",
+    "is_new": false,
+    "pros": [
+      "High quality 10bit encodes",
+      "Self host",
+      "Large library"
+    ],
+    "cons": [
+      "Login required",
+      "Non donator got url shortener ads"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "otakuness",
+    "rank": 23,
+    "name": "Otakuness",
+    "url": "https://otakuness.top/",
+    "domain": "otakuness.top",
+    "icon_url": "https://static.everythingmoe.com/icons/otakuness.png",
+    "is_new": true,
+    "pros": [
+      "Reupload torrent to third party host"
+    ],
+    "cons": [
+      "New site",
+      "No old release"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "moriyashrine",
+    "rank": 24,
+    "name": "Moriya Shrine",
+    "url": "https://moriyashrine.org/",
+    "domain": "moriyashrine.org",
+    "icon_url": "https://static.everythingmoe.com/icons/moriyashrine.png",
+    "is_new": false,
+    "pros": [
+      "Provides everything Touhou related",
+      "Curated by dedicated community"
+    ],
+    "cons": [
+      "Touhou only"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "zekozimo",
+    "rank": 25,
+    "name": "Zekozimo",
+    "url": "https://zekozimo.blogspot.com/",
+    "domain": "zekozimo.blogspot.com",
+    "icon_url": "https://static.everythingmoe.com/icons/zekozimo.png",
+    "is_new": false,
+    "pros": [
+      "Specialize providing tokusatsu contents"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hindianimeszone",
+    "rank": 26,
+    "name": "Hindi Anime Zone",
+    "url": "https://hindianimeszone.com/",
+    "domain": "hindianimeszone.com",
+    "icon_url": "https://static.everythingmoe.com/icons/default.png",
+    "is_new": false,
+    "pros": [
+      "Provides multi audio release (usually EN-JP-HI)",
+      "Batch DL available"
+    ],
+    "cons": [
+      "New site"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kitsunekko",
+    "rank": 27,
+    "name": "kitsunekko.net",
+    "url": "https://kitsunekko.net/",
+    "domain": "kitsunekko.net",
+    "icon_url": "https://static.everythingmoe.com/icons/kitsunekko.png",
+    "is_new": false,
+    "pros": [
+      "Provides EN/JP/CN/KR subtitles",
+      "Simple & direct DDL",
+      "Long track record"
+    ],
+    "cons": [
+      "Subtitles only"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "sneedex",
+    "rank": 28,
+    "name": "Sneedex",
+    "url": "https://sneedex.moe/",
+    "domain": "sneedex.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/sneedex.png",
+    "is_new": false,
+    "pros": [
+      "Curated list of best torrent release for each anime",
+      "Provides notes & screenshot comparison"
+    ],
+    "cons": [
+      "Limited anime only",
+      "Torrent only",
+      "No longer maintained"
+    ],
+    "note": "note: Similar with SeaDex, but still have some difference.",
+    "alt_links": [],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "jimaku",
+    "rank": 29,
+    "name": "Jimaku",
+    "url": "https://jimaku.cc/",
+    "domain": "jimaku.cc",
+    "icon_url": "https://static.everythingmoe.com/icons/jimaku.png",
+    "is_new": false,
+    "pros": [
+      "Provides subtitles for Anime & JP Drama",
+      "Simple & direct DDL"
+    ],
+    "cons": [
+      "Subtitles only"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animkinfo",
+    "rank": 30,
+    "name": "AniMK",
+    "url": "https://animk.info/xdcc/",
+    "domain": "animk.info",
+    "icon_url": "https://static.everythingmoe.com/icons/animkinfo.png",
+    "is_new": false,
+    "pros": [
+      "Large anime XDCC catalogue"
+    ],
+    "cons": [
+      "Anime only",
+      "XDCC only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "XDCC list",
+        "url": "https://xdcc.animk.info/"
+      },
+      {
+        "label": "XDCC tutorial",
+        "url": "https://thewiki.moe/tutorials/irc/"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "nibl",
+    "rank": 31,
+    "name": "nibl.co.uk",
+    "url": "https://nibl.co.uk/",
+    "domain": "nibl.co.uk",
+    "icon_url": "https://static.everythingmoe.com/icons/niblcouk.png",
+    "is_new": false,
+    "pros": [
+      "Simple to use"
+    ],
+    "cons": [
+      "Anime only",
+      "XDCC only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "XDCC tutorial",
+        "url": "https://thewiki.moe/tutorials/irc/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "beatriceraws",
+    "rank": 32,
+    "name": "Beatrice-Raws",
+    "url": "https://beatrice-raws.org/",
+    "domain": "beatrice-raws.org",
+    "icon_url": "https://static.everythingmoe.com/icons/beatriceraws.png",
+    "is_new": false,
+    "pros": [
+      "High quality BD release"
+    ],
+    "cons": [
+      "Doesn't provides magnet links",
+      "Only provides limited anime"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "XDCC",
+        "url": "https://animk.info/xdcc/?nick=Kirie|XDCC"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "shanaproject",
+    "rank": 33,
+    "name": "Shana Project",
+    "url": "https://www.shanaproject.com/",
+    "domain": "shanaproject.com",
+    "icon_url": "https://static.everythingmoe.com/icons/shanaproject.png",
+    "is_new": false,
+    "pros": [
+      "Anime based torrent structure",
+      "Aggregate from other sources"
+    ],
+    "cons": [
+      "Doesn't provides magnet links",
+      "Torrent only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "A-Z list",
+        "url": "https://www.shanaproject.com/titles/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "neokyo",
+    "rank": 34,
+    "name": "Neokyo",
+    "url": "https://neokyo.com/",
+    "domain": "neokyo.com",
+    "icon_url": "https://static.everythingmoe.com/icons/neokyo.png",
+    "is_new": false,
+    "pros": [
+      "Sell various physical goods related to anime & manga",
+      "Huge collection combined from other stores"
+    ],
+    "cons": [
+      "Need to pay for each item",
+      "Only proxy other JP stores"
+    ],
+    "note": "note: This is not download site. We put it here because the content is very similar with other download sites. Probably temporary placement until we made separate section for physical stores.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "acgnx",
+    "rank": 35,
+    "name": "AcgnX",
+    "url": "https://www.acgnx.se/",
+    "domain": "acgnx.se",
+    "icon_url": "https://static.everythingmoe.com/icons/acgnx.png",
+    "is_new": false,
+    "pros": [
+      "Provides lot of information & filtering",
+      "Large collection"
+    ],
+    "cons": [
+      "Small community",
+      "Low seeders"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "anix.moe",
+        "url": "https://www.anix.moe/"
+      },
+      {
+        "label": "Chinese",
+        "url": "https://share.acgnx.se/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "acgrip",
+    "rank": 37,
+    "name": "ACG.RIP",
+    "url": "https://acg.rip/",
+    "domain": "acg.rip",
+    "icon_url": "https://static.everythingmoe.com/icons/acg.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [
+      "Doesn't provides magnet links",
+      "Chinese language only"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "bangumimoe",
+    "rank": 38,
+    "name": "Bangumi.moe",
+    "url": "https://bangumi.moe/",
+    "domain": "bangumi.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/bangumimoe.png",
+    "is_new": false,
+    "pros": [
+      "Easy to find currently airing shows",
+      "Detailed tags filtering",
+      "Long track record"
+    ],
+    "cons": [
+      "Torrent only",
+      "Very hard to find old series",
+      "No search feature"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "nipponsei",
+    "rank": 39,
+    "name": "Nipponsei",
+    "url": "https://nipponsei.minglong.org/tracker/",
+    "domain": "nipponsei.minglong.org",
+    "icon_url": "https://static.everythingmoe.com/icons/default.png",
+    "is_new": false,
+    "pros": [
+      "Specialize providing anime music",
+      "Very long track record"
+    ],
+    "cons": [
+      "Torrent only",
+      "Anime music only"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "dkb",
+    "rank": 40,
+    "name": "DKB",
+    "url": "https://www.dkb.si/",
+    "domain": "dkb.si",
+    "icon_url": "https://static.everythingmoe.com/icons/dkb.png",
+    "is_new": false,
+    "pros": [
+      "H.265 10bit encoding"
+    ],
+    "cons": [
+      "Few anime selection"
+    ],
+    "note": "note : Previously have DDL, but now currently unavailable. This is site of a torrent release group. Small file size, can be positive or negative.",
+    "alt_links": [
+      {
+        "label": "A-Z list",
+        "url": "https://dkb.si/shows"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "aninzb",
+    "rank": 41,
+    "name": "aninzb",
+    "url": "https://aninzb.moe/",
+    "domain": "aninzb.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/aninzb.png",
+    "is_new": true,
+    "pros": [
+      "Provides NZB (Usenet) mirror of torrents"
+    ],
+    "cons": [
+      "Anime only",
+      "NZB only"
+    ],
+    "note": "note: New site",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "amenzb",
+    "rank": 42,
+    "name": "ameNZB",
+    "url": "https://amenzb.moe/",
+    "domain": "amenzb.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/amenzb.png",
+    "is_new": true,
+    "pros": [
+      "Provides NZB (Usenet) mirror of torrents"
+    ],
+    "cons": [
+      "Anime only",
+      "Download require login",
+      "NZB only"
+    ],
+    "note": "note: New site",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "myanimeroll",
+    "rank": 43,
+    "name": "MyAnimeRoll",
+    "url": "https://myanimeroll.in/",
+    "domain": "myanimeroll.in",
+    "icon_url": "https://static.everythingmoe.com/icons/myanimeroll.png",
+    "is_new": true,
+    "pros": [
+      "Provides multi audio release (usually EN-JP-HI)",
+      "Provide batch download"
+    ],
+    "cons": [
+      "New site"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animekaizoku",
+    "rank": 44,
+    "name": "AnimeKaizoku",
+    "url": "https://www.animekaizoku.xyz/",
+    "domain": "animekaizoku.xyz",
+    "icon_url": "https://static.everythingmoe.com/icons/animekaizoku.png",
+    "is_new": false,
+    "pros": [
+      "Provides multi resolution Batch DL",
+      "Google Drive & sometimes multiple other host"
+    ],
+    "cons": [
+      "Multiple url shortener ads",
+      "Some links are dead"
+    ],
+    "note": "note: Different with original AnimeKaizoku.com",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "toonworld4all",
+    "rank": 45,
+    "name": "toonworld4all",
+    "url": "https://toonworld4all.me/tag/anime/",
+    "domain": "toonworld4all.me",
+    "icon_url": "https://static.everythingmoe.com/icons/toonworld4all.png",
+    "is_new": false,
+    "pros": [
+      "Provides multi audio release (usually EN-JP-HI)",
+      "Consistent layout"
+    ],
+    "cons": [
+      "Multiple url shortener ads",
+      "Small anime library"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "cartoonsarea",
+    "rank": 46,
+    "name": "Cartoonsarea",
+    "url": "https://cartoonsarea.com/",
+    "domain": "cartoonsarea.com",
+    "icon_url": "https://static.everythingmoe.com/icons/cartoonsarea.png",
+    "is_new": false,
+    "pros": [
+      "Simple & mobile optimized interface",
+      "Small data usage",
+      "Provides anime sub & dub"
+    ],
+    "cons": [
+      "Medium-small library",
+      "Low resolution (720p)"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "sdtoons",
+    "rank": 47,
+    "name": "SD Toons",
+    "url": "https://sdtoons.com/",
+    "domain": "sdtoons.com",
+    "icon_url": "https://static.everythingmoe.com/icons/sdtoons.png",
+    "is_new": false,
+    "pros": [
+      "Provides multi audio release (usually EN-JP-HI)"
+    ],
+    "cons": [
+      "Multiple url shortener ads",
+      "Medium-small library"
+    ],
+    "note": "note: Contain ecchi and hentai",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animerss",
+    "rank": 48,
+    "name": "AnimeRss",
+    "url": "https://animerss.com/",
+    "domain": "animerss.com",
+    "icon_url": "https://static.everythingmoe.com/icons/animerss.png",
+    "is_new": false,
+    "pros": [
+      "Support ongoing series",
+      "Separated BDRip, DVDRip, TVRip, etc"
+    ],
+    "cons": [
+      "Non-translated (RAW)",
+      "Third party DL host (Rapidgator)",
+      "Only medium library",
+      "Dead links on older posts"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "jpfiles",
+    "rank": 49,
+    "name": "JPFiles",
+    "url": "https://jpfiles.net/download/japanese/japanese-anime/",
+    "domain": "jpfiles.net",
+    "icon_url": "https://static.everythingmoe.com/icons/jpfiles.png",
+    "is_new": false,
+    "pros": [
+      "Provides Japanese anime, drama, idol, movie, tv, etc",
+      "Provides BD & DVD rip"
+    ],
+    "cons": [
+      "Non-translated (RAW)",
+      "Use third party host",
+      "Lot of dead links on older posts"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "chauthanh",
+    "rank": 50,
+    "name": "chauthanh",
+    "url": "https://chauthanh.info/anime/browse/ALL.html",
+    "domain": "chauthanh.info",
+    "icon_url": "https://static.everythingmoe.com/icons/chauthanh.png",
+    "is_new": false,
+    "pros": [
+      "Self host DDL",
+      "No ads"
+    ],
+    "cons": [
+      "Remove series if got DMCA",
+      "Lot of series is already removed"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "AZ Index",
+        "url": "https://chauthanh.info/anime/browse/ALL.html"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anidl",
+    "rank": 51,
+    "name": "AniDL",
+    "url": "https://anidl.org/",
+    "domain": "anidl.org",
+    "icon_url": "https://static.everythingmoe.com/icons/anidl.png",
+    "is_new": false,
+    "pros": [
+      "Large DDL library"
+    ],
+    "cons": [
+      "Multiple url shortener ads",
+      "Large amount of dead links"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animedrive",
+    "rank": 52,
+    "name": "AnimeDrive",
+    "url": "https://animedrive.in/",
+    "domain": "animedrive.in",
+    "icon_url": "https://static.everythingmoe.com/icons/animedrive.png",
+    "is_new": false,
+    "pros": [
+      "Provides multi audio release (usually EN-JP-HI)"
+    ],
+    "cons": [
+      "Multiple url shortener ads"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "A-Z list",
+        "url": "https://animedrive.in/anime-list/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "toonshub",
+    "rank": 53,
+    "name": "ToonsHub",
+    "url": "https://www.toonshub.xyz/",
+    "domain": "toonshub.xyz",
+    "icon_url": "https://static.everythingmoe.com/icons/toonshub.png",
+    "is_new": false,
+    "pros": [],
+    "cons": [],
+    "note": "note: This is torrent release group, they upload torrents to various tracker sites. Previously they upload DDL to their own site, not anymore.",
+    "alt_links": [
+      {
+        "label": "KawaSubs",
+        "url": "https://kawa.toonshub.my.id/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]

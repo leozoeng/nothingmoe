@@ -1,0 +1,2975 @@
+[
+  {
+    "slug": "mihon",
+    "rank": 1,
+    "name": "Mihon",
+    "url": "https://mihon.app/",
+    "domain": "mihon.app",
+    "icon_url": "https://static.everythingmoe.com/icons/mihon.png",
+    "is_new": false,
+    "pros": [
+      "Manga reading app",
+      "Many extension sources are available",
+      "Long track record",
+      "Actively developed",
+      "Open source"
+    ],
+    "cons": [
+      "Need to install an extension to use",
+      "Extension installed separately",
+      "Android only"
+    ],
+    "note": "note: This app is the successor to Tachiyomi.",
+    "alt_links": [
+      {
+        "label": "Forks",
+        "url": "https://mihon.app/forks/"
+      },
+      {
+        "label": "Fork 2",
+        "url": "https://github.com/unseensnick/Reikai"
+      },
+      {
+        "label": "Guide",
+        "url": "https://everythingmoe.com/post/mihonguide.html"
+      },
+      {
+        "label": "Beta",
+        "url": "https://github.com/mihonapp/mihon-preview/releases"
+      },
+      {
+        "label": "Release",
+        "url": "https://github.com/mihonapp/mihon/releases/latest"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/mihonapp/mihon"
+      },
+      {
+        "label": "Extensions",
+        "url": "https://keiyoushi.github.io/"
+      }
+    ],
+    "comment_count": 21,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kotatsuapp",
+    "rank": 2,
+    "name": "Kotatsu",
+    "url": "https://github.com/Kotatsu-Redo/Kotatsu-Redo/",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/kotatsuapp.png",
+    "is_new": false,
+    "pros": [
+      "Manga reading app",
+      "Many sources available",
+      "Nice user interface",
+      "Open source"
+    ],
+    "cons": [
+      "Android only",
+      "Original repo archived since 4 Nov 2025"
+    ],
+    "note": "note: Original APK releases available on APKMirror. There is also forks actively maintained by different people.",
+    "alt_links": [
+      {
+        "label": "APKMirror",
+        "url": "https://www.apkmirror.com/apk/kotatsuapp/"
+      },
+      {
+        "label": "Fork 1",
+        "url": "https://github.com/Kotatsu-Redo/Kotatsu-Redo/releases/latest"
+      },
+      {
+        "label": "Fork 2",
+        "url": "https://github.com/AppFuton/Futon"
+      },
+      {
+        "label": "Fork 3",
+        "url": "https://yumemi.moe/"
+      },
+      {
+        "label": "Fork 4",
+        "url": "https://github.com/TsukiAndroid/Tsuki"
+      },
+      {
+        "label": "Fork 5",
+        "url": "https://github.com/glitch-228/Kaisoku"
+      },
+      {
+        "label": "Fork 6",
+        "url": "https://github.com/Ero-gamer/Kotatsu-Next"
+      },
+      {
+        "label": "Original",
+        "url": "https://github.com/KotatsuApp/Kotatsu"
+      }
+    ],
+    "comment_count": 29,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "komikkumihon",
+    "rank": 3,
+    "name": "Komikku",
+    "url": "https://github.com/komikku-app/komikku",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/komikkumihon.png",
+    "is_new": false,
+    "pros": [
+      "Same as Mihon + new features",
+      "Combine features from other Mihon forks"
+    ],
+    "cons": [
+      "Less popular"
+    ],
+    "note": "notes: This is a fork of <a href=\"/s/mihon\">Mihon</a>.",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/komikku-app/komikku/releases/latest"
+      },
+      {
+        "label": "Beta",
+        "url": "https://github.com/komikku-app/komikku-preview/releases/latest"
+      },
+      {
+        "label": "Extensions",
+        "url": "https://everythingmoe.com/post/mihonguide.html"
+      }
+    ],
+    "comment_count": 12,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangaplusapp",
+    "rank": 4,
+    "name": "MANGA Plus App",
+    "url": "https://play.google.com/store/apps/details?id=jp.co.shueisha.mangaplus",
+    "domain": "play.google.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangaplus.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Manga reading app",
+      "Free to read latest chapters",
+      "Simultaneous release with japan",
+      "Free to read all chapters of ongoing series once"
+    ],
+    "cons": [
+      "Limited library",
+      "Need to pay for re-reading middle chapters or finished series"
+    ],
+    "note": "note: Official manga reader app from Shueisha Inc. Limited library but it mostly popular manga with good quality. mangamillion is recent temporary project.",
+    "alt_links": [
+      {
+        "label": "iOS",
+        "url": "https://apps.apple.com/app/id1442476536"
+      },
+      {
+        "label": "Android",
+        "url": "https://play.google.com/store/apps/details?id=jp.co.shueisha.mangaplus"
+      },
+      {
+        "label": "mangamillion",
+        "url": "https://mangamillion.shueisha.co.jp/en"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "webtoonapp",
+    "rank": 5,
+    "name": "Webtoons App",
+    "url": "https://play.google.com/store/apps/details?id=com.naver.linewebtoon",
+    "domain": "play.google.com",
+    "icon_url": "https://static.everythingmoe.com/icons/webtoon.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Webtoon reading app",
+      "Technically can read everything for free",
+      "Native platform for most webtoon authors"
+    ],
+    "cons": [
+      "Completed series locked behind coins or Ads",
+      "Need to pay for early access chapters"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "iOS",
+        "url": "https://apps.apple.com/app/id894546091"
+      },
+      {
+        "label": "Android",
+        "url": "https://play.google.com/store/apps/details?id=com.naver.linewebtoon"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "tachiyomisy",
+    "rank": 6,
+    "name": "TachiyomiSY",
+    "url": "https://mihon.app/forks/TachiyomiSY/",
+    "domain": "mihon.app",
+    "icon_url": "https://static.everythingmoe.com/icons/tachiyomisy.png",
+    "is_new": false,
+    "pros": [
+      "Same as Mihon + some features",
+      "E/Exhentai integrations"
+    ],
+    "cons": [
+      "Less popular",
+      "Not drastically different"
+    ],
+    "note": "note: This app forked from Tachiyomi (<a href=\"/s/mihon\">Mihon</a>)",
+    "alt_links": [
+      {
+        "label": "Guide",
+        "url": "https://everythingmoe.com/post/mihonguide.html"
+      },
+      {
+        "label": "Release",
+        "url": "https://github.com/jobobby04/TachiyomiSY/releases/latest"
+      },
+      {
+        "label": "Preview",
+        "url": "https://github.com/jobobby04/TachiyomiSYPreview/releases"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/jobobby04/TachiyomiSY"
+      },
+      {
+        "label": "Extensions",
+        "url": "https://keiyoushi.github.io/"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anymex",
+    "rank": 7,
+    "name": "AnymeX",
+    "url": "https://anymex.vercel.app/",
+    "domain": "anymex.vercel.app",
+    "icon_url": "https://static.everythingmoe.com/icons/anymex.png",
+    "is_new": false,
+    "pros": [
+      "Support Anime, Manga, Novel",
+      "Cross platform (Android, iOS, Mac, Windows, Linux)",
+      "Actively developed",
+      "Open source"
+    ],
+    "cons": [
+      "Need to install an extension to use",
+      "Extension installed separately",
+      "Not in iOS App store"
+    ],
+    "note": "note: Can use Mihon, Aniyomi, LNreader, Sora, CS, and Mangayomi extension (Android only). You need to add repo in the app setting. NyanTV is fork for Android TV.",
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/RyanYuuki/AnymeX"
+      },
+      {
+        "label": "Release",
+        "url": "https://github.com/RyanYuuki/AnymeX/releases/latest"
+      },
+      {
+        "label": "Aniyomi repo",
+        "url": "https://everythingmoe.com/post/aniyomirepo.html"
+      },
+      {
+        "label": "Mihon repo",
+        "url": "https://everythingmoe.com/post/mihonguide.html"
+      },
+      {
+        "label": "Mangayomi repo",
+        "url": "https://everythingmoe.com/post/mangayomirepo.html"
+      },
+      {
+        "label": "NyanTV",
+        "url": "https://github.com/NyanTV/NyanTV"
+      }
+    ],
+    "comment_count": 22,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "seanime",
+    "rank": 8,
+    "name": "Seanime",
+    "url": "https://seanime.app/",
+    "domain": "seanime.app",
+    "icon_url": "https://static.everythingmoe.com/icons/seanime.png",
+    "is_new": false,
+    "pros": [
+      "Support both anime & manga",
+      "Support viewing & download",
+      "Support debrid services",
+      "Cross platform (Android, iOS, Mac, Windows, Linux)",
+      "Nice interface",
+      "Actively developed",
+      "Open source"
+    ],
+    "cons": [
+      "Some features depend on torrent connection",
+      "Mobile need setup 2 separate app (client & server)",
+      "Extension installed separately"
+    ],
+    "note": "note: This app may use torrent connection; beware of potential issues with your ISP.",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://seanime.app/download"
+      },
+      {
+        "label": "Extensions",
+        "url": "https://github.com/Bas1874/Seanime-Marketplace"
+      },
+      {
+        "label": "Docs",
+        "url": "https://seanime.app/docs"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/5rahim/seanime"
+      }
+    ],
+    "comment_count": 17,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "miru",
+    "rank": 9,
+    "name": "Hayase",
+    "url": "https://hayase.watch/",
+    "domain": "hayase.watch",
+    "icon_url": "https://static.everythingmoe.com/icons/hayase.png",
+    "is_new": false,
+    "pros": [
+      "Anime watching app",
+      "Great user interface",
+      "Actively developed",
+      "Cross platform (Android, iOS, Mac, Windows, Linux)"
+    ],
+    "cons": [
+      "Depends on a torrent connection",
+      "iOS app only available for donors",
+      "Need to install an extension to use",
+      "Extension installed separately"
+    ],
+    "note": "note: Formerly known as Miru. This app uses NZB and torrent connection; beware of potential issues with your ISP. Not open source, but source available.",
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/hayase-app"
+      },
+      {
+        "label": "Extension",
+        "url": "https://everythingmoe.com/post/hayaserepo.html"
+      },
+      {
+        "label": "Wiki",
+        "url": "https://wiki.hayase.watch/"
+      }
+    ],
+    "comment_count": 35,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kototoro",
+    "rank": 10,
+    "name": "Kototoro",
+    "url": "https://kototoro-app.github.io/Kototoro/",
+    "domain": "kototoro-app.github.io",
+    "icon_url": "https://static.everythingmoe.com/icons/kototoro.png",
+    "is_new": false,
+    "pros": [
+      "Support Anime, LN, and Manga",
+      "Support integration with many other app (backups and extensions)",
+      "Support Android, iOS, and Windows",
+      "Open source"
+    ],
+    "cons": [
+      "New app / less popular"
+    ],
+    "note": "note: This app forked from <a href=\"/s/kotatsuapp\">Kotatsu</a>",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/Kototoro-app/Kototoro/releases/latest"
+      },
+      {
+        "label": "Sources Hub",
+        "url": "https://skepsun.github.io/kototoro-repo-hub/"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/Kototoro-app/Kototoro"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangapin",
+    "rank": 11,
+    "name": "Moe Browser",
+    "url": "https://mangapin.com/",
+    "domain": "mangapin.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangapin.png",
+    "is_new": false,
+    "pros": [
+      "Manga reading app (also support Anime & LN)",
+      "Many sources available",
+      "Support Android, iOS, and desktop extension"
+    ],
+    "cons": [
+      "Closed source",
+      "Some features locked behind paywall",
+      "Ads on free version"
+    ],
+    "note": "note: This app behave like web browser hybrid. Formerly known as MangaPin",
+    "alt_links": [
+      {
+        "label": "Android",
+        "url": "https://play.google.com/store/apps/details?id=com.endyq.trackkun"
+      },
+      {
+        "label": "iOS",
+        "url": "https://apps.apple.com/en/app/trackkun/id6466486279"
+      }
+    ],
+    "comment_count": 5,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "cloudstream",
+    "rank": 12,
+    "name": "CloudStream",
+    "url": "https://github.com/recloudstream/cloudstream",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/cloudstream.png",
+    "is_new": false,
+    "pros": [
+      "Extensible streaming app, has a lot of anime sources",
+      "Open extension system",
+      "Open source"
+    ],
+    "cons": [
+      "Android only",
+      "Need to install an extension to use",
+      "Hard to find good extension"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/recloudstream/cloudstream/releases/latest"
+      },
+      {
+        "label": "Guides 1",
+        "url": "https://cloudstream.miraheze.org/wiki/Main_Page"
+      },
+      {
+        "label": "Guides 2",
+        "url": "https://recloudstream.github.io/csdocs/"
+      },
+      {
+        "label": "Extensions 1",
+        "url": "https://cloudstream.miraheze.org/wiki/List_of_extensions"
+      },
+      {
+        "label": "Extensions 2",
+        "url": "https://rentry.org/cs3-repos"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anikku",
+    "rank": 13,
+    "name": "Anikku",
+    "url": "https://anikku-app.github.io/",
+    "domain": "anikku-app.github.io",
+    "icon_url": "https://static.everythingmoe.com/icons/anikku.png",
+    "is_new": false,
+    "pros": [
+      "Same as Aniyomi + new features",
+      "Actively developed"
+    ],
+    "cons": [
+      "Anime only"
+    ],
+    "note": "notes: This is a fork of Aniyomi but Manga removed. Made by same people who made Komikku. AniZen is another fork.",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/komikku-app/anikku/releases/latest"
+      },
+      {
+        "label": "Anime Extensions",
+        "url": "https://everythingmoe.com/post/aniyomirepo.html"
+      },
+      {
+        "label": "AniZen",
+        "url": "https://github.com/salmanbappi/AniZen"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "aniyomi",
+    "rank": 14,
+    "name": "Aniyomi",
+    "url": "https://aniyomi.org/",
+    "domain": "aniyomi.org",
+    "icon_url": "https://static.everythingmoe.com/icons/aniyomi.png",
+    "is_new": false,
+    "pros": [
+      "Support both anime & manga",
+      "Many extension sources are available",
+      "Actively developed",
+      "Open source"
+    ],
+    "cons": [
+      "Android only",
+      "Need to install an extension to use",
+      "Extension installed separately",
+      "Original repo no longer maintained"
+    ],
+    "note": "note: This app forked from Tachiyomi (<a href=\"/s/mihon\">Mihon</a>)",
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/aniyomiorg/aniyomi"
+      },
+      {
+        "label": "Release",
+        "url": "https://github.com/aniyomiorg/aniyomi/releases"
+      },
+      {
+        "label": "fork 1",
+        "url": "https://github.com/animiruorg/Animiru"
+      },
+      {
+        "label": "fork 2",
+        "url": "https://github.com/Animetailapp/Animetail"
+      },
+      {
+        "label": "fork 3",
+        "url": "https://github.com/andarcanum/Tadami-Aniyomi-fork"
+      },
+      {
+        "label": "Fork 4",
+        "url": "https://github.com/Seguaz/Nekoyomi"
+      },
+      {
+        "label": "Anime Extensions",
+        "url": "https://everythingmoe.com/post/aniyomirepo.html"
+      },
+      {
+        "label": "Manga Extensions",
+        "url": "https://everythingmoe.com/post/mihonguide.html"
+      }
+    ],
+    "comment_count": 27,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "lnreader",
+    "rank": 15,
+    "name": "LNReader",
+    "url": "https://www.lnreader.app/",
+    "domain": "lnreader.app",
+    "icon_url": "https://static.everythingmoe.com/icons/lnreader.png",
+    "is_new": false,
+    "pros": [
+      "Light novel reading app",
+      "Multiple sources available",
+      "Actively developed",
+      "Open source"
+    ],
+    "cons": [
+      "Android only",
+      "Need to install plugins to use"
+    ],
+    "note": "note: Novery is a fork.",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/LNReader/lnreader/releases"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/LNReader/lnreader"
+      },
+      {
+        "label": "Plugins",
+        "url": "https://www.lnreader.app/plugins"
+      },
+      {
+        "label": "Novery",
+        "url": "https://github.com/1Finn2me/Novery"
+      }
+    ],
+    "comment_count": 8,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "quicknovel",
+    "rank": 16,
+    "name": "QuickNovel",
+    "url": "https://github.com/LagradOst/QuickNovel",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/quicknovel2.png",
+    "is_new": false,
+    "pros": [
+      "Novel reading app",
+      "Multiple sources available",
+      "Open source"
+    ],
+    "cons": [
+      "Android only",
+      "Cannot read offline"
+    ],
+    "note": "note: Made by same people who made CloudStream",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/LagradOst/QuickNovel/releases/latest"
+      },
+      {
+        "label": "Fork",
+        "url": "https://github.com/Shadyteal2/QuickNovel-Enhanced"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "chimahon",
+    "rank": 17,
+    "name": "Chimahon",
+    "url": "https://github.com/sohilsayed/chimahon",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/chimahon.png",
+    "is_new": false,
+    "pros": [
+      "Anime, LN, Manga + OCR app",
+      "Many extension sources are available",
+      "Open source"
+    ],
+    "cons": [
+      "Need to install an extension to use",
+      "Extension installed separately",
+      "New app"
+    ],
+    "note": "notes: This is a fork of <a href=\"/s/mihon\">Mihon</a> and mixed with Kommiku. Extension same as Mihon / Aniyomi, and also support lnreader extensions. Added serveral features for learning tools like dictionary, OCR, Anki.",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/sohilsayed/chimahon/releases/latest"
+      },
+      {
+        "label": "Desktop ver",
+        "url": "https://github.com/1Selxo/Mangatan"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "yokai",
+    "rank": 18,
+    "name": "Yokai",
+    "url": "https://github.com/null2264/yokai",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/yokai.png",
+    "is_new": false,
+    "pros": [
+      "Same as TachiyomiJ2K",
+      "More recently developed"
+    ],
+    "cons": [
+      "Less popular"
+    ],
+    "note": "note: This app forked from <a href=\"/s/tachiyomij2k\">TachiyomiJ2K</a>",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/null2264/yokai/releases/latest"
+      },
+      {
+        "label": "Extensions",
+        "url": "https://keiyoushi.github.io/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "tsundoku",
+    "rank": 19,
+    "name": "Tsundoku",
+    "url": "https://tsundoku-otaku.github.io/",
+    "domain": "tsundoku-otaku.github.io",
+    "icon_url": "https://static.everythingmoe.com/icons/tsundoku.png",
+    "is_new": false,
+    "pros": [
+      "Light novel + Manga reading app",
+      "Multiple sources available",
+      "Actively developed",
+      "Open source"
+    ],
+    "cons": [
+      "Android only",
+      "Need to install extensions to use",
+      "Relatively new"
+    ],
+    "note": "note: This app forked from <a href=\"/s/mihon\">Mihon</a>. Also support LNReader extensions",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/tsundoku-otaku/tsundoku/releases"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/tsundoku-otaku/tsundoku"
+      },
+      {
+        "label": "Extensions",
+        "url": "https://novelsourcery.github.io/"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mirujs",
+    "rank": 20,
+    "name": "Miru",
+    "url": "https://miru.js.org/en/",
+    "domain": "miru.js.org",
+    "icon_url": "https://static.everythingmoe.com/icons/miruapp.png",
+    "is_new": false,
+    "pros": [
+      "Support anime, manga & novel",
+      "Open extension system",
+      "Support both android & windows",
+      "Open source"
+    ],
+    "cons": [
+      "Need to install an extension to use",
+      "Basic player & reader features",
+      "Not often maintained"
+    ],
+    "note": "note: Extension already included in the app. Click button on top right of the screen to select extension and enable it. You can edit extension code directly in the app. You can enable NSFW extensions on setting.",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/miru-project/miru-app/releases/latest"
+      },
+      {
+        "label": "Alpha",
+        "url": "https://github.com/miru-project/miru-alpha"
+      },
+      {
+        "label": "Extensions",
+        "url": "https://miru-repo.0n0.dev/"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/miru-project/miru-app"
+      }
+    ],
+    "comment_count": 12,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "tachidesk",
+    "rank": 21,
+    "name": "Suwayomi",
+    "url": "https://github.com/Suwayomi/Suwayomi-Server",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/suwayomi.png",
+    "is_new": false,
+    "pros": [
+      "Manga reading app",
+      "Many extension sources are available",
+      "Support Windows, Linux, Mac",
+      "Open source"
+    ],
+    "cons": [
+      "Desktop only"
+    ],
+    "note": "notes: Use same extension sources with Mihon, but entirely different app. Formerly known as Tachidesk. Sorayomi & Moku is different frontend for Suwayomi.",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/Suwayomi/Tachidesk-Server/releases/latest"
+      },
+      {
+        "label": "Extensions",
+        "url": "https://keiyoushi.github.io/extensions/"
+      },
+      {
+        "label": "Sorayomi",
+        "url": "https://github.com/Suwayomi/Tachidesk-Sorayomi"
+      },
+      {
+        "label": "Moku",
+        "url": "https://github.com/Youwes09/Moku"
+      }
+    ],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "houdoku",
+    "rank": 22,
+    "name": "Houdoku",
+    "url": "https://houdoku.org/",
+    "domain": "houdoku.org",
+    "icon_url": "https://static.everythingmoe.com/icons/houdoku.png",
+    "is_new": false,
+    "pros": [
+      "Manga reading app",
+      "Support Windows, Linux, Mac",
+      "Multiple sources are available",
+      "Nice interface",
+      "Open source"
+    ],
+    "cons": [
+      "Desktop only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/xgi/houdoku"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "fmd2",
+    "rank": 23,
+    "name": "FMD2",
+    "url": "https://github.com/dazedcat19/FMD2",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/fmd2.png",
+    "is_new": false,
+    "pros": [
+      "Manga downloader app",
+      "Many sources available",
+      "Bulk download supported",
+      "Open source"
+    ],
+    "cons": [
+      "Windows only",
+      "Manga only",
+      "Old user interface"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/dazedcat19/FMD2/releases/latest"
+      }
+    ],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "shiru",
+    "rank": 24,
+    "name": "Shiru",
+    "url": "https://github.com/RockinChaos/Shiru",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/shiru.png",
+    "is_new": false,
+    "pros": [
+      "Same as Miru + changes",
+      "Some different features"
+    ],
+    "cons": [
+      "Missing new features that added in Miru after fork"
+    ],
+    "note": "note: Forked from Miru (now become <a href=\"/s/miru\">Hayase</a>). This app uses a torrent connection; beware of potential issues with your ISP.",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/RockinChaos/Shiru/releases/latest"
+      },
+      {
+        "label": "Extension",
+        "url": "https://everythingmoe.com/post/shirurepo.html"
+      },
+      {
+        "label": "Gitlab repo",
+        "url": "https://gitlab.com/RockinChaos/Shiru"
+      },
+      {
+        "label": "Codeberg repo",
+        "url": "https://codeberg.org/RockinChaos/Shiru"
+      }
+    ],
+    "comment_count": 13,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animechicken",
+    "rank": 25,
+    "name": "AnimeChicken",
+    "url": "https://animechicken.app/",
+    "domain": "animechicken.app",
+    "icon_url": "https://static.everythingmoe.com/icons/achicken.png",
+    "is_new": false,
+    "pros": [
+      "Support anime & manga",
+      "Multi stream source",
+      "Works on iOS & Android"
+    ],
+    "cons": [
+      "Closed source"
+    ],
+    "note": "Note: Made by same people who made allanime (now <a href=\"/s/AllAnime\">MKissa</a>).",
+    "alt_links": [
+      {
+        "label": "iOS",
+        "url": "https://apps.apple.com/app/id1630632243"
+      },
+      {
+        "label": "Play Store",
+        "url": "https://play.google.com/store/apps/details?id=com.allanime.animechicken"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "nekomangaorg",
+    "rank": 26,
+    "name": "Neko",
+    "url": "https://github.com/nekomangaorg/Neko",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/nekomangaorg.png",
+    "is_new": false,
+    "pros": [
+      "Manga reading app",
+      "Long track record",
+      "Focus as MangaDex client",
+      "Actively developed",
+      "Open source"
+    ],
+    "cons": [
+      "Only have MangaDex contents",
+      "Android only"
+    ],
+    "note": "note: This app forked from Tachiyomi (<a href=\"/s/mihon\">Mihon</a>) but no extension support. Can merge with some other sources but not easy.",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/nekomangaorg/Neko/releases/latest"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "lncrawlerapp",
+    "rank": 27,
+    "name": "Lightnovel Crawler",
+    "url": "https://github.com/lncrawl/lightnovel-crawler",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/lncrawler.png",
+    "is_new": false,
+    "pros": [
+      "Light novel downloader app",
+      "Multiple sources available",
+      "Generate e-book output",
+      "Open source"
+    ],
+    "cons": [
+      "Desktop only"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "zangetsu",
+    "rank": 28,
+    "name": "Zangetsu",
+    "url": "https://zangetsu.online/",
+    "domain": "zangetsu.online",
+    "icon_url": "https://static.everythingmoe.com/icons/zangetsu.png",
+    "is_new": false,
+    "pros": [
+      "Manga, LN, Anime watching app",
+      "Support TV",
+      "Open source"
+    ],
+    "cons": [
+      "Need to install an extension to use"
+    ],
+    "note": "note: Support Cloudstream, Mihon, Aniyomi, LNReader extensions",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/Spyou/Zangetsu/releases/latest"
+      },
+      {
+        "label": "Guides",
+        "url": "https://zangetsu.online/install/"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/Spyou/Zangetsu"
+      },
+      {
+        "label": "Desktop",
+        "url": "https://github.com/Spyou/Zangetsu-Desktop"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "noveldr",
+    "rank": 29,
+    "name": "Novel DR",
+    "url": "https://moggle.is-a-good.dev/",
+    "domain": "moggle.is-a-good.dev",
+    "icon_url": "https://static.everythingmoe.com/icons/noveldr.png",
+    "is_new": false,
+    "pros": [
+      "Light novel reading app",
+      "Multiple sources available",
+      "Open source"
+    ],
+    "cons": [
+      "Android only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/Moggle-Khraum/NovelDR-site/releases"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/Moggle-Khraum/NovelDR-site"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hikari",
+    "rank": 30,
+    "name": "Hikari",
+    "url": "https://github.com/codegeasse1/hikari",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/github.png",
+    "is_new": true,
+    "pros": [
+      "Manga, LN, Anime watching app",
+      "Support TV",
+      "Many extensions support",
+      "Open source"
+    ],
+    "cons": [
+      "Need to install an extension to use"
+    ],
+    "note": "note: Support Cloudstream, Aniyomi, Streamio, and custom JSON scraper",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/codegeasse1/hikari/releases/latest"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "nyora",
+    "rank": 31,
+    "name": "Nyora",
+    "url": "https://nyora.xyz/",
+    "domain": "nyora.xyz",
+    "icon_url": "https://static.everythingmoe.com/icons/nyora.png",
+    "is_new": true,
+    "pros": [
+      "Manga reading app",
+      "Cross platform (Android, iOS, Mac, Windows, Linux)",
+      "Open source"
+    ],
+    "cons": [
+      "Android version need to install an extension to use",
+      "Extension installed separately"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "web",
+        "url": "https://web.nyora.xyz/"
+      },
+      {
+        "label": "cli",
+        "url": "https://github.com/Nyora-Manga/nyora-python"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/Nyora-Manga"
+      },
+      {
+        "label": "Extensions",
+        "url": "https://nyora.xyz/docs/android-add-sources/"
+      }
+    ],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "fushimoe",
+    "rank": 32,
+    "name": "Fushi",
+    "url": "https://fushi.moe/",
+    "domain": "fushi.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/fushimoe.png",
+    "is_new": true,
+    "pros": [
+      "Anime, LN, Manga + OCR app",
+      "Many extension sources are available",
+      "Support Windows, iOS, Mac, Android"
+    ],
+    "cons": [
+      "Short track record"
+    ],
+    "note": "note: Mixed a lot of features and components. Support mihon, aniyomi, mangayomi, lnreader extensions.",
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/hajisensai/Fushi"
+      },
+      {
+        "label": "Release",
+        "url": "https://github.com/hajisensai/Fushi/releases/latest"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "dantotsu",
+    "rank": 33,
+    "name": "Dantotsu",
+    "url": "https://git.rebelonion.dev/rebelonion/Dantotsu/src/branch/dev",
+    "domain": "git.rebelonion.dev",
+    "icon_url": "https://static.everythingmoe.com/icons/dantotsu.png",
+    "is_new": false,
+    "pros": [
+      "Support both anime, manga, and novel",
+      "Many extension sources are available",
+      "Nice user interface",
+      "Open source"
+    ],
+    "cons": [
+      "Android only",
+      "Need to install an extension to use",
+      "Extensions installed separately"
+    ],
+    "note": "notes: This app use same extension as aniyomi, tachiyomi (mihon), and also lnreader. interface are similar with Saikou.",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/itsmechinmoy/dantotsu-updater/releases/latest"
+      },
+      {
+        "label": "Fork",
+        "url": "https://github.com/AsrOfficialDev/ReDantotsu"
+      },
+      {
+        "label": "Anime Extensions",
+        "url": "https://everythingmoe.com/post/aniyomirepo.html"
+      },
+      {
+        "label": "Manga Extensions",
+        "url": "https://keiyoushi.github.io/"
+      }
+    ],
+    "comment_count": 31,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kmangaapp",
+    "rank": 34,
+    "name": "K MANGA",
+    "url": "https://kmanga.kodansha.com/",
+    "domain": "kmanga.kodansha.com",
+    "icon_url": "https://static.everythingmoe.com/icons/kmanga.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Manga reading app",
+      "Free to some manga / chapters",
+      "Good for reading currently publishing manga."
+    ],
+    "cons": [
+      "Need to pay for other chapters"
+    ],
+    "note": "note: Official website manga from Kodansha, free to read some chapters, u can get tiket pass to read other chapters using the app.",
+    "alt_links": [
+      {
+        "label": "Android",
+        "url": "https://play.google.com/store/apps/details?id=com.kodansha.kmanga"
+      },
+      {
+        "label": "iOS",
+        "url": "https://apps.apple.com/us/app/id1637040002"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "shonenjumpapp",
+    "rank": 35,
+    "name": "Shonen Jump App",
+    "url": "https://play.google.com/store/apps/details?id=com.viz.wsj.android",
+    "domain": "play.google.com",
+    "icon_url": "https://static.everythingmoe.com/icons/viz.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Manga reading app",
+      "Free to read latest chapters",
+      "Decent app interface"
+    ],
+    "cons": [
+      "Limited library",
+      "Region lock most countries",
+      "Need to subscribe for reading middle chapters"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "iOS",
+        "url": "https://apps.apple.com/app/id594237344"
+      },
+      {
+        "label": "Android",
+        "url": "https://play.google.com/store/apps/details?id=com.viz.wsj.android"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangatoon",
+    "rank": 36,
+    "name": "MangaToon",
+    "url": "https://mangatoon.mobi/",
+    "domain": "mangatoon.mobi",
+    "icon_url": "https://static.everythingmoe.com/icons/mangatoon.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Webtoon reading app",
+      "Native platform for most webtoon authors"
+    ],
+    "cons": [
+      "Webtoon only",
+      "Freemium with a lot of ads"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "iOS",
+        "url": "https://apps.apple.com/app/id1385287093"
+      },
+      {
+        "label": "Android",
+        "url": "https://play.google.com/store/apps/details?id=mobi.mangatoon.comics.aphone"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "venera",
+    "rank": 37,
+    "name": "venera",
+    "url": "https://github.com/venera-app/venera",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/venera.png",
+    "is_new": false,
+    "pros": [
+      "Manga reading app",
+      "Cross platform (Android, iOS, Mac, Windows, Linux)",
+      "Open extension system",
+      "Open source"
+    ],
+    "cons": [
+      "Few english manga source",
+      "Not in iOS App store",
+      "No longer maintained"
+    ],
+    "note": "note: Extension source already included in the app. You can edit extension code directly in the app.",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/venera-app/venera/releases/latest"
+      },
+      {
+        "label": "F-Droid",
+        "url": "https://f-droid.org/packages/com.github.wgh136.venera/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "manatan",
+    "rank": 38,
+    "name": "Manatan",
+    "url": "https://manatan.com/",
+    "domain": "manatan.com",
+    "icon_url": "https://static.everythingmoe.com/icons/suwayomi.png",
+    "is_new": false,
+    "pros": [
+      "Anime, LN, Manga + OCR app",
+      "Many extension sources are available",
+      "Support Windows, Linux, iOS, Mac, Android"
+    ],
+    "cons": [
+      "Closed source",
+      "Paid features",
+      "Android support is using webview",
+      "Short track record"
+    ],
+    "note": "notes: Mostly the same with Suwayomi, but added features such as OCR and more focus as learning tools.",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/KolbyML/Manatan/releases/latest"
+      },
+      {
+        "label": "Extensions",
+        "url": "https://manatan-community.github.io/extensions/"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/KolbyML/Manatan"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "shonenx",
+    "rank": 39,
+    "name": "ShonenX",
+    "url": "https://shonenx.vercel.app/",
+    "domain": "shonenx.vercel.app",
+    "icon_url": "https://static.everythingmoe.com/icons/shonenx.png",
+    "is_new": false,
+    "pros": [
+      "Anime streaming app",
+      "Nice interface",
+      "Works on Windows, Linux, and Android"
+    ],
+    "cons": [
+      "Few source options"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/Darkx-dev/ShonenX"
+      },
+      {
+        "label": "Release",
+        "url": "https://github.com/roshancodespace/ShonenX/releases/latest"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animetvapp",
+    "rank": 40,
+    "name": "AnimeTV",
+    "url": "https://github.com/amarullz/kaicodex/tree/main/generated/bin",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/animetvapp.png",
+    "is_new": false,
+    "pros": [
+      "Anime watching app",
+      "Multiple sources available",
+      "Support both Desktop, Android & TV",
+      "Open source"
+    ],
+    "cons": [],
+    "note": "note: App repo is deleted, but the dev still publish the app.",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/amarullz/kaicodex/tree/main/generated/bin"
+      },
+      {
+        "label": "Original repo",
+        "url": "https://github.com/amarullz/AnimeTV"
+      },
+      {
+        "label": "Fork 1",
+        "url": "https://animetv-fork.github.io/"
+      },
+      {
+        "label": "Fork 2",
+        "url": "https://github.com/paregi12/AnimeTV"
+      }
+    ],
+    "comment_count": 31,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "ireader",
+    "rank": 41,
+    "name": "IReader",
+    "url": "https://github.com/IReaderorg/IReader",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/ireader.png",
+    "is_new": false,
+    "pros": [
+      "Light novel reading app",
+      "Support both android & desktop",
+      "Open source"
+    ],
+    "cons": [
+      "Less popular"
+    ],
+    "note": "note: This app support LNReader & legado plugins",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/IReaderorg/IReader/releases/latest"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "jhentai",
+    "rank": 42,
+    "name": "JHenTai",
+    "url": "https://github.com/jiangtian616/JHenTai",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/jhentai.png",
+    "is_new": false,
+    "pros": [
+      "Exhentai viewer",
+      "Nice user interface",
+      "Open source"
+    ],
+    "cons": [
+      "Exhentai & E-hentai only",
+      "Require login for Exhentai access"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/jiangtian616/JHenTai/releases/latest"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "tatakai",
+    "rank": 43,
+    "name": "Tatakai",
+    "url": "https://tatakai.app/",
+    "domain": "tatakai.app",
+    "icon_url": "https://static.everythingmoe.com/icons/tatakai.png",
+    "is_new": false,
+    "pros": [
+      "Anime watching app",
+      "Support both desktop & mobile",
+      "Nice user interface",
+      "Open source"
+    ],
+    "cons": [
+      "Need to add an extension to use"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/snozxyx/tatakai/releases/latest"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/snozxyx/tatakai"
+      },
+      {
+        "label": "Web",
+        "url": "https://tatakai.me/"
+      }
+    ],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "ehviewer",
+    "rank": 44,
+    "name": "Ehviewer",
+    "url": "https://github.com/FooIbar/EhViewer",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/ehviewer.png",
+    "is_new": false,
+    "pros": [
+      "Exhentai viewer",
+      "Nice user interface",
+      "Open source"
+    ],
+    "cons": [
+      "Android only",
+      "Exhentai & E-hentai only",
+      "Require login for Exhentai access"
+    ],
+    "note": "The original repo is archived.",
+    "alt_links": [
+      {
+        "label": "Original",
+        "url": "https://gitlab.com/NekoInverter/EhViewer"
+      },
+      {
+        "label": "bypass",
+        "url": "https://github.com/UjuiUjuMandan/EhViewer"
+      },
+      {
+        "label": "CN Ver",
+        "url": "https://github.com/xiaojieonly/Ehviewer_CN_SXJ"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "senpwaiapp",
+    "rank": 45,
+    "name": "Senpwai",
+    "url": "https://github.com/SenZmaKi/Senpwai",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/senpwaiapp.png",
+    "is_new": false,
+    "pros": [
+      "Batch DL from streaming sites",
+      "Auto download new episodes"
+    ],
+    "cons": [
+      "Download anime only",
+      "No built-in playback"
+    ],
+    "note": "note: Also support torrent.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "ehpanda",
+    "rank": 46,
+    "name": "EhPanda",
+    "url": "https://ehpanda.app/",
+    "domain": "ehpanda.app",
+    "icon_url": "https://static.everythingmoe.com/icons/ehpanda.png",
+    "is_new": false,
+    "pros": [
+      "Exhentai viewer",
+      "Nice user interface",
+      "Open source"
+    ],
+    "cons": [
+      "iOS only",
+      "Not in app store",
+      "Exhentai & E-hentai only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/EhPanda-Team/EhPanda/releases/latest"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/EhPanda-Team/EhPanda"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "shiroxios",
+    "rank": 47,
+    "name": "Shirox",
+    "url": "https://shiroxapp.github.io/",
+    "domain": "shiroxapp.github.io",
+    "icon_url": "https://static.everythingmoe.com/icons/shiroxapp.png",
+    "is_new": false,
+    "pros": [
+      "Support Anime and Manga",
+      "Support iOS && macOS",
+      "Actively developed",
+      "Open source"
+    ],
+    "cons": [
+      "iOS/MacOS only",
+      "Need to install an extension to use",
+      "Extension installed separately",
+      "Not in App store"
+    ],
+    "note": "note: Uses same extension with <a href=\"/s/soraios\">Luna</a>, and <a href=\"/s/seanime\">Seanime</a>.",
+    "alt_links": [
+      {
+        "label": "Extensions",
+        "url": "https://sora-modules.xdfke.me/"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/xibrox/Shirox"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "soraios",
+    "rank": 48,
+    "name": "Luna",
+    "url": "https://github.com/cranci1/Luna",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/luna.png",
+    "is_new": false,
+    "pros": [
+      "Support Anime & Novel",
+      "Support iOS && macOS",
+      "Open source"
+    ],
+    "cons": [
+      "iOS/MacOS only",
+      "Need to install an extension to use",
+      "Extension installed separately",
+      "Not in App store"
+    ],
+    "note": "note: Luna is newer version of Sora. Made by same developer as Ryu iOS app.",
+    "alt_links": [
+      {
+        "label": "Sora",
+        "url": "https://github.com/cranci1/Sora"
+      },
+      {
+        "label": "IPA",
+        "url": "https://github.com/cranci1/Luna/releases"
+      },
+      {
+        "label": "Extensions",
+        "url": "https://sora-modules.xdfke.me/"
+      },
+      {
+        "label": "Fork",
+        "url": "https://github.com/Soupy-dev/Eclipse"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mojuru",
+    "rank": 49,
+    "name": "Mojuru",
+    "url": "https://www.mojuru.app/",
+    "domain": "mojuru.app",
+    "icon_url": "https://static.everythingmoe.com/icons/mojuru.png",
+    "is_new": false,
+    "pros": [
+      "Support Anime & Novel",
+      "Support iOS && macOS",
+      "Actively developed",
+      "Open source"
+    ],
+    "cons": [
+      "iOS/MacOS only",
+      "Need to install an extension to use",
+      "Extension installed separately",
+      "Not in App store"
+    ],
+    "note": "note: Uses same extension with <a href=\"/s/soraios\">Sora</a> (now Luna).",
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/mojuru-app/mojuru"
+      },
+      {
+        "label": "Extensions",
+        "url": "https://sora-modules.xdfke.me/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hentoid",
+    "rank": 50,
+    "name": "Hentoid",
+    "url": "https://codeberg.org/VioletKnight/Hentoid",
+    "domain": "codeberg.org",
+    "icon_url": "https://static.everythingmoe.com/icons/hentoid.png",
+    "is_new": false,
+    "pros": [
+      "Doujinshi & H-Manga reader",
+      "Multiple sources included"
+    ],
+    "cons": [
+      "Android only"
+    ],
+    "note": "note: This app display NSFW contents",
+    "alt_links": [
+      {
+        "label": "wiki",
+        "url": "https://codeberg.org/VioletKnight/Hentoid/wiki"
+      },
+      {
+        "label": "Releases",
+        "url": "https://codeberg.org/VioletKnight/Hentoid/releases"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "tankobun",
+    "rank": 51,
+    "name": "Tankobun",
+    "url": "https://github.com/JohanKRS/Tankobun",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/tankobun.png",
+    "is_new": false,
+    "pros": [
+      "Manga reading app",
+      "Many extension sources are available",
+      "Open source"
+    ],
+    "cons": [
+      "Android only",
+      "New app"
+    ],
+    "note": "note: Support <a href=\"/post/mihonguide.html\">Mihon extensions</a>.",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/JohanKRS/Tankobun/releases/latest"
+      },
+      {
+        "label": "Extensions",
+        "url": "https://everythingmoe.com/post/mihonguide.html"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "dartotsu",
+    "rank": 52,
+    "name": "Dartotsu",
+    "url": "https://github.com/aayush2622/Dartotsu",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/dartotsu.png",
+    "is_new": false,
+    "pros": [
+      "Support Anime, LN, and Manga",
+      "Actively developed",
+      "Cross platform (Android, iOS, Mac, Windows, Linux)",
+      "Open source"
+    ],
+    "cons": [
+      "Short track record",
+      "Need to install an extension to use",
+      "Extension installed separately",
+      "Not in iOS App store"
+    ],
+    "note": "note: Can use Mangayomi, Sora, Tsundoku, LNReader, and Aniyomi extension.",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/aayush2622/Dartotsu/releases/latest"
+      },
+      {
+        "label": "Extension guide",
+        "url": "https://everythingmoe.com/post/mangayomirepo.html"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "hakuneko",
+    "rank": 53,
+    "name": "Hakuneko",
+    "url": "https://hakuneko.download/",
+    "domain": "hakuneko.download",
+    "icon_url": "https://static.everythingmoe.com/icons/hakuneko.png",
+    "is_new": false,
+    "pros": [
+      "Support both anime & manga",
+      "Ton of website sources supported",
+      "Support viewing & download",
+      "Support Windows, Mac, Linux",
+      "Open source"
+    ],
+    "cons": [
+      "Desktop only",
+      "Old user interface",
+      "Not designed for bulk download"
+    ],
+    "note": "note: haruneko is prototype of HakuNeko (like beta version), more actively maintained.",
+    "alt_links": [
+      {
+        "label": "haruneko",
+        "url": "https://github.com/manga-download/haruneko"
+      },
+      {
+        "label": "Release",
+        "url": "https://github.com/manga-download/hakuneko/releases/latest"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/manga-download/hakuneko"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "tachiyomij2k",
+    "rank": 54,
+    "name": "TachiyomiJ2K",
+    "url": "https://mihon.app/forks/TachiyomiJ2K/",
+    "domain": "mihon.app",
+    "icon_url": "https://static.everythingmoe.com/icons/tachiyomij2k.png",
+    "is_new": false,
+    "pros": [
+      "Same as Mihon + new features",
+      "Offer completely different UI design",
+      "One handed support"
+    ],
+    "cons": [
+      "Less popular",
+      "Wasn't maintained for long time"
+    ],
+    "note": "note: This app forked from Tachiyomi (<a href=\"/s/mihon\">Mihon</a>)",
+    "alt_links": [
+      {
+        "label": "Guide",
+        "url": "https://everythingmoe.com/post/mihonguide.html"
+      },
+      {
+        "label": "Release",
+        "url": "https://github.com/Jays2Kings/tachiyomiJ2K/releases/latest"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/Jays2Kings/tachiyomiJ2K"
+      },
+      {
+        "label": "Extensions",
+        "url": "https://keiyoushi.github.io/"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "noveldokusha",
+    "rank": 55,
+    "name": "NovelDokusha",
+    "url": "https://github.com/nanihadesuka/NovelDokusha",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/noveldokusha.png",
+    "is_new": false,
+    "pros": [
+      "Light novel reading app",
+      "Multiple sources available",
+      "Open source"
+    ],
+    "cons": [
+      "Android only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/nanihadesuka/NovelDokusha/releases/latest"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "globalmangaup",
+    "rank": 56,
+    "name": "Manga UP!",
+    "url": "https://global.manga-up.com/",
+    "domain": "global.manga-up.com",
+    "icon_url": "https://static.everythingmoe.com/icons/globalmangaup.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Manga reading app",
+      "Free to read early chapters"
+    ],
+    "cons": [
+      "Small library",
+      "Need to pay to read the rest"
+    ],
+    "note": "note: Official manga app from Square Enix.",
+    "alt_links": [
+      {
+        "label": "iOS",
+        "url": "https://apps.apple.com/app/id1623721894"
+      },
+      {
+        "label": "Android",
+        "url": "https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.mangaup_global"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "comikey",
+    "rank": 57,
+    "name": "Comikey",
+    "url": "https://comikey.com/",
+    "domain": "comikey.com",
+    "icon_url": "https://static.everythingmoe.com/icons/comikey.png",
+    "is_new": false,
+    "pros": [
+      "Licensed",
+      "Manga reading app",
+      "Free to read early chapters"
+    ],
+    "cons": [
+      "Very small library",
+      "Need to pay to read the rest"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "iOS",
+        "url": "https://apps.apple.com/app/id1601348237"
+      },
+      {
+        "label": "Android",
+        "url": "https://play.google.com/store/apps/details?id=com.comikey.banagher"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "totoro",
+    "rank": 58,
+    "name": "Totoro",
+    "url": "https://github.com/insomniachi/Totoro",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/totoro.png",
+    "is_new": false,
+    "pros": [
+      "Support both anime & manga",
+      "Multiple website sources supported",
+      "Integrated with tracker sync",
+      "Open source"
+    ],
+    "cons": [
+      "Windows 10+ only"
+    ],
+    "note": "note: Previously forked from AnimDL",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/insomniachi/Totoro/releases/latest"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "zenshin",
+    "rank": 59,
+    "name": "Zenshin",
+    "url": "https://github.com/hitarth-gg/zenshin",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/zenshin.png",
+    "is_new": false,
+    "pros": [
+      "Anime watching app",
+      "Torrent or animepahe scraper",
+      "Great user interface",
+      "Actively developed",
+      "Open source"
+    ],
+    "cons": [
+      "Desktop only",
+      "Some features depend on torrent connection"
+    ],
+    "note": "note: This app may uses a torrent connection; beware of potential issues with your ISP.",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/hitarth-gg/zenshin/releases/latest"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "tachimanga",
+    "rank": 60,
+    "name": "Tachimanga",
+    "url": "https://apps.apple.com/us/app/tachimanga/id6447486175",
+    "domain": "apps.apple.com",
+    "icon_url": "https://static.everythingmoe.com/icons/tachimanga.png",
+    "is_new": false,
+    "pros": [
+      "Manga reading app",
+      "Work on iOS",
+      "Exist in iOS App Store"
+    ],
+    "cons": [
+      "Closed source",
+      "Require third party extension for work",
+      "iOS only",
+      "Lot of features behind paywall"
+    ],
+    "note": "note: Uses same extension with <a href=\"/s/mihon\">Mihon</a>.",
+    "alt_links": [
+      {
+        "label": "Guide",
+        "url": "https://tachimanga.app/help/guides/get-started.html"
+      }
+    ],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "paperback",
+    "rank": 61,
+    "name": "Paperback",
+    "url": "https://paperback.moe/",
+    "domain": "paperback.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/paperback.png",
+    "is_new": false,
+    "pros": [
+      "Manga reading app",
+      "Work on iOS",
+      "Exist in iOS App Store"
+    ],
+    "cons": [
+      "Closed source",
+      "Require third party extension for work",
+      "Complicated to setup",
+      "iOS only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Extensions",
+        "url": "https://paperbackextensionrepo.xyz/"
+      },
+      {
+        "label": "Guide",
+        "url": "https://www.youtube.com/watch?v=GU9prPNmRt8"
+      },
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/app/id1626613373"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "suwatte",
+    "rank": 62,
+    "name": "Suwatte",
+    "url": "https://www.suwatte.app/",
+    "domain": "suwatte.app",
+    "icon_url": "https://static.everythingmoe.com/icons/suwatte.png",
+    "is_new": false,
+    "pros": [
+      "Manga reading app",
+      "Exist in iOS App Store",
+      "Open source"
+    ],
+    "cons": [
+      "iOS only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/app/suwatte/id6448855813"
+      },
+      {
+        "label": "Extensions",
+        "url": "https://bergelmir.mantton.com/"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/Suwatte/Suwatte"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "ketsuapp",
+    "rank": 63,
+    "name": "Ketsu",
+    "url": "https://ketsu.app/",
+    "domain": "ketsu.app",
+    "icon_url": "https://static.everythingmoe.com/icons/ketsuapp.png",
+    "is_new": false,
+    "pros": [
+      "Anime watching app",
+      "Work on iOS & Mac",
+      "Multiple sources available",
+      "Open extension support"
+    ],
+    "cons": [
+      "Not in iOS App store",
+      "Closed source",
+      "Require third party extension for work",
+      "Streaming anime only",
+      "iOS only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Modules",
+        "url": "https://mprotmod.github.io/Modules-KETSU/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "animestreamapp",
+    "rank": 64,
+    "name": "animestream",
+    "url": "https://github.com/frostnova721/animestream",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/animestreamapp.png",
+    "is_new": false,
+    "pros": [
+      "Anime streaming app",
+      "Multiple source available",
+      "Actively developed"
+    ],
+    "cons": [
+      "Relatively new"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/frostnova721/animestream/releases/latest"
+      }
+    ],
+    "comment_count": 4,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "azyxapp",
+    "rank": 65,
+    "name": "Azyx",
+    "url": "https://github.com/reyyuuki/Azyx",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/azyxapp.png",
+    "is_new": false,
+    "pros": [
+      "Support Anime, LN, and Manga",
+      "Cross platform (Android, iOS, Mac, Windows, Linux)",
+      "Open source"
+    ],
+    "cons": [
+      "Short track record",
+      "Need to install an extension to use",
+      "Extension installed separately",
+      "Not in iOS App store"
+    ],
+    "note": "note: Use Mangayomi extension",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/reyyuuki/Azyx/releases/latest"
+      },
+      {
+        "label": "Extension guide",
+        "url": "https://everythingmoe.com/post/mangayomirepo.html"
+      }
+    ],
+    "comment_count": 7,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "shosetsu",
+    "rank": 66,
+    "name": "Shosetsu",
+    "url": "https://gitlab.com/shosetsuorg/shosetsu",
+    "domain": "gitlab.com",
+    "icon_url": "https://static.everythingmoe.com/icons/shosetsu.png",
+    "is_new": false,
+    "pros": [
+      "Light novel reading app",
+      "Multiple sources available",
+      "Open source"
+    ],
+    "cons": [
+      "Harder to use compare to LNReader",
+      "Need to install an extension to use",
+      "Android only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://gitlab.com/shosetsuorg/shosetsu/-/releases/permalink/latest"
+      }
+    ],
+    "comment_count": 2,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "zantaku",
+    "rank": 67,
+    "name": "Zantaku",
+    "url": "https://zantaku.com/",
+    "domain": "zantaku.com",
+    "icon_url": "https://static.everythingmoe.com/icons/zantaku.png",
+    "is_new": false,
+    "pros": [
+      "Support both anime & manga",
+      "Open source"
+    ],
+    "cons": [
+      "Rely on third party api (consumet)",
+      "Android only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/zantaku/Zantaku/releases/latest"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/zantaku/Zantaku"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "unyo",
+    "rank": 68,
+    "name": "Unyo",
+    "url": "https://github.com/K3vinb5/Unyo",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/unyo.png",
+    "is_new": false,
+    "pros": [
+      "Support both anime & manga",
+      "Multiple sources are available",
+      "Open source"
+    ],
+    "cons": [
+      "Desktop only",
+      "Short track record"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "komikku",
+    "rank": 69,
+    "name": "Komikku",
+    "url": "https://codeberg.org/valos/Komikku",
+    "domain": "codeberg.org",
+    "icon_url": "https://static.everythingmoe.com/icons/Komikku.png",
+    "is_new": false,
+    "pros": [
+      "Manga reading app",
+      "Multiple sources are available",
+      "Nice interface"
+    ],
+    "cons": [
+      "Linux only",
+      "Manga reading only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Flathub",
+        "url": "https://flathub.org/apps/info.febvre.Komikku"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "pahebatcher",
+    "rank": 70,
+    "name": "pahebatcher",
+    "url": "https://github.com/abdullahkhfb/pahebatcher",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/github.png",
+    "is_new": false,
+    "pros": [
+      "Anime downloading app",
+      "Support Windows"
+    ],
+    "cons": [
+      "Animepahe only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/abdullahkhfb/pahebatcher/releases/latest"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "aidoku",
+    "rank": 71,
+    "name": "Aidoku",
+    "url": "https://aidoku.app/",
+    "domain": "aidoku.app",
+    "icon_url": "https://static.everythingmoe.com/icons/aidoku.png",
+    "is_new": false,
+    "pros": [
+      "Manga reading app",
+      "Works on iOS",
+      "Open source"
+    ],
+    "cons": [
+      "Not in iOS App store",
+      "iOS only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Extensions",
+        "url": "https://aidoku-community.github.io/sources/"
+      },
+      {
+        "label": "IPA",
+        "url": "https://github.com/Aidoku/Aidoku/releases/latest"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/Aidoku/Aidoku"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "otakuworld",
+    "rank": 72,
+    "name": "OtakuWorld",
+    "url": "https://github.com/jakepurple13/OtakuWorld",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/OtakuWorld.png",
+    "is_new": false,
+    "pros": [
+      "Apps for Anime, Manga, Novel, and Moives",
+      "Actively developed",
+      "Open source"
+    ],
+    "cons": [
+      "Android only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/jakepurple13/OtakuWorld/releases/latest"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anisurge",
+    "rank": 73,
+    "name": "Mizuki",
+    "url": "https://mizuki.to/",
+    "domain": "mizuki.to",
+    "icon_url": "https://static.everythingmoe.com/icons/anisurge.png",
+    "is_new": false,
+    "pros": [
+      "Anime watching app",
+      "Support Android & Desktop",
+      "Open source"
+    ],
+    "cons": [
+      "Not that popular yet"
+    ],
+    "note": "note: Formerly known as AniSurge.",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/Anisurge/App/releases/latest"
+      },
+      {
+        "label": "Git repo",
+        "url": "https://github.com/Anisurge/App"
+      }
+    ],
+    "comment_count": 10,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "exhentaimanager",
+    "rank": 74,
+    "name": "exhentai-manager",
+    "url": "https://github.com/SchneeHertz/exhentai-manga-manager",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/exhentaimanager.png",
+    "is_new": false,
+    "pros": [
+      "Exhentai desktop viewer",
+      "Open source"
+    ],
+    "cons": [
+      "Desktop only",
+      "Exhentai only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/SchneeHertz/exhentai-manga-manager/releases/latest"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "teemii",
+    "rank": 75,
+    "name": "Teemii",
+    "url": "https://www.teemii.io/",
+    "domain": "teemii.io",
+    "icon_url": "https://static.everythingmoe.com/icons/teemii.png",
+    "is_new": false,
+    "pros": [
+      "Manga reading webapp",
+      "Multiple sources available",
+      "Open source"
+    ],
+    "cons": [
+      "Desktop only",
+      "Complicated to setup"
+    ],
+    "note": "This is web app, run as local server and accessed with web browser",
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/dokkaner/teemii"
+      },
+      {
+        "label": "Guide",
+        "url": "https://docs.teemii.io/Installation-Guide/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kotatsudesktop",
+    "rank": 76,
+    "name": "Kotatsu-dl",
+    "url": "https://github.com/YakaTeam/kotatsu-dl",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/kotatsuapp.png",
+    "is_new": false,
+    "pros": [
+      "Manga downloader app",
+      "Many sources available",
+      "Open source"
+    ],
+    "cons": [
+      "Desktop only",
+      "Download only"
+    ],
+    "note": "Made by same developer as Kotatsu mobile app. Original repo no longer maintained, fork is available but also archived.",
+    "alt_links": [
+      {
+        "label": "Original",
+        "url": "https://github.com/KotatsuApp/kotatsu-dl"
+      },
+      {
+        "label": "Release",
+        "url": "https://github.com/YakaTeam/kotatsu-dl/releases/latest"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "awery",
+    "rank": 77,
+    "name": "Awery",
+    "url": "https://github.com/MrBoomDeveloper/Awery",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/awery.png",
+    "is_new": false,
+    "pros": [
+      "Anime watching app",
+      "Nice user interface",
+      "Many extension sources are available",
+      "Open source"
+    ],
+    "cons": [
+      "Android only",
+      "Need to install an extension to use",
+      "Extensions installed separately",
+      "Short track record",
+      "Rarely maintained"
+    ],
+    "note": "note: This app forked from Dantotsu. Can use same extension as Aniyomi.",
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/MrBoomDeveloper/Awery"
+      },
+      {
+        "label": "Release",
+        "url": "https://github.com/MrBoomDeveloper/Awery/releases"
+      },
+      {
+        "label": "Anime Extensions",
+        "url": "https://everythingmoe.com/post/aniyomirepo.html"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kitsuneapp",
+    "rank": 78,
+    "name": "Kitsune App",
+    "url": "https://github.com/professorDeveloper/Kitsune-App",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/kitsuneapp.png",
+    "is_new": false,
+    "pros": [
+      "Anime watching app",
+      "Multiple sources available",
+      "Open source"
+    ],
+    "cons": [
+      "Anime streaming only",
+      "Short track record",
+      "Android only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/professorDeveloper/Kitsune-App/releases/latest"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "boorusphere",
+    "rank": 79,
+    "name": "Boorusphere",
+    "url": "https://github.com/Kropatz/boorusphere",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/boorusphere.png",
+    "is_new": false,
+    "pros": [
+      "Imageboards viewer app",
+      "Open source"
+    ],
+    "cons": [
+      "Android only",
+      "Imageboards only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/Kropatz/boorusphere/releases/latest"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kaguyaapp",
+    "rank": 80,
+    "name": "Kaguya App",
+    "url": "https://github.com/hoangvu12/kaguya-app",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/kaguyaapp.png",
+    "is_new": false,
+    "pros": [
+      "Anime watching app",
+      "Multiple sources available",
+      "Open source"
+    ],
+    "cons": [
+      "Need modules to use",
+      "Android only",
+      "Anime only",
+      "Not developed anymore"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/hoangvu12/kaguya-app/releases"
+      },
+      {
+        "label": "Modules Guide",
+        "url": "https://everythingmoe.com/post/kaguyamodule.html"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "inknest",
+    "rank": 81,
+    "name": "InkNest",
+    "url": "https://p2devs.github.io/InkNest/",
+    "domain": "p2devs.github.io",
+    "icon_url": "https://static.everythingmoe.com/icons/inknest.png",
+    "is_new": false,
+    "pros": [
+      "Comic & manga reading app",
+      "Support iOS & Android",
+      "Open source"
+    ],
+    "cons": [
+      "Basic player & reader features",
+      "Limited source options",
+      "Not in iOS App store"
+    ],
+    "note": "note: Default showing comics, you can switch to anime in setting",
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/p2devs/InkNest"
+      },
+      {
+        "label": "Release",
+        "url": "https://github.com/p2devs/InkNest/releases/latest"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "mangazone",
+    "rank": 82,
+    "name": "MangaZone",
+    "url": "https://mangazoneapp.com/",
+    "domain": "mangazoneapp.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mangazone.png",
+    "is_new": false,
+    "pros": [
+      "Manga reading app",
+      "Multiple sources available",
+      "Support iOS",
+      "Exist on iOS App Store"
+    ],
+    "cons": [
+      "Closed source",
+      "Ask for payment on some manga"
+    ],
+    "note": "note: Made by same people who made MangaFox.",
+    "alt_links": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/us/app/manga-mango/id1622755189"
+      }
+    ],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "csclab",
+    "rank": 83,
+    "name": "CSC LAB",
+    "url": "https://csc-lab.xyz/",
+    "domain": "csc-lab.xyz",
+    "icon_url": "https://static.everythingmoe.com/icons/csc-lab.png",
+    "is_new": false,
+    "pros": [
+      "Apps for Anime, Manga, Hentai"
+    ],
+    "cons": [
+      "Closed source",
+      "Android only"
+    ],
+    "note": "note: This is small indie dev",
+    "alt_links": [
+      {
+        "label": "Anime",
+        "url": "https://animecast.xyz/"
+      },
+      {
+        "label": "Manga",
+        "url": "https://manga-cast.com/"
+      },
+      {
+        "label": "Hentai",
+        "url": "https://hentaicast.csc-lab.xyz/"
+      },
+      {
+        "label": "Drama",
+        "url": "https://doramacast.csc-lab.xyz/Dev profile"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anivu",
+    "rank": 84,
+    "name": "AniVu",
+    "url": "https://github.com/SkyD666/AniVu",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/anivu.png",
+    "is_new": false,
+    "pros": [
+      "RSS reader with bit torrent and video playback",
+      "Actively developed",
+      "Open source"
+    ],
+    "cons": [
+      "Need to input RSS feed url on your own",
+      "Depends on a torrent connection"
+    ],
+    "note": "note: This app uses a torrent connection; beware of potential issues with your ISP.",
+    "alt_links": [
+      {
+        "label": "F-Droid",
+        "url": "https://f-droid.org/packages/com.skyd.anivu"
+      },
+      {
+        "label": "Release",
+        "url": "https://github.com/SkyD666/AniVu/releases/latest"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "akuse",
+    "rank": 85,
+    "name": "akuse",
+    "url": "https://github.com/akuse-app/akuse",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/akuse.png",
+    "is_new": false,
+    "pros": [
+      "Anime streaming app",
+      "Nice interface",
+      "Open source"
+    ],
+    "cons": [
+      "Anime only",
+      "Desktop only",
+      "No longer maintained"
+    ],
+    "note": "note: Currently all stream source is broken",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/akuse-app/akuse/releases/latest"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "ranobe",
+    "rank": 86,
+    "name": "Ranobe",
+    "url": "https://github.com/ranobe-org/ranobe",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/ranobe.png",
+    "is_new": false,
+    "pros": [
+      "Simple LN reader app",
+      "Open source"
+    ],
+    "cons": [
+      "Basic features",
+      "Android only"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/ranobe-org/ranobe/releases/latest"
+      },
+      {
+        "label": "LN Downloader",
+        "url": "https://play.google.com/store/apps/details?id=org.ranobe.ranobe"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "kaizoyu",
+    "rank": 87,
+    "name": "Kaizoyu!",
+    "url": "https://github.com/astarivi/Kaizoyu",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/kaizoyu.png",
+    "is_new": false,
+    "pros": [
+      "Anime watching app",
+      "Super high quality video",
+      "Open source"
+    ],
+    "cons": [
+      "Medium library",
+      "XDCC protocol only",
+      "Large bandwidth usage, often will buffer",
+      "Streaming only",
+      "Android only",
+      "Rarely maintained"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/astarivi/Kaizoyu/releases/latest"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "saikou",
+    "rank": 88,
+    "name": "Saikou",
+    "url": "https://github.com/middlegear/Saikou",
+    "domain": "github.com",
+    "icon_url": "https://static.everythingmoe.com/icons/saikou.png",
+    "is_new": false,
+    "pros": [
+      "Support anime, manga, and novel",
+      "Multiple sources available",
+      "Nice user interface",
+      "Open source"
+    ],
+    "cons": [
+      "Android only",
+      "Some sources are broken",
+      "No longer maintained"
+    ],
+    "note": "notes: This is a fork from Saikou, The original is already shutdown.",
+    "alt_links": [
+      {
+        "label": "Release",
+        "url": "https://github.com/middlegear/Saikou/releases/latest"
+      }
+    ],
+    "comment_count": 3,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "migu",
+    "rank": 89,
+    "name": "Migu",
+    "url": "https://miguapp.pages.dev/",
+    "domain": "miguapp.pages.dev",
+    "icon_url": "https://static.everythingmoe.com/icons/migu.png",
+    "is_new": false,
+    "pros": [
+      "Same as Miru (Hayase) + some changes",
+      "Free android app"
+    ],
+    "cons": [
+      "Missing some new features added in Miru after fork",
+      "No longer maintained"
+    ],
+    "note": "note: Forked from Miru (Hayase). This app uses a torrent connection; beware of potential issues with your ISP.",
+    "alt_links": [
+      {
+        "label": "Git repo",
+        "url": "https://github.com/NoCrypt/migu"
+      },
+      {
+        "label": "Release",
+        "url": "https://github.com/NoCrypt/migu/releases/latest"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  },
+  {
+    "slug": "anilab2",
+    "rank": 90,
+    "name": "Anilab",
+    "url": "https://anilab.so/",
+    "domain": "anilab.so",
+    "icon_url": "https://static.everythingmoe.com/icons/anilabto.png",
+    "is_new": false,
+    "pros": [
+      "Anime watching app",
+      "Stable stream source"
+    ],
+    "cons": [
+      "Closed source",
+      "Android only"
+    ],
+    "note": "note: Likely unrelated with the original <a href=\"/s/anilabto\">Anilab</a>. This one made by <a href=\"/s/anidbstream\">AniDB</a>",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-09T00:45:25.824Z"
+  }
+]
