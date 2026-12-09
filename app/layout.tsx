@@ -10,8 +10,8 @@ const mono = JetBrains_Mono({
   display: "swap",
 });
 
-const description =
-  "nothing here is dog shit — that shady corner of the internet where the UI actually feels good.";
+const shareTitle = "the shady corner of the internet";
+const description = "Anime and manga sites, ranked, on a retro desktop.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://nothingmoe.com"),
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "NothingMoe", url: "https://nothingmoe.com" }],
   openGraph: {
-    title: "NothingMoe",
+    title: shareTitle,
     description,
     url: "https://nothingmoe.com",
     siteName: "NothingMoe",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "NothingMoe",
+    title: shareTitle,
     description,
   },
   robots: { index: true, follow: true },

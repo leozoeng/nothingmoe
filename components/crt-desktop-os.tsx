@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { ThemeChoice } from "@/lib/ascii-sky";
-import { playClick } from "@/lib/crt-sound";
+import { areSystemSoundsOn, playSound, setSystemSoundsOn } from "@/lib/win7-sound";
 import type {
   ArchivedComment,
   EmAnimeSite,
@@ -19,7 +19,9 @@ import type { TokyoWeatherData } from "@/app/api/tokyo-weather/route";
 import { AsciiIcon } from "./ascii-icon";
 import { AsciiSkyCanvas } from "./ascii-sky-canvas";
 import { DesktopDotIcon } from "./desktop-dot-icons";
+import { DesktopIcons } from "./desktop-icons";
 import { SITE_GALLERY } from "./site-gallery";
+import { SpeakerIcon } from "./speaker-icon";
 import { WeatherMiniGlyph, Win7WeatherGadget } from "./win7-weather-gadget";
 
 type WindowKind = "section" | "graveyard" | "site";
@@ -286,6 +288,7 @@ function SiteWindowBody({
           <a
             href={site.href}
             target="_blank"
+            onClick={() => playSound("navigate")}
             rel="noreferrer noopener"
             className="inline-flex items-center px-2.5 py-0.5 text-[9.5px] font-bold tracking-[0.12em] uppercase transition-opacity hover:opacity-90"
             style={{
@@ -300,6 +303,7 @@ function SiteWindowBody({
             <a
               href={site.discord}
               target="_blank"
+              onClick={() => playSound("navigate")}
               rel="noreferrer noopener"
               className="ascii-btn ascii-btn-discord !px-2 !py-0.5 !text-[9.5px]"
             >
@@ -310,6 +314,7 @@ function SiteWindowBody({
             <a
               href={site.telegram}
               target="_blank"
+              onClick={() => playSound("navigate")}
               rel="noreferrer noopener"
               className="ascii-btn ascii-btn-telegram !px-2 !py-0.5 !text-[9.5px]"
             >
@@ -349,6 +354,7 @@ function SiteWindowBody({
                       key={alt.url}
                       href={alt.url}
                       target="_blank"
+                      onClick={() => playSound("navigate")}
                       rel="noreferrer noopener"
                       className="border border-white/15 bg-[#0b0d13] px-1.5 py-0.5 text-[9.5px] text-white/80 hover:border-white hover:text-white"
                     >
@@ -430,7 +436,10 @@ function SiteWindowBody({
                 <button
                   key={shot.src}
                   type="button"
-                  onClick={() => setLightboxIdx(idx)}
+                  onClick={() => {
+                    playSound("menu");
+                    setLightboxIdx(idx);
+                  }}
                   className="group border border-white/15 bg-[#0b0d14] p-0 text-left hover:border-white/50"
                 >
                   <div className="aspect-[16/10] w-full overflow-hidden border-b border-white/10 bg-black">
@@ -489,7 +498,10 @@ function SiteWindowBody({
           className="site-gallery-modal"
           role="dialog"
           aria-modal="true"
-          onClick={() => setLightboxIdx(null)}
+          onClick={() => {
+            playSound("close");
+            setLightboxIdx(null);
+          }}
         >
           <div className="site-gallery-modal-content" onClick={(e) => e.stopPropagation()}>
             <div className="site-gallery-modal-bar">
@@ -498,7 +510,10 @@ function SiteWindowBody({
               </span>
               <button
                 type="button"
-                onClick={() => setLightboxIdx(null)}
+                onClick={() => {
+            playSound("close");
+            setLightboxIdx(null);
+          }}
                 className="site-gallery-modal-close"
               >
                 [ESC]
@@ -651,7 +666,7 @@ function SectionDirectoryBody({
                 key={id}
                 type="button"
                 onClick={() => {
-                  playClick();
+                  playSound("click");
                   setFilter(id);
                 }}
                 className={`border px-2 py-0.5 text-[9.5px] font-semibold tracking-[0.08em] uppercase transition-colors ${
@@ -862,6 +877,8 @@ export function CrtDesktopOs({
   const [graveyardCat, setGraveyardCat] = useState<
     "all" | "anime" | "manga" | "hentai" | "hentairead"
   >("all");
+  const [systemSounds, setSystemSounds] = useState(true);
+  useEffect(() => setSystemSounds(areSystemSoundsOn()), []);
   const topZRef = useRef(20);
   const startInputRef = useRef<HTMLInputElement | null>(null);
 
@@ -1024,7 +1041,7 @@ export function CrtDesktopOs({
   }, []);
 
   const openSectionWindow = useCallback((sectionId: string) => {
-    playClick();
+    playSound("navigate");
     setStartOpen(false);
     const meta = EM_SECTION_MAP[sectionId];
     if (!meta) return;
@@ -1060,7 +1077,7 @@ export function CrtDesktopOs({
   }, []);
 
   const openGraveyardWindow = useCallback(() => {
-    playClick();
+    playSound("navigate");
     setStartOpen(false);
     const id = "app-graveyard";
     topZRef.current += 1;
@@ -1099,7 +1116,7 @@ export function CrtDesktopOs({
       isDead = false,
       sectionId: string = "anime"
     ) => {
-      playClick();
+      playSound(isDead ? "exclamation" : "navigate");
       setStartOpen(false);
       const id = `site-${site.slug}`;
       topZRef.current += 1;
@@ -1147,12 +1164,12 @@ export function CrtDesktopOs({
   );
 
   const minimizeWindow = useCallback((id: string) => {
-    playClick();
+    playSound("minimize");
     setWindows((prev) => prev.map((w) => (w.id === id ? { ...w, minimized: true } : w)));
   }, []);
 
-  const toggleMaximize = useCallback((id: string) => {
-    playClick();
+  const toggleMaximize = useCallback((id: string, wasMaximized: boolean) => {
+    playSound(wasMaximized ? "restore" : "maximize");
     topZRef.current += 1;
     const nextZ = topZRef.current;
     setWindows((prev) =>
@@ -1161,21 +1178,21 @@ export function CrtDesktopOs({
   }, []);
 
   const closeWindow = useCallback((id: string) => {
-    playClick();
+    playSound("close");
     setWindows((prev) => prev.filter((w) => w.id !== id));
   }, []);
 
   const showDesktop = useCallback(() => {
-    playClick();
+    playSound(windows.some((w) => !w.minimized) ? "minimize" : "restore");
     setActiveTray(null);
     setWindows((prev) => {
       const anyVisible = prev.some((w) => !w.minimized);
       return prev.map((w) => ({ ...w, minimized: anyVisible }));
     });
-  }, []);
+  }, [windows]);
 
   const cascadeWindows = useCallback(() => {
-    playClick();
+    playSound("restore");
     setActiveTray(null);
     setWindows((prev) =>
       prev.map((w, idx) => {
@@ -1193,10 +1210,10 @@ export function CrtDesktopOs({
   }, []);
 
   const closeAllWindows = useCallback(() => {
-    playClick();
+    playSound(windows.length ? "close" : "ding");
     setActiveTray(null);
     setWindows([]);
-  }, []);
+  }, [windows.length]);
 
   const activeWindowId = useMemo(() => {
     let best: DesktopWindow | null = null;
@@ -1303,49 +1320,24 @@ export function CrtDesktopOs({
 
       {/* Desktop Surface (Icons + Draggable Multi-Windows) */}
       <div className="relative z-10 min-h-0 flex-1 overflow-hidden">
-        {/* Classic Windows 7 Desktop Icons Column */}
-        <div className="absolute left-3 top-3 z-[2] flex flex-col gap-2.5">
-          {desktopSections.map((sec) => (
-            <button
-              key={sec.id}
-              type="button"
-              onClick={() => openSectionWindow(sec.id)}
-              className={`group flex w-[84px] flex-col items-center gap-1 rounded-[4px] border border-transparent p-1 text-center transition-colors hover:border-white/40 hover:bg-white/15 ${
-                isLightSky ? "text-slate-900" : "text-white"
-              }`}
-            >
-              <DesktopDotIcon kind={sec.id} />
-              <span
-                className={`rounded-[2px] px-1 py-0.5 text-[9.5px] font-semibold leading-tight ${
-                  isLightSky
-                    ? "bg-white/80 text-slate-900"
-                    : "text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.95)]"
-                }`}
-              >
-                {sec.shortLabel}
-              </span>
-            </button>
-          ))}
-
-          <button
-            type="button"
-            onClick={openGraveyardWindow}
-            className={`group flex w-[84px] flex-col items-center gap-1 rounded-[4px] border border-transparent p-1 text-center transition-colors hover:border-white/40 hover:bg-white/15 ${
-              isLightSky ? "text-slate-900" : "text-white"
-            }`}
-          >
-            <DesktopDotIcon kind="graveyard" />
-            <span
-              className={`rounded-[2px] px-1 py-0.5 text-[9.5px] font-semibold leading-tight ${
-                isLightSky
-                  ? "bg-white/80 text-slate-900"
-                  : "text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.95)]"
-              }`}
-            >
-              Graveyards
-            </span>
-          </button>
-        </div>
+        {/* Windows 7 Desktop Icons (drag to rearrange) */}
+        <DesktopIcons
+          lightSky={isLightSky}
+          items={[
+            ...desktopSections.map((sec) => ({
+              id: sec.id,
+              label: sec.shortLabel,
+              icon: <DesktopDotIcon kind={sec.id} />,
+              onOpen: () => openSectionWindow(sec.id),
+            })),
+            {
+              id: "graveyard",
+              label: "Graveyards",
+              icon: <DesktopDotIcon kind="graveyard" />,
+              onOpen: openGraveyardWindow,
+            },
+          ]}
+        />
 
         {/* Draggable Retro Windows */}
         {windows.map((win) => {
@@ -1391,7 +1383,7 @@ export function CrtDesktopOs({
                     origY: win.y,
                   };
                 }}
-                onDoubleClick={() => toggleMaximize(win.id)}
+                onDoubleClick={() => toggleMaximize(win.id, win.maximized)}
                 className="win7-titlebar flex shrink-0 items-center justify-between gap-2 px-3 py-1.5 text-[10.5px] font-bold tracking-[0.03em]"
                 style={{
                   background: `linear-gradient(180deg, ${win.theme.titleBarStart}e6 0%, ${win.theme.titleBarEnd}f0 100%)`,
@@ -1411,7 +1403,7 @@ export function CrtDesktopOs({
                   </button>
                   <button
                     type="button"
-                    onClick={() => toggleMaximize(win.id)}
+                    onClick={() => toggleMaximize(win.id, win.maximized)}
                     aria-label={`Maximize ${win.title}`}
                     className="win7-ctrl-btn"
                   >
@@ -1468,7 +1460,7 @@ export function CrtDesktopOs({
                               key={id}
                               type="button"
                               onClick={() => {
-                                playClick();
+                                playSound("click");
                                 setGraveyardCat(id);
                               }}
                               className={`border px-2 py-0.5 text-[9.5px] font-semibold tracking-[0.08em] uppercase transition-colors ${
@@ -1667,6 +1659,9 @@ export function CrtDesktopOs({
                   value={startQuery}
                   onChange={(e) => setStartQuery(e.target.value)}
                   onKeyDown={(e) => {
+                    if (e.key === "Enter" && startQuery.trim() && !startSearchResults[0]) {
+                      playSound("ding");
+                    }
                     if (e.key === "Enter" && startSearchResults[0]) {
                       const top = startSearchResults[0];
                       setStartQuery("");
@@ -1693,7 +1688,10 @@ export function CrtDesktopOs({
               </button>
               <button
                 type="button"
-                onClick={onZoomOut}
+                onClick={() => {
+                  playSound("logoff");
+                  onZoomOut();
+                }}
                 className="rounded-[3px] border border-white/15 bg-white/5 px-2.5 py-1 text-[#fca5a5] hover:bg-white/15"
               >
                 Zoom Out
@@ -1785,7 +1783,7 @@ export function CrtDesktopOs({
                 aria-label={musicOn ? "Mute sound" : "Unmute sound"}
                 className="flex h-6 w-6 shrink-0 items-center justify-center rounded-[3px] border border-white/15 bg-white/5 text-white/85 hover:bg-white/15"
               >
-                {musicOn ? "♫" : "✕"}
+                <SpeakerIcon on={musicOn} />
               </button>
               <input
                 type="range"
@@ -1793,10 +1791,28 @@ export function CrtDesktopOs({
                 max={100}
                 value={musicOn ? Math.round(musicVolume * 100) : 0}
                 onChange={(e) => onChangeMusicVolume?.(Number(e.target.value) / 100)}
+                onPointerUp={() => playSound("ding")}
+                onKeyUp={(e) => {
+                  if (e.key.startsWith("Arrow")) playSound("ding");
+                }}
                 aria-label="Background music volume"
                 className="win7-vol-slider w-full cursor-pointer"
               />
             </div>
+            <button
+              type="button"
+              onClick={() => {
+                const next = !systemSounds;
+                setSystemSoundsOn(next);
+                setSystemSounds(next);
+                playSound("ding");
+              }}
+              aria-pressed={systemSounds}
+              className="mt-3 flex w-full items-center justify-between border-0 border-t border-white/10 bg-transparent px-0 pt-2 text-white/75 hover:text-white"
+            >
+              <span>System sounds</span>
+              <span className="text-white/50">{systemSounds ? "ON" : "OFF"}</span>
+            </button>
           </div>
         ) : null}
 
@@ -1806,7 +1822,7 @@ export function CrtDesktopOs({
               weather={tokyoWeather}
               unit={weatherUnit}
               onToggleUnit={() => {
-                playClick();
+                playSound("click");
                 setWeatherUnit((u) => (u === "C" ? "F" : "C"));
               }}
             />
@@ -1838,7 +1854,10 @@ export function CrtDesktopOs({
             <div className="mt-2.5 flex items-center justify-between text-[10px] font-semibold text-white/85">
               <button
                 type="button"
-                onClick={() => setCalMonthOffset((m) => m - 1)}
+                onClick={() => {
+                  playSound("click");
+                  setCalMonthOffset((m) => m - 1);
+                }}
                 aria-label="Previous month"
                 className="rounded-[3px] px-1.5 py-0.5 text-white/60 hover:bg-white/10 hover:text-white"
               >
@@ -1846,14 +1865,20 @@ export function CrtDesktopOs({
               </button>
               <button
                 type="button"
-                onClick={() => setCalMonthOffset(0)}
+                onClick={() => {
+                  playSound("click");
+                  setCalMonthOffset(0);
+                }}
                 className="rounded-[3px] px-1.5 py-0.5 hover:bg-white/10"
               >
                 {calendarData.monthLabel}
               </button>
               <button
                 type="button"
-                onClick={() => setCalMonthOffset((m) => m + 1)}
+                onClick={() => {
+                  playSound("click");
+                  setCalMonthOffset((m) => m + 1);
+                }}
                 aria-label="Next month"
                 className="rounded-[3px] px-1.5 py-0.5 text-white/60 hover:bg-white/10 hover:text-white"
               >
@@ -1895,7 +1920,7 @@ export function CrtDesktopOs({
             type="button"
             onClick={(e) => {
               e.stopPropagation();
-              playClick();
+              playSound("menu");
               setActiveTray(null);
               setStartOpen((v) => !v);
             }}
@@ -1919,8 +1944,8 @@ export function CrtDesktopOs({
                 key={win.id}
                 type="button"
                 onClick={() => {
-                  playClick();
                   if (win.minimized || win.id !== activeWindowId) {
+                    playSound(win.minimized ? "restore" : "click");
                     focusWindow(win.id);
                   } else {
                     minimizeWindow(win.id);
@@ -1965,7 +1990,7 @@ export function CrtDesktopOs({
             type="button"
             onClick={(e) => {
               e.stopPropagation();
-              playClick();
+              playSound("menu");
               setStartOpen(false);
               setActiveTray((t) => (t === "tray" ? null : "tray"));
             }}
@@ -1982,7 +2007,7 @@ export function CrtDesktopOs({
             type="button"
             onClick={(e) => {
               e.stopPropagation();
-              playClick();
+              playSound("menu");
               setStartOpen(false);
               setActiveTray((t) => (t === "network" ? null : "network"));
             }}
@@ -2004,7 +2029,7 @@ export function CrtDesktopOs({
             type="button"
             onClick={(e) => {
               e.stopPropagation();
-              playClick();
+              playSound("menu");
               setStartOpen(false);
               setActiveTray((t) => (t === "volume" ? null : "volume"));
             }}
@@ -2013,26 +2038,7 @@ export function CrtDesktopOs({
               activeTray === "volume" ? "bg-white/20" : "bg-transparent"
             }`}
           >
-            <svg viewBox="0 0 16 16" className="h-3.5 w-3.5" fill="currentColor" aria-hidden="true">
-              <path d="M2 6h3l4-3v10L5 10H2V6z" />
-              {musicOn ? (
-                <path
-                  d="M11 5.2a3.8 3.8 0 0 1 0 5.6M12.8 3.5a6.2 6.2 0 0 1 0 9"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.4"
-                  strokeLinecap="round"
-                />
-              ) : (
-                <path
-                  d="M11 6l3.5 4M14.5 6L11 10"
-                  fill="none"
-                  stroke="#f87171"
-                  strokeWidth="1.4"
-                  strokeLinecap="round"
-                />
-              )}
-            </svg>
+            <SpeakerIcon on={musicOn} />
           </button>
 
           {/* Tokyo Weather Tray Button (Windows 7 Gadget) */}
@@ -2041,7 +2047,7 @@ export function CrtDesktopOs({
               type="button"
               onClick={(e) => {
                 e.stopPropagation();
-                playClick();
+                playSound("menu");
                 setStartOpen(false);
                 setActiveTray((t) => (t === "weather" ? null : "weather"));
               }}
@@ -2067,7 +2073,7 @@ export function CrtDesktopOs({
             type="button"
             onClick={(e) => {
               e.stopPropagation();
-              playClick();
+              playSound("menu");
               setStartOpen(false);
               setCalMonthOffset(0);
               setActiveTray((t) => (t === "clock" ? null : "clock"));

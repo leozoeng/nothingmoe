@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { SpeakerIcon } from "./speaker-icon";
 
 const SRC = "/audio/bgm.mp3";
 const VOLUME = 0.32;
@@ -13,7 +14,7 @@ export function MusicToggle() {
     const el = new Audio(SRC);
     el.loop = true;
     el.volume = VOLUME;
-    el.preload = "auto";
+    el.preload = "none";
     audio.current = el;
 
     return () => {
@@ -46,14 +47,11 @@ export function MusicToggle() {
       onClick={toggle}
       aria-pressed={on}
       aria-label={on ? "Mute music" : "Play music"}
-      className={`fixed bottom-4 right-4 z-40 inline-flex cursor-pointer items-center gap-1.5 border bg-[#060606] px-2.5 py-1.5 font-mono text-[10px] tracking-[0.14em] uppercase transition-colors sm:bottom-5 sm:right-5 ${
-        on
-          ? "border-[#e8c547]/50 text-[#e8c547]"
-          : "border-white/15 text-muted hover:border-white/35 hover:text-chrome"
-      }`}
+      title={on ? "Music on" : "Music off"}
+      className="fixed right-4 bottom-4 z-40 flex cursor-pointer items-center gap-2 rounded-[6px] border border-white/25 bg-[#090c14]/95 px-3 py-2 font-mono text-[10px] font-bold text-white shadow-2xl hover:bg-[#151a28] sm:right-5 sm:bottom-5"
     >
-      <span aria-hidden="true">{on ? "[♪]" : "[×]"}</span>
-      <span>BGM:{on ? "ON" : "OFF"}</span>
+      <SpeakerIcon on={on} />
+      <span>Music {on ? "on" : "off"}</span>
     </button>
   );
 }
