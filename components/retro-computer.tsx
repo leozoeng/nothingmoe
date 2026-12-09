@@ -10,8 +10,10 @@ import {
   playPowerOn,
 } from "@/lib/crt-sound";
 import { playSound } from "@/lib/win7-sound";
+import { isSoftwareRendering } from "@/lib/low-gpu";
 import { AsciiBoot } from "./ascii-boot";
-import { SpeakerIcon } from "./speaker-icon";
+import { PowerIcon, SpeakerIcon } from "./speaker-icon";
+import { RotatePrompt } from "./rotate-prompt";
 import { AsciiSkyCanvas } from "./ascii-sky-canvas";
 import { CrtDesktopOs } from "./crt-desktop-os";
 
@@ -81,11 +83,29 @@ function useCrtAsciiMark(src: string, cols = 42, rows = 20) {
   return art;
 }
 
+type Store = "localStorage" | "sessionStorage";
+
+// storage can be blocked, in which case settings just don't persist
+function readStore(store: Store, key: string) {
+  try {
+    return window[store].getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function writeStore(store: Store, key: string, value: string) {
+  try {
+    window[store].setItem(key, value);
+  } catch {}
+}
+
 function Osd({ message, aboveTaskbar }: { message: string; aboveTaskbar?: boolean }) {
   const music = message === "Music on" || message === "Music off";
   return (
     <div className={`crt-osd-toast ${aboveTaskbar ? "is-above-taskbar" : ""}`}>
       {music ? <SpeakerIcon on={message === "Music on"} /> : null}
+      {message.startsWith("Power") ? <PowerIcon on={message === "Power on"} /> : null}
       <span>{message}</span>
     </div>
   );
@@ -138,6 +158,11 @@ export function RetroComputer({
     el.volume = BGM_VOLUME;
     el.preload = "none";
     audioRef.current = el;
+    const savedVolume = Number(readStore("localStorage", "nm-music-volume"));
+    if (savedVolume > 0 && savedVolume <= 1) {
+      el.volume = savedVolume;
+      setMusicVolume(savedVolume);
+    }
 
     return () => {
       el.pause();
@@ -205,6 +230,7 @@ export function RetroComputer({
     (vol: number) => {
       const clamped = Math.max(0, Math.min(1, vol));
       setMusicVolume(clamped);
+      if (clamped > 0) writeStore("localStorage", "nm-music-volume", String(clamped));
       if (audioRef.current) {
         audioRef.current.volume = clamped;
       }
@@ -224,6 +250,7 @@ export function RetroComputer({
       playPowerOff();
       setPowerFlash(true);
       setPowered(false);
+      showOsd("Power off");
       if (zoomed) setZoomed(false);
       window.setTimeout(() => setPowerFlash(false), 380);
     } else {
@@ -243,18 +270,11 @@ export function RetroComputer({
     });
   }, [headphonesIn, showOsd]);
 
-  const mountUsbDrive = useCallback(() => {
-    if (!powered) {
-      playPowerOn();
-      setPowered(true);
-    }
-    playSound("deviceConnect");
-  }, [powered]);
-
   const finishBoot = useCallback(() => {
     if (bootTimerRef.current) window.clearTimeout(bootTimerRef.current);
     setBooting(false);
     setHasBootedOnce(true);
+    writeStore("sessionStorage", "nm-booted", "1");
     playSound("startup");
   }, []);
 
@@ -267,8 +287,9 @@ export function RetroComputer({
     if (zoomTimerRef.current) window.clearTimeout(zoomTimerRef.current);
     if (bootTimerRef.current) window.clearTimeout(bootTimerRef.current);
 
+    const needsBoot = !hasBootedOnce && !readStore("sessionStorage", "nm-booted");
     setZoomed(true);
-    if (!hasBootedOnce) {
+    if (needsBoot) {
       setBooting(true);
     }
 
@@ -277,7 +298,7 @@ export function RetroComputer({
       setZoomLayerVisible(true);
     }, 140);
 
-    if (!hasBootedOnce) {
+    if (needsBoot) {
       bootTimerRef.current = window.setTimeout(() => {
         finishBoot();
       }, 3400);
@@ -337,7 +358,7 @@ export function RetroComputer({
 
   const handleStageMove = useCallback(
     (e: React.PointerEvent<HTMLDivElement>) => {
-      if (zoomed) return;
+      if (zoomed || isSoftwareRendering()) return;
       const rect = e.currentTarget.getBoundingClientRect();
       const nx = (e.clientX - rect.left) / rect.width - 0.5;
       const ny = (e.clientY - rect.top) / rect.height - 0.5;
@@ -382,7 +403,7 @@ export function RetroComputer({
                   aria-hidden="true"
                 />
 
-                {osd && powered ? <Osd message={osd} /> : null}
+                {osd ? <Osd message={osd} /> : null}
 
                 <div className={`crt-tube-content ${powered ? "" : "is-off"}`}>
                   <button
@@ -392,7 +413,11 @@ export function RetroComputer({
                     className="crt-screen-idle-btn group"
                   >
                     {/* Live mini ascii-sky background inside idle CRT */}
-                    <div className="pointer-events-none absolute inset-0 z-[1] opacity-85">
+                    <div
+                      className={`pointer-events-none absolute inset-0 z-[1] opacity-85 ${
+                        zoomLayerVisible && !booting ? "hidden" : ""
+                      }`}
+                    >
                       <AsciiSkyCanvas theme={jstSkyTheme} />
                     </div>
 
@@ -481,12 +506,12 @@ export function RetroComputer({
                 aria-label={musicOn ? "Mute BGM" : "Play BGM"}
                 aria-pressed={musicOn}
               >
-                ♫
+                <SpeakerIcon on={musicOn} />
               </button>
             </div>
           </div>
 
-          {/* Lower Chin: Power Pill + Interactive USB-C Ports + 3.5mm Headphone Jack + Speaker Grille */}
+          {/* Lower Chin: Power Pill + 3.5mm Headphone Jack + Speaker Grille */}
           <div className="crt-lower-chin">
             <div className="crt-seam" aria-hidden="true" />
 
@@ -498,15 +523,8 @@ export function RetroComputer({
                   className="crt-eject-pill flex items-center justify-center font-mono text-[8px] text-black/40"
                   aria-label={powered ? "Power off CRT" : "Power on CRT"}
                 >
-                  ⏻
+                  <PowerIcon on={powered} className="h-2.5 w-2.5" />
                 </button>
-                <button
-                  type="button"
-                  onClick={mountUsbDrive}
-                  className="crt-usbc-btn"
-                  aria-label="Mount USB drive 0"
-                />
-                <span className="crt-usbc-btn pointer-events-none" aria-hidden="true" />
               </div>
 
               <div className="crt-jack-wrap">
@@ -553,6 +571,7 @@ export function RetroComputer({
           className={`crt-zoomed-layer ${zoomLayerVisible ? "is-visible" : ""}`}
           onClick={zoomOut}
         >
+          <RotatePrompt />
           <div
             className="crt-chassis crt-zoomed-shell"
             onClick={(e) => e.stopPropagation()}
@@ -618,7 +637,7 @@ export function RetroComputer({
                   aria-label={musicOn ? "Mute BGM" : "Play BGM"}
                   aria-pressed={musicOn}
                 >
-                  ♫
+                  <SpeakerIcon on={musicOn} />
                 </button>
               </div>
             </div>

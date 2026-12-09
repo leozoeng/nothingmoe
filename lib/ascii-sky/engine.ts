@@ -290,6 +290,7 @@ export type SkyConfig = Readonly<{
   faintFrom: number | undefined;
   ignore: string;
   night: Stars;
+  still?: boolean;
 }>;
 
 export type Sky = {
@@ -316,7 +317,7 @@ export const startSky = (
   cells: SkyCells,
   skyWidth: number,
   cell: CellSize,
-  { theme: chosen, faintFrom, ignore, night }: SkyConfig,
+  { theme: chosen, faintFrom, ignore, night, still = false }: SkyConfig,
 ): Sky => {
   const layers = createLayers(canvas);
   const reduced = globalThis.matchMedia("(prefers-reduced-motion: reduce)");
@@ -442,7 +443,7 @@ export const startSky = (
     if (signal.aborted) {
       return;
     }
-    if (reduced.matches) {
+    if (reduced.matches || still) {
       sky.clock = { ...sky.clock, time: 0 };
       draw(EVERY_ROW, TURNS);
       return;
@@ -461,7 +462,7 @@ export const startSky = (
     return x >= 0 && y >= 0 && x <= rect.width && y <= rect.height ? { x, y } : undefined;
   };
   const onPointerMove = (e: PointerEvent): void => {
-    if (reduced.matches || e.pointerType === "touch") {
+    if (reduced.matches || still || e.pointerType === "touch") {
       return;
     }
     const at = sky.visible ? pointerAt(e) : undefined;
@@ -474,7 +475,7 @@ export const startSky = (
   const onPointerDown = (e: PointerEvent): void => {
     const isOnControl =
       ignore !== "" && e.target instanceof Element && e.target.closest(ignore) !== null;
-    if (reduced.matches || isOnControl) {
+    if (reduced.matches || still || isOnControl) {
       return;
     }
     const at = pointerAt(e);

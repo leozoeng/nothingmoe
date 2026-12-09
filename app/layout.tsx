@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
+import { LowGpuMode } from "@/components/low-gpu-mode";
 
 const mono = JetBrains_Mono({
   subsets: ["latin"],
@@ -73,6 +74,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" data-theme="dark" className={mono.variable}>
       <body>
+        <LowGpuMode />
         <SiteHeader />
         {children}
       </body>

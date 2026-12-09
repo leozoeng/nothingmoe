@@ -15,22 +15,23 @@ const PAD = 12;
 const STORAGE_KEY = "nm-desktop-icons";
 
 /** Saved cells win; anything unsaved takes the next free slot down the left side. */
-function layout(ids: string[], saved: Record<string, Cell>) {
+function layout(ids: string[], saved: Record<string, Cell>, rows: number) {
   const taken = new Set<string>();
   const out: Record<string, Cell> = {};
   for (const id of ids) {
     const cell = saved[id];
-    if (cell && !taken.has(`${cell.col},${cell.row}`)) {
+    if (cell && cell.row < rows && !taken.has(`${cell.col},${cell.row}`)) {
       out[id] = cell;
       taken.add(`${cell.col},${cell.row}`);
     }
   }
-  let row = 0;
+  let slot = 0;
+  const at = (n: number) => ({ col: Math.floor(n / rows), row: n % rows });
   for (const id of ids) {
     if (out[id]) continue;
-    while (taken.has(`0,${row}`)) row++;
-    out[id] = { col: 0, row };
-    taken.add(`0,${row}`);
+    while (taken.has(`${at(slot).col},${at(slot).row}`)) slot++;
+    out[id] = at(slot);
+    taken.add(`${out[id].col},${out[id].row}`);
   }
   return out;
 }
@@ -38,9 +39,23 @@ function layout(ids: string[], saved: Record<string, Cell>) {
 export function DesktopIcons({ items, lightSky }: { items: DesktopIcon[]; lightSky: boolean }) {
   const areaRef = useRef<HTMLDivElement | null>(null);
   const [saved, setSaved] = useState<Record<string, Cell>>({});
-  const [drag, setDrag] = useState<{ id: string; dx: number; dy: number } | null>(null);
+  const [drag, setDrag] = useState<{ id: string; dx: number; dy: number; scale: number } | null>(null);
   const pressRef = useRef<{ x: number; y: number; moved: boolean } | null>(null);
   const suppressClick = useRef(false);
+  const [rows, setRows] = useState(99);
+
+  useEffect(() => {
+    const area = areaRef.current;
+    if (!area) return;
+    const measure = () => {
+      if (!area.offsetHeight) return;
+      setRows(Math.max(1, Math.floor((area.offsetHeight - PAD - ICON_H) / CELL_H) + 1));
+    };
+    measure();
+    const watch = new ResizeObserver(measure);
+    watch.observe(area);
+    return () => watch.disconnect();
+  }, []);
 
   useEffect(() => {
     try {
@@ -53,7 +68,8 @@ export function DesktopIcons({ items, lightSky }: { items: DesktopIcon[]; lightS
 
   const cells = layout(
     items.map((i) => i.id),
-    saved
+    saved,
+    rows
   );
 
   const drop = (id: string, dx: number, dy: number) => {
@@ -62,9 +78,10 @@ export function DesktopIcons({ items, lightSky }: { items: DesktopIcon[]; lightS
     const maxCol = Math.max(0, Math.floor((area.offsetWidth - PAD - ICON_W) / CELL_W));
     const maxRow = Math.max(0, Math.floor((area.offsetHeight - PAD - ICON_H) / CELL_H));
     const from = cells[id];
+    const scale = area.getBoundingClientRect().width / area.offsetWidth || 1;
     const to = {
-      col: Math.min(maxCol, Math.max(0, from.col + Math.round(dx / CELL_W))),
-      row: Math.min(maxRow, Math.max(0, from.row + Math.round(dy / CELL_H))),
+      col: Math.min(maxCol, Math.max(0, from.col + Math.round(dx / scale / CELL_W))),
+      row: Math.min(maxRow, Math.max(0, from.row + Math.round(dy / scale / CELL_H))),
     };
     const next = { ...cells };
     // dropping onto another icon swaps the two
@@ -109,7 +126,9 @@ export function DesktopIcons({ items, lightSky }: { items: DesktopIcon[]; lightS
               const dy = e.clientY - press.y;
               if (!press.moved && Math.hypot(dx, dy) < 6) return;
               press.moved = true;
-              setDrag({ id: item.id, dx, dy });
+              const area = areaRef.current;
+              const scale = area ? area.getBoundingClientRect().width / area.offsetWidth || 1 : 1;
+              setDrag({ id: item.id, dx, dy, scale });
             }}
             onPointerUp={(e) => {
               const press = pressRef.current;
@@ -134,7 +153,7 @@ export function DesktopIcons({ items, lightSky }: { items: DesktopIcon[]; lightS
               width: ICON_W,
               left: `min(${PAD + cell.col * CELL_W}px, calc(100% - ${ICON_W}px))`,
               top: PAD + cell.row * CELL_H,
-              transform: dragging ? `translate(${drag.dx}px, ${drag.dy}px)` : undefined,
+              transform: dragging ? `translate(${drag.dx / drag.scale}px, ${drag.dy / drag.scale}px)` : undefined,
             }}
           >
             {item.icon}

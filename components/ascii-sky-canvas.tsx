@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { mountSky, type MountedSky, type ThemeChoice } from "@/lib/ascii-sky";
+import { isSoftwareRendering } from "@/lib/low-gpu";
 
 const SKY_BACKDROP: Record<ThemeChoice, string> = {
   light: "#ffffff",
@@ -77,7 +78,7 @@ export function AsciiSkyCanvas({
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
-    const sky = mountSky(canvas, { theme, faintFrom: 0.56 });
+    const sky = mountSky(canvas, { theme, faintFrom: 0.56, still: isSoftwareRendering() });
     skyRef.current = sky;
 
     return () => {

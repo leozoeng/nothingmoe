@@ -6,6 +6,7 @@
  * Usage:
  *   npm run sync:em
  *   npm run sync:em -- --all-comments
+ *   npm run sync:em -- --graveyard-comments
  */
 
 import fs from "node:fs";
@@ -190,10 +191,61 @@ async function fetchJson(url) {
   return res.json();
 }
 
+async function syncComments(targetSites, nowIso) {
+  let totalArchived = 0;
+
+  for (const site of targetSites) {
+    try {
+      let res = await fetch(`${BASE}/comments/cache/s-${site.slug}.json`, {
+        headers: { "User-Agent": "NothingMoe-ArchiveSync/1.0" },
+      });
+      if (!res.ok && site.slug !== site.slug.toLowerCase()) {
+        res = await fetch(`${BASE}/comments/cache/s-${site.slug.toLowerCase()}.json`, {
+          headers: { "User-Agent": "NothingMoe-ArchiveSync/1.0" },
+        });
+      }
+      if (!res.ok) continue;
+      const payload = await res.json();
+      const posts = Array.isArray(payload?.post) ? payload.post : [];
+      const incoming = posts.map((p) => ({
+        external_id: String(p.id),
+        site_slug: site.slug,
+        parent_id: p.parent ? String(p.parent) : null,
+        username: p.username || "Anonymous",
+        avatar_url: p.pic || null,
+        message: typeof p.message === "string" ? p.message : "",
+        votes: Number(p.vote || 0),
+        created_at: p.created
+          ? new Date(typeof p.created === "number" ? p.created * 1000 : p.created).toISOString()
+          : nowIso,
+      }));
+
+      const commentPath = path.join(COMMENTS_DIR, `${site.slug}.json`);
+      const existing = fs.existsSync(commentPath)
+        ? JSON.parse(fs.readFileSync(commentPath, "utf8"))
+        : [];
+      const merged = mergeCommentsAppendOnly(existing, incoming, nowIso);
+      fs.writeFileSync(commentPath, JSON.stringify(merged, null, 2));
+      totalArchived += merged.length;
+    } catch {
+      // skip individual thread failure
+    }
+  }
+  return totalArchived;
+}
+
 async function main() {
   const nowIso = new Date().toISOString();
   fs.mkdirSync(SECTIONS_DIR, { recursive: true });
   fs.mkdirSync(COMMENTS_DIR, { recursive: true });
+
+  if (process.argv.includes("--graveyard-comments")) {
+    const dead = JSON.parse(fs.readFileSync(path.join(OUT_DIR, "graveyard.json"), "utf8"));
+    const withThreads = dead.filter((s) => s.comment_count > 0);
+    const total = await syncComments(withThreads, nowIso);
+    console.log(`[sync:em] ${withThreads.length} graveyard threads, ${total} comments archived.`);
+    return;
+  }
 
   console.log("[sync:em] Fetching main.json, dead.json, and threadcount.json...");
   const [mainJson, deadJson, threadCounts] = await Promise.all([
@@ -321,50 +373,11 @@ async function main() {
     console.warn("[sync:em] Error fetching graveyard:", err.message);
   }
 
-  // Sync top comments append-only for active anime + graveyard
-  const targetSites = [
-    ...(ALL_COMMENTS ? animeSites : animeSites.slice(0, 25)),
-    ...(ALL_COMMENTS ? graveyardSites : graveyardSites.slice(0, 25)),
-  ];
-  let totalArchived = 0;
-
-  for (const site of targetSites) {
-    try {
-      let res = await fetch(`${BASE}/comments/cache/s-${site.slug}.json`, {
-        headers: { "User-Agent": "NothingMoe-ArchiveSync/1.0" },
-      });
-      if (!res.ok && site.slug !== site.slug.toLowerCase()) {
-        res = await fetch(`${BASE}/comments/cache/s-${site.slug.toLowerCase()}.json`, {
-          headers: { "User-Agent": "NothingMoe-ArchiveSync/1.0" },
-        });
-      }
-      if (!res.ok) continue;
-      const payload = await res.json();
-      const posts = Array.isArray(payload?.post) ? payload.post : [];
-      const incoming = posts.map((p) => ({
-        external_id: String(p.id),
-        site_slug: site.slug,
-        parent_id: p.parent ? String(p.parent) : null,
-        username: p.username || "Anonymous",
-        avatar_url: p.pic || null,
-        message: typeof p.message === "string" ? p.message : "",
-        votes: Number(p.vote || 0),
-        created_at: p.created
-          ? new Date(typeof p.created === "number" ? p.created * 1000 : p.created).toISOString()
-          : nowIso,
-      }));
-
-      const commentPath = path.join(COMMENTS_DIR, `${site.slug}.json`);
-      const existing = fs.existsSync(commentPath)
-        ? JSON.parse(fs.readFileSync(commentPath, "utf8"))
-        : [];
-      const merged = mergeCommentsAppendOnly(existing, incoming, nowIso);
-      fs.writeFileSync(commentPath, JSON.stringify(merged, null, 2));
-      totalArchived += merged.length;
-    } catch {
-      // skip individual thread failure
-    }
-  }
+  // Sync comments append-only: top anime sites, and every graveyard thread
+  const totalArchived = await syncComments(
+    [...(ALL_COMMENTS ? animeSites : animeSites.slice(0, 25)), ...graveyardSites],
+    nowIso
+  );
 
   const totalSitesAcrossSections = Object.values(sectionCounts).reduce((a, b) => a + b, 0);
   console.log(

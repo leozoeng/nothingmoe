@@ -31,6 +31,12 @@ const CATEGORY_ICON_IMAGES: Record<string, { src: string; label: string; border:
     border: "border-pink-500/65",
     bg: "bg-white",
   },
+  anikura: {
+    src: "/sites/anikura.png",
+    label: "Anikura",
+    border: "border-pink-300/60",
+    bg: "bg-black",
+  },
   graveyard: {
     src: "/icons/bin-desktop.png",
     label: "Graveyards",

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { isSoftwareRendering } from "@/lib/low-gpu";
 
 /**
  * Windows 7 style boot animation drawn in ASCII: four coloured lights swirl in
@@ -34,7 +35,8 @@ export function AsciiBoot() {
     ctx.textBaseline = "middle";
     ctx.font = "bold 8px ui-monospace, Menlo, monospace";
 
-    const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const still =
+      isSoftwareRendering() || window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const cell = SIZE / 1.5 / CELLS;
     const offset = (SIZE - cell * CELLS) / 2;
     let particles: Particle[] = [];

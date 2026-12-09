@@ -25,8 +25,8 @@ export const SITE_GALLERY: Record<string, GalleryItem[]> = {
   ],
   anikura: [
     { src: "/screenshots/anikura/01-home.jpg", title: "Home & Feed" },
-    { src: "/screenshots/anikura/02-anime.jpg", title: "Episode Stream" },
-    { src: "/screenshots/anikura/03-watch.jpg", title: "User Portal" },
+    { src: "/screenshots/anikura/02-anime.jpg", title: "Show Page" },
+    { src: "/screenshots/anikura/03-discover.jpg", title: "Discover" },
   ],
   nekomiru: [
     { src: "/screenshots/nekomiru/01-home.jpg", title: "Home & Learning Feed" },

@@ -136,6 +136,24 @@ const BADGE_SECTION: Record<string, string> = {
 };
 
 const sitePingCache: Record<string, SitePingResult> = {};
+const domainAgeCache: Record<string, string | null> = {};
+
+function EmCredit({ label }: { label: string }) {
+  return (
+    <p className="mt-1 text-[10px] text-white/45">
+      {label}{" "}
+      <a
+        href="https://everythingmoe.com"
+        target="_blank"
+        rel="noreferrer noopener"
+        onClick={() => playSound("navigate")}
+        className="text-white/75 underline hover:text-white"
+      >
+        everythingmoe.com ↗
+      </a>
+    </p>
+  );
+}
 
 function SiteWindowBody({
   site,
@@ -153,6 +171,7 @@ function SiteWindowBody({
   const [comments, setComments] = useState<ArchivedComment[]>([]);
   const [commentsLoading, setCommentsLoading] = useState(true);
   const [preservedDeleted, setPreservedDeleted] = useState(0);
+  const [shownComments, setShownComments] = useState(40);
   const [lightboxIdx, setLightboxIdx] = useState<number | null>(null);
   const [livePing, setLivePing] = useState<SitePingResult | null>(() => {
     if (sitePingCache[site.href]) return sitePingCache[site.href];
@@ -174,7 +193,42 @@ function SiteWindowBody({
   const [pingLoading, setPingLoading] = useState<boolean>(!livePing);
 
   const screenshots = SITE_GALLERY[site.slug] ?? [];
-  const domainAge = getDomainAge(site.registeredDate);
+  const shotCount = screenshots.length;
+
+  useEffect(() => {
+    if (lightboxIdx === null) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setLightboxIdx(null);
+      else if (e.key === "ArrowRight") setLightboxIdx((lightboxIdx + 1) % shotCount);
+      else if (e.key === "ArrowLeft") setLightboxIdx((lightboxIdx + shotCount - 1) % shotCount);
+      else return;
+      e.stopPropagation();
+    };
+    window.addEventListener("keydown", onKey, true);
+    return () => window.removeEventListener("keydown", onKey, true);
+  }, [lightboxIdx, shotCount]);
+  // undefined while looking up, null when the registry doesn't publish it
+  const [looked, setLooked] = useState<string | null | undefined>(
+    () => domainAgeCache[site.domain]
+  );
+  useEffect(() => {
+    if (site.registeredDate || domainAgeCache[site.domain] !== undefined) return;
+    let cancelled = false;
+    fetch(`/api/domain-age?domain=${encodeURIComponent(site.domain)}`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        const found: string | null = data?.registered ?? null;
+        domainAgeCache[site.domain] = found;
+        if (!cancelled) setLooked(found);
+      })
+      .catch(() => {
+        if (!cancelled) setLooked(null);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [site.domain, site.registeredDate]);
+  const domainAge = getDomainAge(site.registeredDate ?? looked ?? undefined);
 
   useEffect(() => {
     if (sitePingCache[site.href]) {
@@ -217,6 +271,7 @@ function SiteWindowBody({
     let cancelled = false;
     setCommentsLoading(true);
     setComments([]);
+    setShownComments(40);
     setPreservedDeleted(0);
 
     fetch(`/api/em-comments/${encodeURIComponent(site.slug)}`)
@@ -263,8 +318,16 @@ function SiteWindowBody({
         ? domainAge.age
         : site.started && site.started !== "—"
           ? `Est. ${site.started}`
-          : "—",
-      sub: domainAge ? domainAge.date : site.domain,
+          : looked === undefined
+            ? "◌ Checking..."
+            : "Unknown",
+      sub: domainAge
+        ? isDead
+          ? `Registered ${domainAge.date}, possibly by a new owner`
+          : `Registered ${domainAge.date}`
+        : looked === null
+          ? "Registry doesn't publish it"
+          : site.domain,
     },
     {
       label: "STATUS",
@@ -466,11 +529,13 @@ function SiteWindowBody({
               </span>
             </div>
 
+            <EmCredit label="Comments were posted by users of" />
+
             {commentsLoading ? (
               <p className="text-[10.5px] text-white/45">&gt; Loading comments...</p>
             ) : comments.length > 0 ? (
               <div className="flex flex-col divide-y divide-white/[0.08] border border-white/12 bg-[#0b0d14]">
-                {comments.slice(0, 40).map((c) => (
+                {comments.slice(0, shownComments).map((c) => (
                   <div key={c.external_id} className="px-3.5 py-2.5 text-[11px]">
                     <div className="flex flex-wrap items-center justify-between gap-2 text-[9.5px]">
                       <span className="font-semibold" style={{ color: theme.accentLight }}>
@@ -483,6 +548,18 @@ function SiteWindowBody({
                     </p>
                   </div>
                 ))}
+                {comments.length > shownComments ? (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      playSound("click");
+                      setShownComments((n) => n + 100);
+                    }}
+                    className="w-full border-0 bg-transparent px-3.5 py-2.5 text-[10.5px] text-white/70 hover:bg-white/10 hover:text-white"
+                  >
+                    Show more ({comments.length - shownComments} left)
+                  </button>
+                ) : null}
               </div>
             ) : (
               <p className="border border-white/12 bg-[#0b0d14] px-3.5 py-2.5 text-[10.5px] text-white/45">
@@ -651,6 +728,7 @@ function SectionDirectoryBody({
         <p className="mt-1 max-w-2xl text-[11px] leading-relaxed text-white/60">
           {meta.description}
         </p>
+        <EmCredit label="Index, notes and rankings from" />
 
         <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-1.5">
@@ -866,6 +944,7 @@ export function CrtDesktopOs({
   const [nowDate, setNowDate] = useState<Date | null>(null);
   const [startOpen, setStartOpen] = useState(false);
   const [startQuery, setStartQuery] = useState("");
+  const [startPick, setStartPick] = useState(0);
   const [extraSections, setExtraSections] = useState<Record<string, UnifiedArenaSite[]>>({});
   const [activeTray, setActiveTray] = useState<
     "tray" | "network" | "volume" | "weather" | "clock" | null
@@ -928,6 +1007,7 @@ export function CrtDesktopOs({
     startY: number;
     origX: number;
     origY: number;
+    scale: number;
   } | null>(null);
 
   useEffect(() => {
@@ -955,18 +1035,6 @@ export function CrtDesktopOs({
       cancelled = true;
       window.clearInterval(id);
     };
-  }, []);
-
-  // Close Start menu / tray flyouts on Escape
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
-        setStartOpen(false);
-        setActiveTray(null);
-      }
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
   }, []);
 
   // Lazily prefetch other sections when Start menu opens so global search covers all 4 categories
@@ -1005,8 +1073,8 @@ export function CrtDesktopOs({
     const onMove = (e: PointerEvent) => {
       const drag = dragRef.current;
       if (!drag) return;
-      const dx = e.clientX - drag.startX;
-      const dy = e.clientY - drag.startY;
+      const dx = (e.clientX - drag.startX) / drag.scale;
+      const dy = (e.clientY - drag.startY) / drag.scale;
       setWindows((prev) =>
         prev.map((w) =>
           w.id === drag.id
@@ -1224,6 +1292,26 @@ export function CrtDesktopOs({
     return best?.id ?? null;
   }, [windows]);
 
+  // Escape closes one layer at a time (screenshot, menu, top window) and only
+  // then reaches the monitor's own handler, which zooms out.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      if (document.querySelector(".site-gallery-modal")) return; // handles itself
+      if (startOpen || activeTray) {
+        setStartOpen(false);
+        setActiveTray(null);
+      } else if (activeWindowId) {
+        minimizeWindow(activeWindowId);
+      } else {
+        return;
+      }
+      e.stopPropagation();
+    };
+    window.addEventListener("keydown", onKey, true);
+    return () => window.removeEventListener("keydown", onKey, true);
+  }, [startOpen, activeTray, activeWindowId, minimizeWindow]);
+
   const healthStats = useMemo(() => {
     const entries = Object.values(healthMap);
     const degraded = entries.filter((h) => h.status === "degraded").length;
@@ -1307,7 +1395,7 @@ export function CrtDesktopOs({
 
   return (
     <div
-      className="crt-cursor relative flex h-full w-full flex-col overflow-hidden font-mono text-white select-none"
+      className="crt-desktop-root crt-cursor relative flex h-full w-full flex-col overflow-hidden font-mono text-white select-none"
       onClick={() => {
         if (startOpen) setStartOpen(false);
         if (activeTray) setActiveTray(null);
@@ -1336,6 +1424,15 @@ export function CrtDesktopOs({
               icon: <DesktopDotIcon kind="graveyard" />,
               onOpen: openGraveyardWindow,
             },
+            ...sites
+              .map((site, i) => ({ site, rank: site.emRank ?? i + 1 }))
+              .filter(({ site }) => site.slug === "anikura")
+              .map(({ site, rank }) => ({
+                id: site.slug,
+                label: site.name,
+                icon: <DesktopDotIcon kind="anikura" />,
+                onOpen: () => openSiteWindow(site, rank),
+              })),
           ]}
         />
 
@@ -1381,10 +1478,16 @@ export function CrtDesktopOs({
                     startY: e.clientY,
                     origX: win.x,
                     origY: win.y,
+                    scale:
+                      e.currentTarget.getBoundingClientRect().width / e.currentTarget.offsetWidth ||
+                      1,
                   };
                 }}
-                onDoubleClick={() => toggleMaximize(win.id, win.maximized)}
-                className="win7-titlebar flex shrink-0 items-center justify-between gap-2 px-3 py-1.5 text-[10.5px] font-bold tracking-[0.03em]"
+                onDoubleClick={(e) => {
+                  if ((e.target as HTMLElement).closest("button")) return;
+                  toggleMaximize(win.id, win.maximized);
+                }}
+                className="win7-titlebar flex shrink-0 touch-none items-center justify-between gap-2 px-3 py-1.5 text-[10.5px] font-bold tracking-[0.03em]"
                 style={{
                   background: `linear-gradient(180deg, ${win.theme.titleBarStart}e6 0%, ${win.theme.titleBarEnd}f0 100%)`,
                   color: win.theme.titleText,
@@ -1444,6 +1547,7 @@ export function CrtDesktopOs({
                           Shut down, seized, or abandoned — kept here with their old notes, mirrors,
                           and comments.
                         </p>
+                        <EmCredit label="Graveyard list, notes and comments from" />
                       </div>
                       <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
                         <div className="flex flex-wrap items-center gap-1.5">
@@ -1601,7 +1705,7 @@ export function CrtDesktopOs({
                   </div>
                 ) : (
                   <div className="flex flex-col gap-0.5">
-                    {startSearchResults.map((res) => (
+                    {startSearchResults.map((res, i) => (
                       <button
                         key={`${res.badge}-${res.site.slug}`}
                         type="button"
@@ -1609,7 +1713,9 @@ export function CrtDesktopOs({
                           setStartQuery("");
                           openSiteWindow(res.site, res.rank, res.isDead, BADGE_SECTION[res.badge]);
                         }}
-                        className="flex items-center justify-between gap-2 rounded-[3px] px-2 py-1.5 text-left text-white/85 hover:bg-white/10 hover:text-white"
+                        className={`flex items-center justify-between gap-2 rounded-[3px] px-2 py-1.5 text-left text-white/85 hover:bg-white/10 hover:text-white ${
+                          i === startPick ? "bg-white/10 text-white" : ""
+                        }`}
                       >
                         <span className="flex min-w-0 items-center gap-2">
                           <AsciiIcon
@@ -1657,13 +1763,22 @@ export function CrtDesktopOs({
                   ref={startInputRef}
                   type="search"
                   value={startQuery}
-                  onChange={(e) => setStartQuery(e.target.value)}
+                  onChange={(e) => {
+                    setStartQuery(e.target.value);
+                    setStartPick(0);
+                  }}
                   onKeyDown={(e) => {
                     if (e.key === "Enter" && startQuery.trim() && !startSearchResults[0]) {
                       playSound("ding");
                     }
-                    if (e.key === "Enter" && startSearchResults[0]) {
-                      const top = startSearchResults[0];
+                    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+                      e.preventDefault();
+                      const step = e.key === "ArrowDown" ? 1 : -1;
+                      const count = startSearchResults.length || 1;
+                      setStartPick((i) => (i + step + count) % count);
+                    }
+                    if (e.key === "Enter" && startSearchResults[startPick]) {
+                      const top = startSearchResults[startPick];
                       setStartQuery("");
                       openSiteWindow(top.site, top.rank, top.isDead, BADGE_SECTION[top.badge]);
                     }

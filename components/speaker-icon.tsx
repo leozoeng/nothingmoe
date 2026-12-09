@@ -13,3 +13,17 @@ export function SpeakerIcon({ on, className = "h-3.5 w-3.5" }: { on: boolean; cl
     </svg>
   );
 }
+
+/** Power symbol drawn in the same line style as the speaker. */
+export function PowerIcon({ on, className = "h-3.5 w-3.5" }: { on: boolean; className?: string }) {
+  return (
+    <svg viewBox="0 0 16 16" className={className} fill="none" aria-hidden="true">
+      <path
+        d="M8 2v5.5M4.9 4.2a5.2 5.2 0 1 0 6.2 0"
+        stroke={on ? "currentColor" : "#f87171"}
+        strokeWidth="1.5"
+        strokeLinecap="round"
+      />
+    </svg>
+  );
+}

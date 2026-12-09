@@ -122,6 +122,7 @@ export type MountOptions = {
   faintFrom?: number;
   ignore?: string;
   night?: Stars;
+  still?: boolean;
 };
 
 export type MountedSky = Sky & {
@@ -136,6 +137,7 @@ export const mountSky = (
     faintFrom,
     ignore = CONTROLS,
     night = NIGHT,
+    still,
   }: MountOptions = {},
 ): MountedSky => {
   const loading = new AbortController();
@@ -148,6 +150,7 @@ export const mountSky = (
           faintFrom,
           ignore,
           night,
+          still,
         });
       }
     },
