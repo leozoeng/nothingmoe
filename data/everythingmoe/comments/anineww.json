@@ -1,0 +1,28 @@
+[
+  {
+    "external_id": "6655791342",
+    "site_slug": "anineww",
+    "parent_id": "6653971651",
+    "username": "shadowrizer69",
+    "avatar_url": "BD1A62YC4X",
+    "message": "<p>Thanks for the info.</p>",
+    "votes": 0,
+    "created_at": "2025-02-20T19:40:33.000Z",
+    "first_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "6653971651",
+    "site_slug": "anineww",
+    "parent_id": null,
+    "username": "ranmachua",
+    "avatar_url": "3M87QX764L",
+    "message": "<p>This site has turned into some adult manhwa site</p>",
+    "votes": 0,
+    "created_at": "2025-02-18T05:07:21.000Z",
+    "first_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "deleted_upstream": false
+  }
+]

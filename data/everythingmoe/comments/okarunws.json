@@ -1,0 +1,41 @@
+[
+  {
+    "external_id": "6619619848",
+    "site_slug": "okarunws",
+    "parent_id": "6618156840",
+    "username": "everythingmoe",
+    "avatar_url": "D3FPE9SH9Y",
+    "message": "<p>It's <a href=\"http://hianime.ws\" rel=\"nofollow noopener\" target=\"_blank\" title=\"hianime.ws\">hianime.ws</a> not news.<br>if you talking about <a href=\"http://hianime.to\" rel=\"nofollow noopener\" target=\"_blank\" title=\"hianime.to\">hianime.to</a>, it's not related at all.</p>",
+    "votes": 0,
+    "created_at": "2024-12-29T13:33:00.000Z",
+    "first_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "6619013364",
+    "site_slug": "okarunws",
+    "parent_id": "6618156840",
+    "username": "sathvik0",
+    "avatar_url": "0XKFUAZAFR",
+    "message": "<p>I don't think so</p>",
+    "votes": 0,
+    "created_at": "2024-12-28T10:31:32.000Z",
+    "first_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "6618156840",
+    "site_slug": "okarunws",
+    "parent_id": null,
+    "username": "disqus_3ZFMi8nvKj",
+    "avatar_url": null,
+    "message": "<p>Does HiAnime own HiAnimeNews?</p>",
+    "votes": 0,
+    "created_at": "2024-12-26T20:38:13.000Z",
+    "first_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "deleted_upstream": false
+  }
+]

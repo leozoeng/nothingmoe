@@ -1,0 +1,54 @@
+[
+  {
+    "external_id": "176280067",
+    "site_slug": "anixtvin",
+    "parent_id": null,
+    "username": "Barry-Allen",
+    "avatar_url": null,
+    "message": "i think this site is down with hianime",
+    "votes": 0,
+    "created_at": "2026-04-29T12:34:07.000Z",
+    "first_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "552914620",
+    "site_slug": "anixtvin",
+    "parent_id": null,
+    "username": "g:musanaveed662",
+    "avatar_url": null,
+    "message": "Please fix login problem when i register than login again its say register successfull but when i come back its say login again it wont show my profile",
+    "votes": 0,
+    "created_at": "2026-02-16T01:01:52.000Z",
+    "first_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "761181554",
+    "site_slug": "anixtvin",
+    "parent_id": "577936864",
+    "username": "Anitaro",
+    "avatar_url": "LWQ7S2CKMS",
+    "message": "I'm already working on adding a separate section for hindi, Bangla & other dubbed anime in asian languages",
+    "votes": 0,
+    "created_at": "2025-11-28T12:54:57.000Z",
+    "first_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "577936864",
+    "site_slug": "anixtvin",
+    "parent_id": null,
+    "username": "g:ammartalha888",
+    "avatar_url": null,
+    "message": "I request you to please add Bangla subtitles. Millions of people in Bangladesh watch Japanese anime episodes. It would be great if you added Bangla subtitles.",
+    "votes": 0,
+    "created_at": "2025-11-09T03:14:22.000Z",
+    "first_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "deleted_upstream": false
+  }
+]

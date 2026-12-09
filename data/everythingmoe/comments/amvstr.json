@@ -1,0 +1,54 @@
+[
+  {
+    "external_id": "6508371105",
+    "site_slug": "amvstr",
+    "parent_id": "6508205314",
+    "username": "R3AP3R_editz",
+    "avatar_url": "368H2JXWO3",
+    "message": "<p>bruhh</p>",
+    "votes": 0,
+    "created_at": "2024-07-20T15:04:52.000Z",
+    "first_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "6508205314",
+    "site_slug": "amvstr",
+    "parent_id": "6498954839",
+    "username": "disqus_hei9fmzAT8",
+    "avatar_url": null,
+    "message": "<p>It work now, thank you, i remember before it was mad at me.</p>",
+    "votes": 0,
+    "created_at": "2024-07-20T08:09:01.000Z",
+    "first_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "6498954839",
+    "site_slug": "amvstr",
+    "parent_id": "6485864933",
+    "username": "R3AP3R_editz",
+    "avatar_url": "368H2JXWO3",
+    "message": "<p>You are not banned check again<br>also I am the one who made animeverse a clone of amvstrm with application download</p>",
+    "votes": 0,
+    "created_at": "2024-07-10T16:51:53.000Z",
+    "first_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "deleted_upstream": false
+  },
+  {
+    "external_id": "6485864933",
+    "site_slug": "amvstr",
+    "parent_id": null,
+    "username": "disqus_hei9fmzAT8",
+    "avatar_url": null,
+    "message": "<p>Idk why but im banned from it. Never used it before</p>",
+    "votes": 0,
+    "created_at": "2024-06-21T23:42:42.000Z",
+    "first_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "deleted_upstream": false
+  }
+]
