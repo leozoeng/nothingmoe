@@ -60,6 +60,8 @@ export type UnifiedArenaSite = Site & {
   note?: string | null;
   altLinks?: AltLink[];
   commentCount?: number;
+  parentSlug?: string;
+  parentName?: string;
 };
 
 const LOCAL_DATA_DIR = path.join(process.cwd(), "data", "everythingmoe");
@@ -148,6 +150,18 @@ export function mergeCommentsAppendOnly(
   return Array.from(byId.values()).sort(
     (a, b) => new Date(b.created_at).getTime() - new Date(a.created_at).getTime()
   );
+}
+
+export function readLocalEmSection(sectionId: string): EmAnimeSite[] {
+  try {
+    const file = path.join(LOCAL_DATA_DIR, "sections", `${sectionId}.json`);
+    if (!fs.existsSync(file)) return [];
+    const raw = fs.readFileSync(file, "utf8");
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
 }
 
 export function readLocalEmSites(): EmAnimeSite[] {
@@ -263,4 +277,76 @@ export function mergeSitesWithEverythingMoe(
       commentCount: em.comment_count,
     };
   });
+}
+
+function slugifyLabel(label: string): string {
+  return label
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
+function emToSite(em: EmAnimeSite): Site {
+  return {
+    slug: em.slug,
+    name: em.name,
+    domain: em.domain,
+    href: em.url,
+    icon: em.icon_url,
+    category: "japanese",
+    reason: em.pros?.[0] || "anime & manga index",
+    line: em.note || em.pros?.join(" · ") || `${em.name} (${em.domain})`,
+    started: "—",
+    featureList: em.pros?.slice(0, 6) ?? [],
+    seed: { ui: 0, ux: 0, catalog: 0, features: 0 },
+  };
+}
+
+/**
+ * Resolves any EverythingMoe entry or individual sub-site inside a group
+ * (e.g. "anikoto-anichi", "yomito-senpaiflix") for /site/[slug] pages.
+ */
+export function findEmSiteOrGroupMemberBySlug(slug: string): Site | null {
+  const target = slug.toLowerCase();
+  const pools: EmAnimeSite[] = [
+    ...readLocalEmSection("anime"),
+    ...readLocalEmSection("manga"),
+    ...readLocalEmSection("hentai"),
+    ...readLocalEmSection("hentairead"),
+    ...readLocalGraveyardSites(),
+  ];
+
+  for (const em of pools) {
+    if (em.slug.toLowerCase() === target) {
+      return emToSite(em);
+    }
+    for (const alt of em.alt_links ?? []) {
+      if (!alt.url || alt.label.toLowerCase() === "other" || alt.url.includes("everythingmoe.com/post/")) {
+        continue;
+      }
+      const subSlug = `${em.slug}-${slugifyLabel(alt.label)}`.toLowerCase();
+      if (subSlug === target || slugifyLabel(alt.label) === target) {
+        let domain = em.domain;
+        try {
+          domain = new URL(alt.url).hostname.replace(/^www\./, "");
+        } catch {
+          // keep parent domain fallback
+        }
+        return {
+          slug: subSlug,
+          name: alt.label,
+          domain,
+          href: alt.url,
+          icon: `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=128`,
+          category: "japanese",
+          reason: `Part of ${em.name} group`,
+          line: `Part of ${em.name} group.${em.note ? ` ${em.note}` : ""}`,
+          started: "—",
+          featureList: em.pros?.slice(0, 6) ?? [],
+          seed: { ui: 0, ux: 0, catalog: 0, features: 0 },
+        };
+      }
+    }
+  }
+  return null;
 }

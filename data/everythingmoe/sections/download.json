@@ -38,7 +38,7 @@
       }
     ],
     "comment_count": 37,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "animetosho",
@@ -77,7 +77,7 @@
       }
     ],
     "comment_count": 10,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "tsukihime",
@@ -101,7 +101,7 @@
     "note": "note: This site aggregate torrent from multiple sources. Similar features with AnimeTosho",
     "alt_links": [],
     "comment_count": 5,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "subsplease",
@@ -134,7 +134,7 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "tokyotosho",
@@ -155,7 +155,7 @@
     "note": "note: Site focus on japanese media in general, not just anime/manga",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "cdjapan",
@@ -176,7 +176,7 @@
     "note": "note: This is not download site. We put it here because the content is very similar with other download sites.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "nekobt",
@@ -197,7 +197,7 @@
     "note": "note: Most of the torrents are also on Nyaa, so seeders are fine.",
     "alt_links": [],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "releasesmoe",
@@ -218,7 +218,7 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "anirena",
@@ -244,11 +244,39 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
+  },
+  {
+    "slug": "tokyoinsider",
+    "rank": 10,
+    "name": "TokyoInsider",
+    "url": "https://tokyoinsider.com/library",
+    "domain": "tokyoinsider.com",
+    "icon_url": "https://static.everythingmoe.com/icons/tokyoinsider.png",
+    "is_new": false,
+    "pros": [
+      "Provides anime direct DDL",
+      "Self host",
+      "Large library",
+      "Long track record"
+    ],
+    "cons": [
+      "Anime only",
+      "Download require login"
+    ],
+    "note": "note: Sometimes servers goes down",
+    "alt_links": [
+      {
+        "label": "A-Z Index",
+        "url": "https://www.tokyoinsider.com/anime/list"
+      }
+    ],
+    "comment_count": 13,
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "animeout",
-    "rank": 10,
+    "rank": 11,
     "name": "AnimeOut",
     "url": "https://animewat.ch/",
     "domain": "animewat.ch",
@@ -274,11 +302,11 @@
       }
     ],
     "comment_count": 2,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "asiamediablog",
-    "rank": 11,
+    "rank": 12,
     "name": "Asia Media Blog",
     "url": "https://asiamediablog.com/",
     "domain": "asiamediablog.com",
@@ -296,11 +324,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "mangazip",
-    "rank": 12,
+    "rank": 13,
     "name": "MangaZip",
     "url": "https://manga-zip.is/post",
     "domain": "manga-zip.is",
@@ -319,11 +347,11 @@
     "note": "note: Searching use romanji (JP) title, english title not supported.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "dlraw",
-    "rank": 13,
+    "rank": 14,
     "name": "DLRaw",
     "url": "https://dlraw.to/",
     "domain": "dlraw.to",
@@ -354,11 +382,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "dlrawse",
-    "rank": 14,
+    "rank": 15,
     "name": "DL-Raw",
     "url": "https://dl-raw.ac/",
     "domain": "dl-raw.ac",
@@ -386,11 +414,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "animesakura",
-    "rank": 16,
+    "rank": 17,
     "name": "AnimeToki",
     "url": "https://animetoki.com/",
     "domain": "animetoki.com",
@@ -412,11 +440,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "kayoanime",
-    "rank": 17,
+    "rank": 18,
     "name": "KayoAnime",
     "url": "https://kayoanime.com/",
     "domain": "kayoanime.com",
@@ -434,11 +462,11 @@
     "note": "note: Still in recovery",
     "alt_links": [],
     "comment_count": 10,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "pandabackup",
-    "rank": 18,
+    "rank": 19,
     "name": "Panda Backup",
     "url": "https://panda.chaika.moe/",
     "domain": "panda.chaika.moe",
@@ -455,11 +483,11 @@
     "note": "note: The purpose of this site is to provides backups from several sources that have been or could be removed from their original source.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "dlzip",
-    "rank": 19,
+    "rank": 20,
     "name": "DL-Zip",
     "url": "https://dl-zip.com/",
     "domain": "dl-zip.com",
@@ -483,11 +511,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "bszip",
-    "rank": 20,
+    "rank": 21,
     "name": "Book Share ZIP",
     "url": "https://bszip.com/",
     "domain": "bszip.com",
@@ -506,11 +534,11 @@
     "note": "note : Similar with DLRaw, but some contents are different.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "av1encodes",
-    "rank": 21,
+    "rank": 22,
     "name": "AnimeAlpha",
     "url": "https://animealpha.cc/",
     "domain": "animealpha.cc",
@@ -532,11 +560,11 @@
       }
     ],
     "comment_count": 4,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hi10anime",
-    "rank": 22,
+    "rank": 23,
     "name": "Hi10Anime",
     "url": "https://hi10anime.com/",
     "domain": "hi10anime.com",
@@ -554,11 +582,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "otakuness",
-    "rank": 23,
+    "rank": 24,
     "name": "Otakuness",
     "url": "https://otakuness.top/",
     "domain": "otakuness.top",
@@ -574,11 +602,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "moriyashrine",
-    "rank": 24,
+    "rank": 25,
     "name": "Moriya Shrine",
     "url": "https://moriyashrine.org/",
     "domain": "moriyashrine.org",
@@ -594,11 +622,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "zekozimo",
-    "rank": 25,
+    "rank": 26,
     "name": "Zekozimo",
     "url": "https://zekozimo.blogspot.com/",
     "domain": "zekozimo.blogspot.com",
@@ -611,11 +639,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hindianimeszone",
-    "rank": 26,
+    "rank": 27,
     "name": "Hindi Anime Zone",
     "url": "https://hindianimeszone.com/",
     "domain": "hindianimeszone.com",
@@ -631,11 +659,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "kitsunekko",
-    "rank": 27,
+    "rank": 28,
     "name": "kitsunekko.net",
     "url": "https://kitsunekko.net/",
     "domain": "kitsunekko.net",
@@ -652,11 +680,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "sneedex",
-    "rank": 28,
+    "rank": 29,
     "name": "Sneedex",
     "url": "https://sneedex.moe/",
     "domain": "sneedex.moe",
@@ -674,11 +702,11 @@
     "note": "note: Similar with SeaDex, but still have some difference.",
     "alt_links": [],
     "comment_count": 2,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "jimaku",
-    "rank": 29,
+    "rank": 30,
     "name": "Jimaku",
     "url": "https://jimaku.cc/",
     "domain": "jimaku.cc",
@@ -694,11 +722,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "animkinfo",
-    "rank": 30,
+    "rank": 31,
     "name": "AniMK",
     "url": "https://animk.info/xdcc/",
     "domain": "animk.info",
@@ -723,11 +751,11 @@
       }
     ],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "nibl",
-    "rank": 31,
+    "rank": 32,
     "name": "nibl.co.uk",
     "url": "https://nibl.co.uk/",
     "domain": "nibl.co.uk",
@@ -748,11 +776,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "beatriceraws",
-    "rank": 32,
+    "rank": 33,
     "name": "Beatrice-Raws",
     "url": "https://beatrice-raws.org/",
     "domain": "beatrice-raws.org",
@@ -773,11 +801,11 @@
       }
     ],
     "comment_count": 2,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "shanaproject",
-    "rank": 33,
+    "rank": 34,
     "name": "Shana Project",
     "url": "https://www.shanaproject.com/",
     "domain": "shanaproject.com",
@@ -799,11 +827,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "neokyo",
-    "rank": 34,
+    "rank": 35,
     "name": "Neokyo",
     "url": "https://neokyo.com/",
     "domain": "neokyo.com",
@@ -820,11 +848,11 @@
     "note": "note: This is not download site. We put it here because the content is very similar with other download sites. Probably temporary placement until we made separate section for physical stores.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "acgnx",
-    "rank": 35,
+    "rank": 36,
     "name": "AcgnX",
     "url": "https://www.acgnx.se/",
     "domain": "acgnx.se",
@@ -850,11 +878,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "acgrip",
-    "rank": 37,
+    "rank": 38,
     "name": "ACG.RIP",
     "url": "https://acg.rip/",
     "domain": "acg.rip",
@@ -868,11 +896,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "bangumimoe",
-    "rank": 38,
+    "rank": 39,
     "name": "Bangumi.moe",
     "url": "https://bangumi.moe/",
     "domain": "bangumi.moe",
@@ -891,11 +919,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "nipponsei",
-    "rank": 39,
+    "rank": 40,
     "name": "Nipponsei",
     "url": "https://nipponsei.minglong.org/tracker/",
     "domain": "nipponsei.minglong.org",
@@ -912,11 +940,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "dkb",
-    "rank": 40,
+    "rank": 41,
     "name": "DKB",
     "url": "https://www.dkb.si/",
     "domain": "dkb.si",
@@ -936,11 +964,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "aninzb",
-    "rank": 41,
+    "rank": 42,
     "name": "aninzb",
     "url": "https://aninzb.moe/",
     "domain": "aninzb.moe",
@@ -956,11 +984,11 @@
     "note": "note: New site",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "amenzb",
-    "rank": 42,
+    "rank": 43,
     "name": "ameNZB",
     "url": "https://amenzb.moe/",
     "domain": "amenzb.moe",
@@ -977,11 +1005,11 @@
     "note": "note: New site",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "myanimeroll",
-    "rank": 43,
+    "rank": 44,
     "name": "MyAnimeRoll",
     "url": "https://myanimeroll.in/",
     "domain": "myanimeroll.in",
@@ -997,11 +1025,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "animekaizoku",
-    "rank": 44,
+    "rank": 45,
     "name": "AnimeKaizoku",
     "url": "https://www.animekaizoku.xyz/",
     "domain": "animekaizoku.xyz",
@@ -1018,11 +1046,11 @@
     "note": "note: Different with original AnimeKaizoku.com",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "toonworld4all",
-    "rank": 45,
+    "rank": 46,
     "name": "toonworld4all",
     "url": "https://toonworld4all.me/tag/anime/",
     "domain": "toonworld4all.me",
@@ -1039,11 +1067,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "cartoonsarea",
-    "rank": 46,
+    "rank": 47,
     "name": "Cartoonsarea",
     "url": "https://cartoonsarea.com/",
     "domain": "cartoonsarea.com",
@@ -1061,11 +1089,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "sdtoons",
-    "rank": 47,
+    "rank": 48,
     "name": "SD Toons",
     "url": "https://sdtoons.com/",
     "domain": "sdtoons.com",
@@ -1081,11 +1109,11 @@
     "note": "note: Contain ecchi and hentai",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "animerss",
-    "rank": 48,
+    "rank": 49,
     "name": "AnimeRss",
     "url": "https://animerss.com/",
     "domain": "animerss.com",
@@ -1104,11 +1132,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "jpfiles",
-    "rank": 49,
+    "rank": 50,
     "name": "JPFiles",
     "url": "https://jpfiles.net/download/japanese/japanese-anime/",
     "domain": "jpfiles.net",
@@ -1126,11 +1154,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "chauthanh",
-    "rank": 50,
+    "rank": 51,
     "name": "chauthanh",
     "url": "https://chauthanh.info/anime/browse/ALL.html",
     "domain": "chauthanh.info",
@@ -1152,11 +1180,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "anidl",
-    "rank": 51,
+    "rank": 52,
     "name": "AniDL",
     "url": "https://anidl.org/",
     "domain": "anidl.org",
@@ -1172,11 +1200,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "animedrive",
-    "rank": 52,
+    "rank": 53,
     "name": "AnimeDrive",
     "url": "https://animedrive.in/",
     "domain": "animedrive.in",
@@ -1196,11 +1224,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "toonshub",
-    "rank": 53,
+    "rank": 54,
     "name": "ToonsHub",
     "url": "https://www.toonshub.xyz/",
     "domain": "toonshub.xyz",
@@ -1216,6 +1244,6 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   }
 ]

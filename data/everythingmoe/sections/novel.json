@@ -16,8 +16,8 @@
     ],
     "note": null,
     "alt_links": [],
-    "comment_count": 64,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "comment_count": 65,
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "novelarrow",
@@ -43,7 +43,7 @@
       }
     ],
     "comment_count": 5,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "lightnovelworldorg",
@@ -67,7 +67,7 @@
       }
     ],
     "comment_count": 15,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "novelfire",
@@ -103,8 +103,8 @@
         "url": "https://pandanovel.co/home"
       }
     ],
-    "comment_count": 49,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "comment_count": 50,
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "bunkobon",
@@ -125,7 +125,7 @@
     "note": "note: Mostly JP Novel RAWs, but EN TL also available, mostly official TL.",
     "alt_links": [],
     "comment_count": 6,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "novelbuddy",
@@ -159,7 +159,7 @@
       }
     ],
     "comment_count": 4,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "bookwalker2",
@@ -187,7 +187,7 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "jnovelclub",
@@ -216,7 +216,7 @@
       }
     ],
     "comment_count": 2,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "noveli",
@@ -237,7 +237,7 @@
     "note": "note: Some of the novels are exclusive and translated by AI",
     "alt_links": [],
     "comment_count": 2,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "lnori",
@@ -262,7 +262,7 @@
       }
     ],
     "comment_count": 8,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "cyrisia",
@@ -281,7 +281,7 @@
     "note": "note: Also provides some manga",
     "alt_links": [],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "noveldex",
@@ -303,7 +303,7 @@
     "note": "note: Mostly only korean novels. Translation quality vary between translators. Also have some official TL.",
     "alt_links": [],
     "comment_count": 9,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "innread",
@@ -337,11 +337,198 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
+  },
+  {
+    "slug": "xnovel",
+    "rank": 14,
+    "name": "Xnovel",
+    "url": "https://xnovel.me/",
+    "domain": "xnovel.me",
+    "icon_url": "https://static.everythingmoe.com/icons/xnovel.png",
+    "is_new": true,
+    "pros": [
+      "Customizable reader",
+      "Text-to-speech support",
+      "Large library"
+    ],
+    "cons": [
+      "New site"
+    ],
+    "note": null,
+    "alt_links": [
+      {
+        "label": ".app",
+        "url": "https://xnovel.app/"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-10T22:48:42.211Z"
+  },
+  {
+    "slug": "fucknovelpia",
+    "rank": 15,
+    "name": "FUCKNOVELPIA",
+    "url": "https://fucknovelpia.com/",
+    "domain": "fucknovelpia.com",
+    "icon_url": "https://static.everythingmoe.com/icons/fucknovelpia.png",
+    "is_new": false,
+    "pros": [
+      "Host novels that have been removed from their original source.",
+      "Provide user uploads and open request",
+      "Provide quick EPUB download"
+    ],
+    "cons": [],
+    "note": "note: Some download is zipped with universal password, you can get it from telegram or discord",
+    "alt_links": [
+      {
+        "label": "Raws",
+        "url": "https://raw-fucknovelpia.com/"
+      },
+      {
+        "label": "novelfinder",
+        "url": "https://novelfinder.net/"
+      }
+    ],
+    "comment_count": 11,
+    "synced_at": "2026-12-10T22:48:42.211Z"
+  },
+  {
+    "slug": "atsunovel",
+    "rank": 16,
+    "name": "Atsumaru Novel",
+    "url": "https://atsu.moe/explore?mediums=Novel",
+    "domain": "atsu.moe",
+    "icon_url": "https://static.everythingmoe.com/icons/atsu.png",
+    "is_new": false,
+    "pros": [
+      "Text to speech support",
+      "Customizable reader",
+      "Medium library"
+    ],
+    "cons": [
+      "Site mixed with manga"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-10T22:48:42.211Z"
+  },
+  {
+    "slug": "mvlempyr",
+    "rank": 17,
+    "name": "MVLEMPYR",
+    "url": "https://www.mvlempyr.com/",
+    "domain": "mvlempyr.com",
+    "icon_url": "https://static.everythingmoe.com/icons/mvlempyr.png",
+    "is_new": false,
+    "pros": [
+      "Decent interface",
+      "Medium library"
+    ],
+    "cons": [],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-10T22:48:42.211Z"
+  },
+  {
+    "slug": "randomtranslator",
+    "rank": 18,
+    "name": "Random Translator",
+    "url": "https://randomtranslator.com/",
+    "domain": "randomtranslator.com",
+    "icon_url": "https://static.everythingmoe.com/icons/randomtranslator.png",
+    "is_new": false,
+    "pros": [
+      "Large chinese novel library",
+      "LLM translation",
+      "Text to speech support",
+      "Chapter sumaries"
+    ],
+    "cons": [
+      "Machine Translation"
+    ],
+    "note": "note: related with <a href=\"/s/daosearch\">DaoSearch</a>.",
+    "alt_links": [
+      {
+        "label": "Limits",
+        "url": "https://randomtranslator.com/docs/start/pricing-and-limits"
+      },
+      {
+        "label": "Sources",
+        "url": "https://randomtranslator.com/docs/start/supported-sources"
+      }
+    ],
+    "comment_count": 0,
+    "synced_at": "2026-12-10T22:48:42.211Z"
+  },
+  {
+    "slug": "wtrlab",
+    "rank": 19,
+    "name": "WTR-LAB",
+    "url": "https://wtr-lab.com/",
+    "domain": "wtr-lab.com",
+    "icon_url": "https://static.everythingmoe.com/icons/wtrlab.png",
+    "is_new": false,
+    "pros": [
+      "Text to speech support",
+      "Multi-translator switch",
+      "Nice interface"
+    ],
+    "cons": [
+      "Machine Translation",
+      "Require login to access raw version",
+      "Paywall some content"
+    ],
+    "note": "note: MTL quality is very good with LLM",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-10T22:48:42.211Z"
+  },
+  {
+    "slug": "lightnovelto",
+    "rank": 20,
+    "name": "lightnovel.to",
+    "url": "https://lightnovel.to/",
+    "domain": "lightnovel.to",
+    "icon_url": "https://static.everythingmoe.com/icons/lightnovelto.png",
+    "is_new": true,
+    "pros": [
+      "Large library",
+      "Nice interface"
+    ],
+    "cons": [
+      "New site"
+    ],
+    "note": "note: related with <a href=\"/s/toonz\">Toonz</a>.",
+    "alt_links": [],
+    "comment_count": 1,
+    "synced_at": "2026-12-10T22:48:42.211Z"
+  },
+  {
+    "slug": "thenovel",
+    "rank": 21,
+    "name": "TheNovel",
+    "url": "https://thenovel.net/",
+    "domain": "thenovel.net",
+    "icon_url": "https://static.everythingmoe.com/icons/thenovel.png",
+    "is_new": true,
+    "pros": [
+      "Large library",
+      "Nice interface"
+    ],
+    "cons": [
+      "Very new site"
+    ],
+    "note": null,
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "wuxiap",
-    "rank": 14,
+    "rank": 22,
     "name": "Wuxia Box",
     "url": "https://www.wuxiabox.com/",
     "domain": "wuxiabox.com",
@@ -367,11 +554,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "wuxiaclick",
-    "rank": 15,
+    "rank": 23,
     "name": "WuxiaClick",
     "url": "https://wuxia.click/",
     "domain": "wuxia.click",
@@ -397,220 +584,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
-  },
-  {
-    "slug": "xnovel",
-    "rank": 16,
-    "name": "Xnovel",
-    "url": "https://xnovel.me/",
-    "domain": "xnovel.me",
-    "icon_url": "https://static.everythingmoe.com/icons/xnovel.png",
-    "is_new": true,
-    "pros": [
-      "Customizable reader",
-      "Text-to-speech support",
-      "Large library"
-    ],
-    "cons": [
-      "New site"
-    ],
-    "note": null,
-    "alt_links": [
-      {
-        "label": ".app",
-        "url": "https://xnovel.app/"
-      }
-    ],
-    "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
-  },
-  {
-    "slug": "fucknovelpia",
-    "rank": 17,
-    "name": "FUCKNOVELPIA",
-    "url": "https://fucknovelpia.com/",
-    "domain": "fucknovelpia.com",
-    "icon_url": "https://static.everythingmoe.com/icons/fucknovelpia.png",
-    "is_new": false,
-    "pros": [
-      "Host novels that have been removed from their original source.",
-      "Provide user uploads and open request",
-      "Provide quick EPUB download"
-    ],
-    "cons": [],
-    "note": "note: Some download is zipped with universal password, you can get it from telegram or discord",
-    "alt_links": [
-      {
-        "label": "Raws",
-        "url": "https://raw-fucknovelpia.com/"
-      },
-      {
-        "label": "novelfinder",
-        "url": "https://novelfinder.net/"
-      }
-    ],
-    "comment_count": 11,
-    "synced_at": "2026-12-09T00:45:25.824Z"
-  },
-  {
-    "slug": "atsunovel",
-    "rank": 18,
-    "name": "Atsumaru Novel",
-    "url": "https://atsu.moe/explore?mediums=Novel",
-    "domain": "atsu.moe",
-    "icon_url": "https://static.everythingmoe.com/icons/atsu.png",
-    "is_new": false,
-    "pros": [
-      "Text to speech support",
-      "Customizable reader",
-      "Medium library"
-    ],
-    "cons": [
-      "Site mixed with manga"
-    ],
-    "note": null,
-    "alt_links": [],
-    "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
-  },
-  {
-    "slug": "mvlempyr",
-    "rank": 19,
-    "name": "MVLEMPYR",
-    "url": "https://www.mvlempyr.com/",
-    "domain": "mvlempyr.com",
-    "icon_url": "https://static.everythingmoe.com/icons/mvlempyr.png",
-    "is_new": false,
-    "pros": [
-      "Decent interface",
-      "Medium library"
-    ],
-    "cons": [],
-    "note": null,
-    "alt_links": [],
-    "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
-  },
-  {
-    "slug": "lightnovelto",
-    "rank": 20,
-    "name": "lightnovel.to",
-    "url": "https://lightnovel.to/",
-    "domain": "lightnovel.to",
-    "icon_url": "https://static.everythingmoe.com/icons/lightnovelto.png",
-    "is_new": true,
-    "pros": [
-      "Large library",
-      "Nice interface"
-    ],
-    "cons": [
-      "New site"
-    ],
-    "note": "note: related with <a href=\"/s/toonz\">Toonz</a>.",
-    "alt_links": [],
-    "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
-  },
-  {
-    "slug": "thenovel",
-    "rank": 21,
-    "name": "TheNovel",
-    "url": "https://thenovel.net/",
-    "domain": "thenovel.net",
-    "icon_url": "https://static.everythingmoe.com/icons/thenovel.png",
-    "is_new": true,
-    "pros": [
-      "Large library",
-      "Nice interface"
-    ],
-    "cons": [
-      "Very new site"
-    ],
-    "note": null,
-    "alt_links": [],
-    "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
-  },
-  {
-    "slug": "novelcool",
-    "rank": 22,
-    "name": "NovelCool",
-    "url": "https://www.novelcool.com/category/popular.html",
-    "domain": "novelcool.com",
-    "icon_url": "https://static.everythingmoe.com/icons/novelcool.png",
-    "is_new": false,
-    "pros": [
-      "Decent reader interface",
-      "Large library"
-    ],
-    "cons": [
-      "Hard to use search",
-      "Mix both manga & Light Novel"
-    ],
-    "note": null,
-    "alt_links": [],
-    "comment_count": 3,
-    "synced_at": "2026-12-09T00:45:25.824Z"
-  },
-  {
-    "slug": "wtrlab",
-    "rank": 23,
-    "name": "WTR-LAB",
-    "url": "https://wtr-lab.com/",
-    "domain": "wtr-lab.com",
-    "icon_url": "https://static.everythingmoe.com/icons/wtrlab.png",
-    "is_new": false,
-    "pros": [
-      "Text to speech support",
-      "Multi-translator switch",
-      "Nice interface"
-    ],
-    "cons": [
-      "Machine Translation",
-      "Require login to access raw version",
-      "Paywall some content"
-    ],
-    "note": null,
-    "alt_links": [],
-    "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
-  },
-  {
-    "slug": "randomtranslator",
-    "rank": 24,
-    "name": "Random Translator",
-    "url": "https://randomtranslator.com/",
-    "domain": "randomtranslator.com",
-    "icon_url": "https://static.everythingmoe.com/icons/randomtranslator.png",
-    "is_new": false,
-    "pros": [
-      "Large chinese novel library",
-      "LLM translation",
-      "Text to speech support",
-      "Chapter sumaries"
-    ],
-    "cons": [
-      "Machine Translation",
-      "Paywall some content"
-    ],
-    "note": "note: related with <a href=\"/s/daosearch\">DaoSearch</a>.",
-    "alt_links": [
-      {
-        "label": "Limits",
-        "url": "https://randomtranslator.com/docs/start/pricing-and-limits"
-      },
-      {
-        "label": "Sources",
-        "url": "https://randomtranslator.com/docs/start/supported-sources"
-      }
-    ],
-    "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "lncrawler",
-    "rank": 25,
+    "rank": 24,
     "name": "LnCrawler",
     "url": "https://lncrawler.monster/",
     "domain": "lncrawler.monster",
@@ -631,11 +609,11 @@
       }
     ],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "bakatsuki",
-    "rank": 26,
+    "rank": 25,
     "name": "Baka-Tsuki",
     "url": "https://www.baka-tsuki.org/project/index.php?title=Main_Page",
     "domain": "baka-tsuki.org",
@@ -652,11 +630,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "novelhall",
-    "rank": 27,
+    "rank": 26,
     "name": "Novelhall",
     "url": "https://www.novelhall.com/",
     "domain": "novelhall.com",
@@ -674,11 +652,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "elscioneserver",
-    "rank": 28,
+    "rank": 27,
     "name": "server.elscione",
     "url": "https://server.elscione.com/",
     "domain": "server.elscione.com",
@@ -699,11 +677,11 @@
       }
     ],
     "comment_count": 6,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "annasarchive",
-    "rank": 29,
+    "rank": 28,
     "name": "Anna's Archive",
     "url": "https://annas-archive.gl/",
     "domain": "annas-archive.gl",
@@ -733,11 +711,11 @@
       }
     ],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "foxaholic",
-    "rank": 30,
+    "rank": 29,
     "name": "Foxaholic",
     "url": "https://www.foxaholic.com/",
     "domain": "foxaholic.com",
@@ -761,11 +739,11 @@
       }
     ],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "kurehaone",
-    "rank": 31,
+    "rank": 30,
     "name": "Kureha One forum",
     "url": "http://www.vn-meido.com/k1/index.php?board=17.0",
     "domain": "vn-meido.com",
@@ -794,11 +772,11 @@
       }
     ],
     "comment_count": 2,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "jnovels",
-    "rank": 32,
+    "rank": 31,
     "name": "jnovels",
     "url": "https://jnovels.com/",
     "domain": "jnovels.com",
@@ -825,11 +803,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "knoxt",
-    "rank": 33,
+    "rank": 32,
     "name": "KnoxT",
     "url": "https://knoxt.space/",
     "domain": "knoxt.space",
@@ -842,11 +820,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "armaelllib",
-    "rank": 34,
+    "rank": 33,
     "name": "Armaell's Library",
     "url": "https://armaell-library.net/",
     "domain": "armaell-library.net",
@@ -863,11 +841,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "justlightnovels",
-    "rank": 35,
+    "rank": 34,
     "name": "JustLightNovel",
     "url": "https://www.justlightnovels.com/",
     "domain": "justlightnovels.com",
@@ -890,11 +868,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "jpbookstoreln",
-    "rank": 36,
+    "rank": 35,
     "name": "JP Book Store",
     "url": "https://jpbookstore.com/collections/light-novel",
     "domain": "jpbookstore.com",
@@ -916,11 +894,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "yenpress",
-    "rank": 37,
+    "rank": 36,
     "name": "Yen Press",
     "url": "https://yenpress.com/",
     "domain": "yenpress.com",
@@ -938,11 +916,11 @@
     "note": "note: This is the publisher's site",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "scrollerspub",
-    "rank": 38,
+    "rank": 37,
     "name": "ScrollersPub",
     "url": "https://www.scrollerspub.com/",
     "domain": "scrollerspub.com",
@@ -957,11 +935,11 @@
     "note": "note: Lock advanced search and 18+ novel behind login",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "novelusb",
-    "rank": 39,
+    "rank": 38,
     "name": "Novel Bin",
     "url": "https://novel-bin.com/",
     "domain": "novel-bin.com",
@@ -991,11 +969,11 @@
       }
     ],
     "comment_count": 5,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "wuxiaworld",
-    "rank": 40,
+    "rank": 39,
     "name": "Wuxiaworld.site",
     "url": "https://wuxiaworld.site/",
     "domain": "wuxiaworld.site",
@@ -1010,11 +988,11 @@
     "note": "note: This is not the old WuxiaWorld. The original now become licensed site rank below.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "katreadingarchive",
-    "rank": 41,
+    "rank": 40,
     "name": "Kat Reading Cafe",
     "url": "https://katreadingcafe.com/",
     "domain": "katreadingcafe.com",
@@ -1030,11 +1008,11 @@
     "note": "note: This site from a TL group. Host only CN & JP Novels. Also known as Kat Reading Archive",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "empirenovel",
-    "rank": 42,
+    "rank": 41,
     "name": "Empire Novel",
     "url": "https://www.empirenovel.com/",
     "domain": "empirenovel.com",
@@ -1045,11 +1023,11 @@
     "note": "note: No review yet. Popular site",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "asianovelnet",
-    "rank": 43,
+    "rank": 42,
     "name": "Asianovel",
     "url": "https://www.asianovel.net/",
     "domain": "asianovel.net",
@@ -1065,11 +1043,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "royalroad",
-    "rank": 44,
+    "rank": 43,
     "name": "Royalroad",
     "url": "https://www.royalroad.com/",
     "domain": "royalroad.com",
@@ -1087,11 +1065,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "wuxiaworldcom",
-    "rank": 45,
+    "rank": 44,
     "name": "Wuxiaworld",
     "url": "https://www.wuxiaworld.com/",
     "domain": "wuxiaworld.com",
@@ -1109,11 +1087,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "webnovelcom",
-    "rank": 46,
+    "rank": 45,
     "name": "Webnovel",
     "url": "https://webnovel.com/",
     "domain": "webnovel.com",
@@ -1142,11 +1120,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "scribblehub",
-    "rank": 47,
+    "rank": 46,
     "name": "ScribbleHub",
     "url": "https://www.scribblehub.com/",
     "domain": "scribblehub.com",
@@ -1162,11 +1140,11 @@
     "note": "note: Run by same people from NovelUpdates",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "novelstime",
-    "rank": 48,
+    "rank": 47,
     "name": "NovelsTime",
     "url": "https://www.novelstime.com/",
     "domain": "novelstime.com",
@@ -1177,11 +1155,11 @@
     "note": "note: No review yet. Large library",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "novelcult",
-    "rank": 49,
+    "rank": 48,
     "name": "Novelcult",
     "url": "https://novelcult.com/",
     "domain": "novelcult.com",
@@ -1192,11 +1170,11 @@
     "note": "note: No review yet. Formerly known as Novelpedia",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "ranobestop",
-    "rank": 50,
+    "rank": 49,
     "name": "Ranobes",
     "url": "https://ranobes.com/",
     "domain": "ranobes.com",
@@ -1223,11 +1201,11 @@
       }
     ],
     "comment_count": 10,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "allnovelfull",
-    "rank": 51,
+    "rank": 50,
     "name": "NovelFull",
     "url": "https://novelfull.net/",
     "domain": "novelfull.net",
@@ -1257,11 +1235,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "woopread",
-    "rank": 52,
+    "rank": 51,
     "name": "WoopRead",
     "url": "https://woopread.com/",
     "domain": "woopread.com",
@@ -1277,11 +1255,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "boxnovel",
-    "rank": 53,
+    "rank": 52,
     "name": "Novgo",
     "url": "https://novgo.net/",
     "domain": "novgo.net",
@@ -1297,11 +1275,11 @@
     "note": "note: Formerly known as BoxNovel",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "ranovel",
-    "rank": 54,
+    "rank": 53,
     "name": "Ranovel",
     "url": "https://ranovel.com/",
     "domain": "ranovel.com",
@@ -1312,11 +1290,11 @@
     "note": "note: No review yet.",
     "alt_links": [],
     "comment_count": 4,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "wuxiadreams",
-    "rank": 55,
+    "rank": 54,
     "name": "Wuxia Dreams",
     "url": "https://wuxiadreams.com/",
     "domain": "wuxiadreams.com",
@@ -1331,11 +1309,11 @@
     "note": "note: This site often link to other site where you can read them. sometimes only official untranslated version available, and sometimes no links available.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "fullnovels",
-    "rank": 56,
+    "rank": 55,
     "name": "Full Novels",
     "url": "https://fullnovels.com/",
     "domain": "fullnovels.com",
@@ -1365,11 +1343,11 @@
       }
     ],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "novelpia",
-    "rank": 57,
+    "rank": 56,
     "name": "Novelpia",
     "url": "https://global.novelpia.com/",
     "domain": "global.novelpia.com",
@@ -1385,11 +1363,11 @@
     "note": "note: Most are MTL translations with some edited / with some translations bought from previous fan translations",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "wetriedtls",
-    "rank": 58,
+    "rank": 57,
     "name": "We Tried TLs",
     "url": "https://wetriedtls.com/",
     "domain": "wetriedtls.com",
@@ -1405,11 +1383,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "9kafe",
-    "rank": 59,
+    "rank": 58,
     "name": "9Kafe",
     "url": "https://9kafe.com/",
     "domain": "9kafe.com",
@@ -1425,11 +1403,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "coffeemanga",
-    "rank": 60,
+    "rank": 59,
     "name": "BunnyNovel",
     "url": "https://bunnynovel.com/",
     "domain": "bunnynovel.com",
@@ -1443,11 +1421,11 @@
     "note": "note: Formerly known as CoffeManga, new site have nothing in common other than old domain redirect.",
     "alt_links": [],
     "comment_count": 3,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "lnmtl",
-    "rank": 61,
+    "rank": 60,
     "name": "LNMTL",
     "url": "https://lnmtl.com/",
     "domain": "lnmtl.com",
@@ -1463,11 +1441,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "mtlnation",
-    "rank": 62,
+    "rank": 61,
     "name": "FictionZone",
     "url": "https://fictionzone.net/",
     "domain": "fictionzone.net",
@@ -1485,11 +1463,11 @@
     "note": "note: Formerly known as MTLNation & MTLArchive",
     "alt_links": [],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "readnovelmtl",
-    "rank": 63,
+    "rank": 62,
     "name": "ReadnovelMTL",
     "url": "https://readnovelmtl.com/",
     "domain": "readnovelmtl.com",
@@ -1506,7 +1484,27 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
+  },
+  {
+    "slug": "tomatomtl",
+    "rank": 63,
+    "name": "TomatoMTL",
+    "url": "https://tomatomtl.com/",
+    "domain": "tomatomtl.com",
+    "icon_url": "https://static.everythingmoe.com/icons/tomatomtl.png",
+    "is_new": false,
+    "pros": [
+      "Built-in Glossary & editing"
+    ],
+    "cons": [
+      "Machine Translation",
+      "Require login to access"
+    ],
+    "note": "note: Chinese novels",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "requiemtls",
@@ -1524,7 +1522,7 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "novelhi",
@@ -1544,7 +1542,7 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "mtlbooks",
@@ -1559,6 +1557,6 @@
     "note": "note: No review yet.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   }
 ]

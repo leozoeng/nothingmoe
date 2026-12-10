@@ -156,18 +156,59 @@ function EmCredit({ label }: { label: string }) {
   );
 }
 
+function buildGroupSubSite(
+  parent: UnifiedArenaSite,
+  alt: { label: string; url: string }
+): UnifiedArenaSite | null {
+  if (!alt.url || alt.label.toLowerCase() === "other" || alt.url.includes("everythingmoe.com/post/")) {
+    return null;
+  }
+  let domain = parent.domain;
+  try {
+    domain = new URL(alt.url).hostname.replace(/^www\./, "");
+  } catch {
+    // fallback to parent domain
+  }
+  const cleanLabel = alt.label
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+  return {
+    slug: `${parent.slug}-${cleanLabel}`,
+    name: alt.label,
+    domain,
+    href: alt.url,
+    icon: `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=128`,
+    category: parent.category,
+    reason: `Part of ${parent.name} group`,
+    line: `Part of ${parent.name} group.${parent.note ? ` ${parent.note}` : ""}`,
+    started: "—",
+    featureList: parent.featureList ?? [],
+    seed: parent.seed,
+    emRank: parent.emRank,
+    pros: parent.pros,
+    cons: parent.cons,
+    note: parent.note,
+    commentCount: parent.commentCount,
+    parentSlug: parent.slug,
+    parentName: parent.name,
+  };
+}
+
 function SiteWindowBody({
   site,
   rank,
   health,
   theme,
   isDead = false,
+  onOpenSite,
 }: {
   site: UnifiedArenaSite;
   rank: number;
   health?: SiteHealth;
   theme: SiteWindowTheme;
   isDead?: boolean;
+  onOpenSite?: (sub: UnifiedArenaSite, rank: number, isDead?: boolean) => void;
 }) {
   const [comments, setComments] = useState<ArchivedComment[]>([]);
   const [commentsLoading, setCommentsLoading] = useState(true);
@@ -276,7 +317,8 @@ function SiteWindowBody({
     setShownComments(40);
     setPreservedDeleted(0);
 
-    fetch(`/api/em-comments/${encodeURIComponent(site.slug)}`)
+    const commentSlug = site.parentSlug || site.slug;
+    fetch(`/api/em-comments/${encodeURIComponent(commentSlug)}`)
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => {
         if (cancelled || !data) return;
@@ -291,7 +333,7 @@ function SiteWindowBody({
     return () => {
       cancelled = true;
     };
-  }, [site.slug]);
+  }, [site.slug, site.parentSlug]);
 
   const statusValue = pingLoading
     ? "◌ Checking..."
@@ -397,26 +439,46 @@ function SiteWindowBody({
                 <h2 className="text-xl font-bold tracking-[-0.02em] text-white sm:text-2xl">
                   {site.name}
                 </h2>
+                {site.parentName ? (
+                  <span className="border border-white/20 bg-white/[0.06] px-1.5 py-0.5 text-[9px] tracking-[0.1em] text-white/70 uppercase">
+                    GROUP: {site.parentName}
+                  </span>
+                ) : null}
               </div>
               <p className="mt-1.5 text-[11.5px] leading-relaxed text-white/75">{site.line}</p>
 
               {site.altLinks && site.altLinks.length > 0 ? (
                 <div className="mt-2.5 flex flex-wrap items-center gap-1.5">
                   <span className="text-[9px] tracking-[0.14em] text-white/40 uppercase">
-                    LINKS:
+                    SITES IN GROUP:
                   </span>
-                  {site.altLinks.map((alt) => (
-                    <a
-                      key={alt.url}
-                      href={alt.url}
-                      target="_blank"
-                      onClick={() => playSound("navigate")}
-                      rel="noreferrer noopener"
-                      className="border border-white/15 bg-[#0b0d13] px-1.5 py-0.5 text-[9.5px] text-white/80 hover:border-white hover:text-white"
-                    >
-                      [{alt.label} ↗]
-                    </a>
-                  ))}
+                  {site.altLinks.map((alt) => {
+                    const subSite = onOpenSite ? buildGroupSubSite(site, alt) : null;
+                    if (subSite && onOpenSite) {
+                      return (
+                        <button
+                          key={alt.url}
+                          type="button"
+                          onClick={() => onOpenSite(subSite, rank, isDead)}
+                          className="cursor-pointer border border-white/20 bg-[#0b0d13] px-1.5 py-0.5 text-[9.5px] text-white/85 transition-colors hover:border-white hover:bg-white/10 hover:text-white"
+                        >
+                          [{alt.label} ◳]
+                        </button>
+                      );
+                    }
+                    return (
+                      <a
+                        key={alt.url}
+                        href={alt.url}
+                        target="_blank"
+                        onClick={() => playSound("navigate")}
+                        rel="noreferrer noopener"
+                        className="border border-white/15 bg-[#0b0d13] px-1.5 py-0.5 text-[9.5px] text-white/80 hover:border-white hover:text-white"
+                      >
+                        [{alt.label} ↗]
+                      </a>
+                    );
+                  })}
                 </div>
               ) : null}
             </div>
@@ -1362,14 +1424,29 @@ export function CrtDesktopOs({
       for (let i = 0; i < list.length; i++) {
         const s = list[i];
         const key = `${isDead ? "dead" : badge}-${s.slug}`;
-        if (seen.has(key)) continue;
-        if (
+        if (!seen.has(key) && (
           s.name.toLowerCase().includes(q) ||
           s.domain.toLowerCase().includes(q) ||
           s.slug.toLowerCase().includes(q)
-        ) {
+        )) {
           seen.add(key);
           results.push({ site: s, rank: s.emRank ?? i + 1, badge, isDead });
+        }
+        // Also search individual sites grouped inside altLinks
+        if (s.altLinks?.length) {
+          for (const alt of s.altLinks) {
+            const sub = buildGroupSubSite(s, alt);
+            if (!sub) continue;
+            const subKey = `${isDead ? "dead" : badge}-${sub.slug}`;
+            if (seen.has(subKey)) continue;
+            if (
+              sub.name.toLowerCase().includes(q) ||
+              sub.domain.toLowerCase().includes(q)
+            ) {
+              seen.add(subKey);
+              results.push({ site: sub, rank: s.emRank ?? i + 1, badge, isDead });
+            }
+          }
         }
       }
     };
@@ -1713,6 +1790,7 @@ export function CrtDesktopOs({
                     health={healthMap[win.site.slug]}
                     theme={win.theme}
                     isDead={win.isDead}
+                    onOpenSite={(subSite, r, dead) => openSiteWindow(subSite, r, Boolean(dead))}
                   />
                 ) : null}
               </div>

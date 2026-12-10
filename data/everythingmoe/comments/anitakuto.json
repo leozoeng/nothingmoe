@@ -1,5 +1,18 @@
 [
   {
+    "external_id": "588896648",
+    "site_slug": "anitakuto",
+    "parent_id": null,
+    "username": "x:joshua_ten",
+    "avatar_url": null,
+    "message": "Fix it now",
+    "votes": 0,
+    "created_at": "2026-12-09T22:52:09.000Z",
+    "first_seen_at": "2026-12-10T22:48:42.211Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
+    "deleted_upstream": false
+  },
+  {
     "external_id": "131694556",
     "site_slug": "anitakuto",
     "parent_id": null,
@@ -9,7 +22,7 @@
     "votes": 0,
     "created_at": "2026-10-22T17:01:01.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -22,7 +35,7 @@
     "votes": 0,
     "created_at": "2026-10-14T14:01:26.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -35,7 +48,7 @@
     "votes": 0,
     "created_at": "2026-09-17T10:58:11.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -48,7 +61,7 @@
     "votes": 0,
     "created_at": "2026-09-16T17:21:27.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -61,7 +74,7 @@
     "votes": 0,
     "created_at": "2026-09-15T17:44:07.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -74,7 +87,7 @@
     "votes": 0,
     "created_at": "2026-09-02T10:22:19.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -87,7 +100,7 @@
     "votes": 0,
     "created_at": "2026-09-01T12:54:09.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -100,7 +113,7 @@
     "votes": 0,
     "created_at": "2026-09-01T07:48:53.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -113,7 +126,7 @@
     "votes": 0,
     "created_at": "2026-08-14T09:16:49.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -126,7 +139,7 @@
     "votes": 1,
     "created_at": "2026-08-02T23:21:37.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -139,7 +152,7 @@
     "votes": 0,
     "created_at": "2026-06-24T21:53:52.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -152,7 +165,7 @@
     "votes": 0,
     "created_at": "2026-06-19T13:57:42.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -165,7 +178,7 @@
     "votes": 0,
     "created_at": "2026-06-19T13:55:20.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -178,7 +191,7 @@
     "votes": 0,
     "created_at": "2026-06-11T14:49:53.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -191,7 +204,7 @@
     "votes": 1,
     "created_at": "2026-06-09T17:19:54.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -204,7 +217,7 @@
     "votes": 0,
     "created_at": "2026-05-31T10:54:42.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -217,7 +230,7 @@
     "votes": 0,
     "created_at": "2026-05-22T20:52:32.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -230,7 +243,7 @@
     "votes": 0,
     "created_at": "2026-05-20T19:51:54.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -243,7 +256,7 @@
     "votes": 2,
     "created_at": "2026-05-20T19:48:43.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -256,7 +269,7 @@
     "votes": 3,
     "created_at": "2026-05-20T11:58:31.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -269,7 +282,7 @@
     "votes": 0,
     "created_at": "2026-05-20T11:51:13.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -282,7 +295,7 @@
     "votes": 0,
     "created_at": "2026-05-19T11:37:59.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -295,7 +308,7 @@
     "votes": -1,
     "created_at": "2026-05-18T10:48:29.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -308,7 +321,7 @@
     "votes": -1,
     "created_at": "2026-05-18T08:29:25.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -321,7 +334,7 @@
     "votes": -1,
     "created_at": "2026-05-18T08:28:57.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -334,7 +347,7 @@
     "votes": 1,
     "created_at": "2026-05-18T06:02:15.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -347,7 +360,7 @@
     "votes": 0,
     "created_at": "2026-05-18T03:35:31.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -360,7 +373,7 @@
     "votes": 0,
     "created_at": "2026-05-17T23:26:59.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -373,7 +386,7 @@
     "votes": 4,
     "created_at": "2026-05-17T23:22:46.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -386,7 +399,7 @@
     "votes": 0,
     "created_at": "2026-05-17T16:01:15.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -399,7 +412,7 @@
     "votes": 4,
     "created_at": "2026-05-17T10:38:35.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -412,7 +425,7 @@
     "votes": 0,
     "created_at": "2026-05-17T10:36:09.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -425,7 +438,7 @@
     "votes": 0,
     "created_at": "2026-05-16T16:04:54.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -438,7 +451,7 @@
     "votes": 3,
     "created_at": "2026-05-16T09:57:45.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -451,7 +464,7 @@
     "votes": 2,
     "created_at": "2026-05-15T05:59:32.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -464,7 +477,7 @@
     "votes": 0,
     "created_at": "2026-05-11T08:12:53.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -477,7 +490,7 @@
     "votes": 0,
     "created_at": "2026-05-05T09:42:38.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -490,7 +503,7 @@
     "votes": 1,
     "created_at": "2026-04-01T03:44:22.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -503,7 +516,7 @@
     "votes": 0,
     "created_at": "2026-02-07T15:33:43.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -516,7 +529,7 @@
     "votes": 0,
     "created_at": "2026-01-13T23:09:05.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -529,7 +542,7 @@
     "votes": 0,
     "created_at": "2026-01-13T14:36:46.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -542,7 +555,7 @@
     "votes": 3,
     "created_at": "2025-12-25T19:08:05.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -555,7 +568,7 @@
     "votes": 0,
     "created_at": "2025-12-24T14:56:20.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   },
   {
@@ -568,7 +581,7 @@
     "votes": 1,
     "created_at": "2025-12-04T22:54:50.000Z",
     "first_seen_at": "2026-12-09T01:41:01.839Z",
-    "last_seen_at": "2026-12-09T01:41:01.839Z",
+    "last_seen_at": "2026-12-10T22:48:42.211Z",
     "deleted_upstream": false
   }
 ]

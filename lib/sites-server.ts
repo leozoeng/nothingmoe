@@ -1,3 +1,4 @@
+import { findEmSiteOrGroupMemberBySlug } from "./everythingmoe";
 import { fetchSitePage, mergeSiteWithPage } from "./site-pages-server";
 import { SEED_SITES, categoryMeta, type Site } from "./sites";
 
@@ -13,7 +14,10 @@ export async function fetchSiteByDomain(domain: string): Promise<Site | null> {
 
 export async function fetchSiteBySlug(slug: string): Promise<Site | null> {
   const sites = await fetchAllSites();
-  return sites.find((site) => site.slug === slug) ?? null;
+  return (
+    sites.find((site) => site.slug === slug) ??
+    findEmSiteOrGroupMemberBySlug(slug)
+  );
 }
 
 export async function siteExists(domain: string): Promise<boolean> {

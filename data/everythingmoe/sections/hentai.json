@@ -16,7 +16,7 @@
     "note": null,
     "alt_links": [],
     "comment_count": 10,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaidb",
@@ -27,7 +27,7 @@
     "icon_url": "https://static.everythingmoe.com/icons/hentaidb.png",
     "is_new": true,
     "pros": [
-      "Large library",
+      "Very large library",
       "Advanced tags and filtering",
       "Provide multi quality download"
     ],
@@ -35,19 +35,35 @@
       "Relatively new",
       "Bad ads"
     ],
-    "note": "note: hanimu contain original high quality encodes, different from HentaiDB.",
-    "alt_links": [
-      {
-        "label": "hanimu",
-        "url": "https://hanimu.tv/"
-      }
-    ],
+    "note": null,
+    "alt_links": [],
     "comment_count": 11,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
+  },
+  {
+    "slug": "hanimu",
+    "rank": 3,
+    "name": "hanimu",
+    "url": "https://hanimu.tv/",
+    "domain": "hanimu.tv",
+    "icon_url": "https://static.everythingmoe.com/icons/hanimu.png",
+    "is_new": true,
+    "pros": [
+      "Large library",
+      "Original high quality encodes",
+      "Provide multi quality download"
+    ],
+    "cons": [
+      "Relatively new"
+    ],
+    "note": "note: related with <a href=\"/s/hentaidb\">HentaiDB</a>.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaitv",
-    "rank": 3,
+    "rank": 4,
     "name": "hentai.tv",
     "url": "https://hentai.tv/",
     "domain": "hentai.tv",
@@ -116,11 +132,11 @@
       }
     ],
     "comment_count": 9,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaish",
-    "rank": 4,
+    "rank": 5,
     "name": "Hentai.SH",
     "url": "https://hentai.sh/",
     "domain": "hentai.sh",
@@ -137,11 +153,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 15,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaihaven",
-    "rank": 5,
+    "rank": 6,
     "name": "hentaihaven",
     "url": "https://hentaihaven.xxx/",
     "domain": "hentaihaven.xxx",
@@ -167,11 +183,11 @@
       }
     ],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaicity",
-    "rank": 6,
+    "rank": 7,
     "name": "HentaiCity",
     "url": "https://hentaicity.com/",
     "domain": "hentaicity.com",
@@ -190,11 +206,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 3,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaiocean",
-    "rank": 7,
+    "rank": 8,
     "name": "Hentai Ocean",
     "url": "https://hentaiocean.com/",
     "domain": "hentaiocean.com",
@@ -224,11 +240,11 @@
       }
     ],
     "comment_count": 2,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hanime",
-    "rank": 8,
+    "rank": 9,
     "name": "Hanime.tv",
     "url": "https://hanime.tv/",
     "domain": "hanime.tv",
@@ -252,11 +268,11 @@
       }
     ],
     "comment_count": 15,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaverse",
-    "rank": 9,
+    "rank": 10,
     "name": "Hentaverse",
     "url": "https://hentaverse.com/",
     "domain": "hentaverse.com",
@@ -271,11 +287,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 8,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "henvids",
-    "rank": 10,
+    "rank": 11,
     "name": "HenVids",
     "url": "https://henvids.com/",
     "domain": "henvids.com",
@@ -291,11 +307,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hahomoe",
-    "rank": 11,
+    "rank": 12,
     "name": "haho.moe",
     "url": "https://haho.moe/",
     "domain": "haho.moe",
@@ -312,11 +328,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "watchhentai",
-    "rank": 12,
+    "rank": 13,
     "name": "WatchHentai",
     "url": "https://watchhentai.net/",
     "domain": "watchhentai.net",
@@ -338,11 +354,11 @@
       }
     ],
     "comment_count": 3,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "underhentai",
-    "rank": 13,
+    "rank": 14,
     "name": "UnderHentai",
     "url": "https://www.underhentai.net/",
     "domain": "underhentai.net",
@@ -359,11 +375,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaiht",
-    "rank": 14,
+    "rank": 15,
     "name": "Hentai.ht",
     "url": "https://hentai.ht/",
     "domain": "hentai.ht",
@@ -385,11 +401,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaistream",
-    "rank": 15,
+    "rank": 16,
     "name": "HentaiStream",
     "url": "https://tube.hentaistream.com/",
     "domain": "tube.hentaistream.com",
@@ -411,11 +427,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaiplay",
-    "rank": 16,
+    "rank": 17,
     "name": "HentaiPlay",
     "url": "https://hentaiplay.net/",
     "domain": "hentaiplay.net",
@@ -436,11 +452,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "onlyhentaistuff",
-    "rank": 17,
+    "rank": 18,
     "name": "OnlyHentaiStuff",
     "url": "https://www.onlyhentaistuff.com/",
     "domain": "onlyhentaistuff.com",
@@ -455,11 +471,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "zhentube",
-    "rank": 18,
+    "rank": 19,
     "name": "Zhentube",
     "url": "https://zhentube.com/",
     "domain": "zhentube.com",
@@ -475,11 +491,11 @@
     "note": "note: Also provides download on some hentai",
     "alt_links": [],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "akihcom",
-    "rank": 19,
+    "rank": 20,
     "name": "Aki-H",
     "url": "https://aki-h.com/",
     "domain": "aki-h.com",
@@ -495,11 +511,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 6,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "oceanveil",
-    "rank": 20,
+    "rank": 21,
     "name": "OceanVeil",
     "url": "https://oceanveil.net/",
     "domain": "oceanveil.net",
@@ -516,11 +532,11 @@
     "note": "note: Mostly hentai, but also have some ecchi anime, uncensored",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hanime1me",
-    "rank": 21,
+    "rank": 22,
     "name": "Hanime1.me",
     "url": "https://hanime1.me/",
     "domain": "hanime1.me",
@@ -539,11 +555,32 @@
     "note": null,
     "alt_links": [],
     "comment_count": 3,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
+  },
+  {
+    "slug": "hentaila",
+    "rank": 23,
+    "name": "HentaiLA",
+    "url": "https://www.hentaila.pro/en",
+    "domain": "hentaila.pro",
+    "icon_url": "https://static.everythingmoe.com/icons/hentaila.png",
+    "is_new": false,
+    "pros": [
+      "Multiple server options",
+      "Own encode & server"
+    ],
+    "cons": [
+      "Medium library",
+      "Add watermark"
+    ],
+    "note": "note: big persistent watermark. Provide both spanish and english.",
+    "alt_links": [],
+    "comment_count": 0,
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "myhentaimovie",
-    "rank": 22,
+    "rank": 24,
     "name": "MyHentaiMovie",
     "url": "https://myhentaimovie.com/",
     "domain": "myhentaimovie.com",
@@ -561,11 +598,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaibros",
-    "rank": 23,
+    "rank": 25,
     "name": "Hentaibros",
     "url": "https://hentaibros.net/",
     "domain": "hentaibros.net",
@@ -582,11 +619,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaini",
-    "rank": 24,
+    "rank": 26,
     "name": "Hentaini",
     "url": "https://hentaini.com/",
     "domain": "hentaini.com",
@@ -601,11 +638,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 2,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "oppaistream",
-    "rank": 25,
+    "rank": 27,
     "name": "oppai.stream",
     "url": "https://oppai.stream/",
     "domain": "oppai.stream",
@@ -622,11 +659,11 @@
     "note": "note: Login requirement likely to hide sensitive content from public.",
     "alt_links": [],
     "comment_count": 5,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentai2w",
-    "rank": 26,
+    "rank": 28,
     "name": "Hentai2W",
     "url": "https://hentai2w.com/",
     "domain": "hentai2w.com",
@@ -643,11 +680,11 @@
     "note": "note: Recent contents mostly reupload hanime video",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentv",
-    "rank": 27,
+    "rank": 29,
     "name": "Hent-tv",
     "url": "https://hent-tv.com/",
     "domain": "hent-tv.com",
@@ -664,11 +701,11 @@
     "note": "note: Old website which shutdown and just came back",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaigasm",
-    "rank": 28,
+    "rank": 30,
     "name": "Hentaigasm",
     "url": "https://hentaigasm.com/",
     "domain": "hentaigasm.com",
@@ -685,11 +722,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaicab",
-    "rank": 29,
+    "rank": 31,
     "name": "HentaiCab",
     "url": "https://hentaicab.com/",
     "domain": "hentaicab.com",
@@ -706,11 +743,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaimama",
-    "rank": 30,
+    "rank": 32,
     "name": "HentaiMama",
     "url": "https://hentaimama.io/",
     "domain": "hentaimama.io",
@@ -727,11 +764,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 3,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hmvmania",
-    "rank": 31,
+    "rank": 33,
     "name": "HMV Mania",
     "url": "https://hmvmania.com/",
     "domain": "hmvmania.com",
@@ -744,11 +781,11 @@
     "note": "note: HMV = Hentai Music Videos. Same as AMV but for hentai.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentai0",
-    "rank": 32,
+    "rank": 34,
     "name": "Hentai0.com",
     "url": "https://hentai0.com/",
     "domain": "hentai0.com",
@@ -765,11 +802,11 @@
     "note": "note: Made by same people who made Doujins.com",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "iwaratv",
-    "rank": 33,
+    "rank": 35,
     "name": "Iwara",
     "url": "https://www.iwara.tv/",
     "domain": "iwara.tv",
@@ -789,11 +826,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaifoxtv",
-    "rank": 34,
+    "rank": 36,
     "name": "HentaiFox.tv",
     "url": "https://hentaifox.tv/",
     "domain": "hentaifox.tv",
@@ -815,11 +852,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaiser",
-    "rank": 35,
+    "rank": 37,
     "name": "Hentaiser",
     "url": "https://app.hentaiser.com/animes/hot",
     "domain": "app.hentaiser.com",
@@ -843,11 +880,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaiforme",
-    "rank": 36,
+    "rank": 38,
     "name": "hentai-for.me",
     "url": "https://hentai-for.net/",
     "domain": "hentai-for.net",
@@ -866,11 +903,11 @@
     "note": "note: the site name is not the domain.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "kisshentaiz",
-    "rank": 37,
+    "rank": 39,
     "name": "KissHentaiz",
     "url": "https://kisshentaiz.com/",
     "domain": "kisshentaiz.com",
@@ -885,11 +922,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "eshentai",
-    "rank": 38,
+    "rank": 40,
     "name": "ESHentai",
     "url": "https://eshentai.tv/",
     "domain": "eshentai.tv",
@@ -905,11 +942,11 @@
     "note": "note: mainly this is spanish site, but they also provide english version.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "xanimeporn",
-    "rank": 39,
+    "rank": 41,
     "name": "Xanimeporn",
     "url": "https://www.xanimeporn.com/",
     "domain": "xanimeporn.com",
@@ -925,11 +962,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "vidhentai",
-    "rank": 40,
+    "rank": 42,
     "name": "VidHentai",
     "url": "https://vidhentai.com/",
     "domain": "vidhentai.com",
@@ -940,11 +977,11 @@
     "note": "note: reupload videos from different sites",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaifreakorg",
-    "rank": 41,
+    "rank": 43,
     "name": "HentaiFreak",
     "url": "https://hentaifreak.org/",
     "domain": "hentaifreak.org",
@@ -962,11 +999,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaimoon",
-    "rank": 42,
+    "rank": 44,
     "name": "HentaiMoon",
     "url": "https://hentai-moon.com/en/",
     "domain": "hentai-moon.com",
@@ -984,11 +1021,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "muchohentai",
-    "rank": 43,
+    "rank": 45,
     "name": "MuchoHentai",
     "url": "https://muchohentai.com/",
     "domain": "muchohentai.com",
@@ -1012,11 +1049,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaisea",
-    "rank": 44,
+    "rank": 46,
     "name": "Hentaisea",
     "url": "https://hentaisea.com/",
     "domain": "hentaisea.com",
@@ -1031,11 +1068,11 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentacc",
-    "rank": 45,
+    "rank": 47,
     "name": "henta.cc",
     "url": "https://henta.cc/",
     "domain": "henta.cc",
@@ -1055,11 +1092,11 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentaicloud",
-    "rank": 46,
+    "rank": 48,
     "name": "HentaiCloud",
     "url": "https://www.hentaicloud.com/",
     "domain": "hentaicloud.com",
@@ -1073,11 +1110,11 @@
     "note": "note: provides various content types (video, manga, pictures)",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "hentia",
-    "rank": 47,
+    "rank": 49,
     "name": "Hentia",
     "url": "https://hentia.xxx/",
     "domain": "hentia.xxx",
@@ -1092,6 +1129,6 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   }
 ]

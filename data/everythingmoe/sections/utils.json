@@ -34,7 +34,7 @@
       }
     ],
     "comment_count": 4,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "malsync",
@@ -59,7 +59,7 @@
       }
     ],
     "comment_count": 3,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "saucenao",
@@ -79,7 +79,7 @@
     "note": null,
     "alt_links": [],
     "comment_count": 3,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "tracemoe",
@@ -104,7 +104,7 @@
       }
     ],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "duemoe",
@@ -124,7 +124,7 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "cubari",
@@ -143,7 +143,7 @@
     "note": "note: This takes images from other websites you submit and displays them in a better manga-oriented reader.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "karamoeapp",
@@ -172,7 +172,7 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "koharurs",
@@ -201,7 +201,7 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "jiten",
@@ -228,7 +228,7 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "taigamoe",
@@ -252,7 +252,7 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "shoko",
@@ -279,7 +279,7 @@
       }
     ],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "trackma",
@@ -305,7 +305,7 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "komga",
@@ -323,7 +323,7 @@
     "note": "note: This is just a tool, it doesn't contain any content",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "opencomic",
@@ -341,7 +341,7 @@
     "note": "note: This is just a reader, you need to download the manga on your own.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "breader",
@@ -356,7 +356,7 @@
     "note": "EPUB, PDF, CBZ, TXT, etc online reader. Also provide some novel and manga.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "onegaimoe",
@@ -376,7 +376,7 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "tachibkconvert",
@@ -391,7 +391,7 @@
     "note": "Various anime/manga apps backup converter, to transfer backup of one anime/manga app to the other.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "aarecords",
@@ -402,7 +402,8 @@
     "icon_url": "https://static.everythingmoe.com/icons/aarecords.png",
     "is_new": false,
     "pros": [
-      "Anime, Manga, LN, and VN AI search & recommendation"
+      "Anime, Manga, LN, and VN AI search & recommendation",
+      "based on your anilist/mal account, vibe description, plot, specific episode / scene, etc."
     ],
     "cons": [
       "New site"
@@ -410,7 +411,7 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "comikfind",
@@ -427,7 +428,7 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "panelsdesu",
@@ -442,7 +443,7 @@
     "note": "Individual manga panel search by word. Result collected from many manga.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "iqdb",
@@ -457,7 +458,7 @@
     "note": "Multi service image search, similar with Saucenao.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "kakeizu",
@@ -472,7 +473,7 @@
     "note": "Family tree viewer tool for anime and manga characters. Still new site.",
     "alt_links": [],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "mydublist",
@@ -495,7 +496,7 @@
       }
     ],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "gesen",
@@ -510,7 +511,7 @@
     "note": "Map that helps users find, events (primarily anime/manga/JPOP related), shops, and games. Global but focused on SEA and Japan.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "fancaps",
@@ -533,7 +534,7 @@
       }
     ],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "tundra",
@@ -554,7 +555,7 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "nyaatui",
@@ -574,7 +575,7 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "anicour",
@@ -592,7 +593,7 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "wrongopinions",
@@ -610,7 +611,7 @@
     "note": null,
     "alt_links": [],
     "comment_count": 3,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "relatedanime",
@@ -627,7 +628,7 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "randomanime",
@@ -647,7 +648,7 @@
     "note": "This site pick / display random list of anime, can use your own animelist as base.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "spinmoe",
@@ -665,7 +666,7 @@
     "note": "This site pick / display random anime, can be based on your own animelist.",
     "alt_links": [],
     "comment_count": 1,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "animebracket",
@@ -684,7 +685,7 @@
     "note": null,
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   },
   {
     "slug": "pnganime",
@@ -699,6 +700,6 @@
     "note": "Place to upload & download anime/manga character .png image, that's it.",
     "alt_links": [],
     "comment_count": 0,
-    "synced_at": "2026-12-09T00:45:25.824Z"
+    "synced_at": "2026-12-10T22:48:42.211Z"
   }
 ]
