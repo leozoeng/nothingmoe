@@ -5,6 +5,10 @@ import type { Site } from "./sites";
 export type AltLink = {
   label: string;
   url: string;
+  badge?: string;
+  cons?: string[];
+  pros?: string[];
+  note?: string;
 };
 
 export type ArchivedComment = {
@@ -62,10 +66,11 @@ export type UnifiedArenaSite = Site & {
   commentCount?: number;
   parentSlug?: string;
   parentName?: string;
+  badge?: string;
 };
 
 const LOCAL_DATA_DIR = path.join(process.cwd(), "data", "everythingmoe");
-const LOCAL_SITES_PATH = path.join(LOCAL_DATA_DIR, "anime-sites.json");
+const LOCAL_SITES_PATH = path.join(LOCAL_DATA_DIR, "sections", "anime.json");
 const LOCAL_GRAVEYARD_PATH = path.join(LOCAL_DATA_DIR, "graveyard.json");
 const LOCAL_HISTORY_PATH = path.join(LOCAL_DATA_DIR, "rank-history.json");
 const LOCAL_COMMENTS_DIR = path.join(LOCAL_DATA_DIR, "comments");

@@ -63,6 +63,37 @@ function parseAnimeHtml(
     const name = rawName.replace(/\bNEW\b/g, "").trim() || slug;
 
     const meta = mainJson[slug] || {};
+    const alt_links = parseAltLinks(meta.altlink);
+    try {
+      const customPath = path.join(OUT_DIR, "custom-additions.json");
+      if (fs.existsSync(customPath)) {
+        const custom = JSON.parse(fs.readFileSync(customPath, "utf8"));
+        const extras = custom?.groupLinks?.[slug] || custom?.groupLinks?.[slug.toLowerCase()];
+        if (Array.isArray(extras)) {
+          for (const item of extras) {
+            if (!item?.url || !item?.label) continue;
+            const existingIdx = alt_links.findIndex(
+              (l) => l.url.toLowerCase() === item.url.toLowerCase()
+            );
+            const patched = {
+              label: item.label,
+              url: item.url,
+              ...(item.badge ? { badge: item.badge } : {}),
+              ...(item.cons ? { cons: item.cons } : {}),
+              ...(item.pros ? { pros: item.pros } : {}),
+              ...(item.note ? { note: item.note } : {}),
+            };
+            if (existingIdx >= 0) {
+              alt_links[existingIdx] = { ...alt_links[existingIdx], ...patched };
+            } else {
+              alt_links.push(patched);
+            }
+          }
+        }
+      }
+    } catch {
+      // ignore malformed custom-additions.json
+    }
     sites.push({
       slug,
       rank,
@@ -74,7 +105,7 @@ function parseAnimeHtml(
       pros: parseHashList(meta.positive),
       cons: parseHashList(meta.negative),
       note: typeof meta.info === "string" && meta.info.trim() ? meta.info.trim() : null,
-      alt_links: parseAltLinks(meta.altlink),
+      alt_links,
       comment_count: Number(threadCounts[`/s/${slug}`] || 0),
       synced_at: nowIso,
     });

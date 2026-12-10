@@ -158,7 +158,14 @@ function EmCredit({ label }: { label: string }) {
 
 function buildGroupSubSite(
   parent: UnifiedArenaSite,
-  alt: { label: string; url: string }
+  alt: {
+    label: string;
+    url: string;
+    badge?: string;
+    cons?: string[];
+    pros?: string[];
+    note?: string;
+  }
 ): UnifiedArenaSite | null {
   if (!alt.url || alt.label.toLowerCase() === "other" || alt.url.includes("everythingmoe.com/post/")) {
     return null;
@@ -173,6 +180,9 @@ function buildGroupSubSite(
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");
+  const mergedCons = alt.cons?.length
+    ? [...alt.cons, ...(parent.cons ?? []).filter((c) => !alt.cons?.includes(c))]
+    : parent.cons;
   return {
     slug: `${parent.slug}-${cleanLabel}`,
     name: alt.label,
@@ -180,18 +190,19 @@ function buildGroupSubSite(
     href: alt.url,
     icon: `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=128`,
     category: parent.category,
-    reason: `Part of ${parent.name} group`,
-    line: `Part of ${parent.name} group.${parent.note ? ` ${parent.note}` : ""}`,
+    reason: alt.badge || `Part of ${parent.name} group`,
+    line: alt.note || `Part of ${parent.name} group.${parent.note ? ` ${parent.note}` : ""}`,
     started: "—",
     featureList: parent.featureList ?? [],
     seed: parent.seed,
     emRank: parent.emRank,
-    pros: parent.pros,
-    cons: parent.cons,
-    note: parent.note,
+    pros: alt.pros ?? parent.pros,
+    cons: mergedCons,
+    note: alt.note ?? parent.note,
     commentCount: parent.commentCount,
     parentSlug: parent.slug,
     parentName: parent.name,
+    badge: alt.badge,
   };
 }
 
@@ -444,6 +455,11 @@ function SiteWindowBody({
                     GROUP: {site.parentName}
                   </span>
                 ) : null}
+                {site.badge ? (
+                  <span className="border border-rose-500/60 bg-rose-500/15 px-1.5 py-0.5 text-[9px] font-bold tracking-[0.1em] text-rose-300 uppercase">
+                    ⚠ {site.badge}
+                  </span>
+                ) : null}
               </div>
               <p className="mt-1.5 text-[11.5px] leading-relaxed text-white/75">{site.line}</p>
 
@@ -460,9 +476,13 @@ function SiteWindowBody({
                           key={alt.url}
                           type="button"
                           onClick={() => onOpenSite(subSite, rank, isDead)}
-                          className="cursor-pointer border border-white/20 bg-[#0b0d13] px-1.5 py-0.5 text-[9.5px] text-white/85 transition-colors hover:border-white hover:bg-white/10 hover:text-white"
+                          className={`cursor-pointer border px-1.5 py-0.5 text-[9.5px] transition-colors ${
+                            alt.badge
+                              ? "border-rose-500/50 bg-rose-500/10 text-rose-200 hover:border-rose-400 hover:bg-rose-500/20"
+                              : "border-white/20 bg-[#0b0d13] text-white/85 hover:border-white hover:bg-white/10 hover:text-white"
+                          }`}
                         >
-                          [{alt.label} ◳]
+                          [{alt.label} ◳{alt.badge ? ` · ⚠ ${alt.badge}` : ""}]
                         </button>
                       );
                     }

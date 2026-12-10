@@ -1,0 +1,23 @@
+{
+  "groupLinks": {
+    "yomito": [
+      {
+        "label": "aniwitch.cc",
+        "url": "https://aniwitch.cc/",
+        "badge": "Noticeable AI Slop",
+        "cons": [
+          "Noticeable AI slop"
+        ]
+      },
+      {
+        "label": "animetaku.site",
+        "url": "https://animetaku.site/",
+        "badge": "Noticeable AI Slop",
+        "cons": [
+          "Noticeable AI slop"
+        ]
+      }
+    ]
+  },
+  "extraSites": {}
+}

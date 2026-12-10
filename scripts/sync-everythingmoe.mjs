@@ -234,10 +234,70 @@ async function syncComments(targetSites, nowIso) {
   return totalArchived;
 }
 
+function readCustomAdditions() {
+  try {
+    const file = path.join(OUT_DIR, "custom-additions.json");
+    if (!fs.existsSync(file)) return { groupLinks: {}, extraSites: {} };
+    const parsed = JSON.parse(fs.readFileSync(file, "utf8"));
+    return {
+      groupLinks: parsed?.groupLinks && typeof parsed.groupLinks === "object" ? parsed.groupLinks : {},
+      extraSites: parsed?.extraSites && typeof parsed.extraSites === "object" ? parsed.extraSites : {},
+    };
+  } catch {
+    return { groupLinks: {}, extraSites: {} };
+  }
+}
+
+function applyCustomAdditions(sectionId, sites, custom, nowIso) {
+  const groupLinks = custom.groupLinks || {};
+  const merged = sites.map((site) => {
+    const extras = groupLinks[site.slug] || groupLinks[site.slug.toLowerCase()];
+    if (!Array.isArray(extras) || extras.length === 0) return site;
+    const alt_links = [...(site.alt_links || [])];
+    for (const item of extras) {
+      if (!item?.url || !item?.label) continue;
+      const existingIdx = alt_links.findIndex(
+        (l) => l.url.toLowerCase() === item.url.toLowerCase()
+      );
+      const patched = {
+        label: item.label,
+        url: item.url,
+        ...(item.badge ? { badge: item.badge } : {}),
+        ...(item.cons ? { cons: item.cons } : {}),
+        ...(item.pros ? { pros: item.pros } : {}),
+        ...(item.note ? { note: item.note } : {}),
+      };
+      if (existingIdx >= 0) {
+        alt_links[existingIdx] = { ...alt_links[existingIdx], ...patched };
+      } else {
+        alt_links.push(patched);
+      }
+    }
+    return { ...site, alt_links };
+  });
+
+  const extraList = custom.extraSites?.[sectionId];
+  if (Array.isArray(extraList) && extraList.length > 0) {
+    const seen = new Set(merged.map((s) => s.slug.toLowerCase()));
+    let nextRank = merged.length + 1;
+    for (const raw of extraList) {
+      if (!raw?.slug || seen.has(String(raw.slug).toLowerCase())) continue;
+      seen.add(String(raw.slug).toLowerCase());
+      merged.push({
+        ...raw,
+        rank: raw.rank ?? nextRank++,
+        synced_at: raw.synced_at ?? nowIso,
+      });
+    }
+  }
+  return merged;
+}
+
 async function main() {
   const nowIso = new Date().toISOString();
   fs.mkdirSync(SECTIONS_DIR, { recursive: true });
   fs.mkdirSync(COMMENTS_DIR, { recursive: true });
+  const customAdditions = readCustomAdditions();
 
   if (process.argv.includes("--graveyard-comments")) {
     const dead = JSON.parse(fs.readFileSync(path.join(OUT_DIR, "graveyard.json"), "utf8"));
@@ -267,7 +327,12 @@ async function main() {
         continue;
       }
       const html = await res.text();
-      const parsed = parseSectionHtml(html, mainJson, threadCounts, nowIso);
+      const parsed = applyCustomAdditions(
+        sectionId,
+        parseSectionHtml(html, mainJson, threadCounts, nowIso),
+        customAdditions,
+        nowIso
+      );
       sectionCounts[sectionId] = parsed.length;
 
       if (sectionId === "anime") {
