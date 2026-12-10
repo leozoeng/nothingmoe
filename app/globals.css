@@ -3073,14 +3073,14 @@ html[data-theme="dark"] .site-row-type-scraper {
   position: relative;
   z-index: 2;
   width: min(92vw, 440px);
-  transform-origin: 50% 30%;
+  transform-origin: 50% 34%;
   transform: scale(1) translate3d(0, 0, 0);
-  transition: transform 0.56s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
   will-change: transform;
 }
 
 .crt-rig.is-camera-zoomed {
-  transform: scale(2.45) translate3d(0, 11%, 0);
+  transform: scale(2.35) translate3d(0, 9%, 0);
   pointer-events: none;
 }
 
@@ -3094,11 +3094,11 @@ html[data-theme="dark"] .site-row-type-scraper {
   justify-content: center;
   padding: 1rem;
   opacity: 0;
-  transform: scale(0.92);
+  transform: scale(0.95);
   pointer-events: none;
   transition:
-    opacity 0.34s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.44s cubic-bezier(0.22, 1, 0.36, 1);
+    opacity 0.26s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.36s cubic-bezier(0.16, 1, 0.3, 1);
   will-change: transform, opacity;
 }
 
@@ -3390,6 +3390,15 @@ html[data-theme="dark"] .site-row-type-scraper {
   background: #18181b;
   border: 2px solid #a1a1aa;
   box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.95);
+  transition: all 0.18s ease;
+}
+
+.crt-jack-btn.is-plugged .crt-jack-hole {
+  background: radial-gradient(circle, #f4f4f5 32%, #52525b 72%);
+  border-color: #22c55e;
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.75),
+    0 0 6px rgba(34, 197, 94, 0.5);
 }
 
 /* Precision Speaker Grille */
@@ -3934,6 +3943,7 @@ html[data-theme="dark"] .site-row-type-scraper {
 .win7-titlebar {
   position: relative;
   overflow: hidden;
+  touch-action: none;
 }
 
 .win7-titlebar::after {
@@ -4104,18 +4114,44 @@ html[data-low-gpu] *::after {
   outline-offset: 1px;
 }
 
-/* Phones: ask for landscape, then show the real desktop edge to edge */
-.crt-rotate {
-  display: none;
+/* Portrait phones: keep normal CRT shell sized cleanly for portrait */
+@media (max-width: 639px) {
+  .crt-stage {
+    padding: 0.75rem;
+  }
+
+  .crt-rig {
+    width: min(94vw, 410px);
+  }
+
+  .crt-zoomed-layer {
+    padding: 0.5rem;
+  }
+
+  .crt-zoomed-shell {
+    width: 100%;
+    border-radius: 18px;
+    padding: 10px 10px 8px;
+  }
+
+  .crt-zoomed-shell .crt-bezel-outer {
+    padding: 8px;
+  }
+
+  .crt-zoomed-shell .crt-screen {
+    height: calc(100dvh - 108px);
+  }
+
+  .win7-ctrl-btn {
+    width: 32px;
+    height: 24px;
+    font-size: 11px;
+  }
 }
 
-@media (orientation: portrait) and (max-width: 600px) and (pointer: coarse) {
-  .crt-rotate {
-    display: flex;
-    position: absolute;
-    inset: 0;
-    z-index: 100;
-  }
+.crt-pane-scroll {
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
 }
 
 @media (orientation: landscape) and (max-height: 560px) and (pointer: coarse) {

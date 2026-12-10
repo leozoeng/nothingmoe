@@ -13,8 +13,6 @@ import { playSound } from "@/lib/win7-sound";
 import { isSoftwareRendering } from "@/lib/low-gpu";
 import { AsciiBoot } from "./ascii-boot";
 import { PowerIcon, SpeakerIcon } from "./speaker-icon";
-import { enterFullscreen } from "@/lib/fullscreen";
-import { RotatePrompt } from "./rotate-prompt";
 import { AsciiSkyCanvas } from "./ascii-sky-canvas";
 import { CrtDesktopOs } from "./crt-desktop-os";
 
@@ -281,7 +279,6 @@ export function RetroComputer({
 
   const zoomIn = useCallback(() => {
     playClick();
-    void enterFullscreen();
     if (!powered) {
       playPowerOn();
       setPowered(true);
@@ -295,10 +292,12 @@ export function RetroComputer({
       setBooting(true);
     }
 
-    // Overlap crossfade cleanly over the solid zooming rig (zero white flash)
-    zoomTimerRef.current = window.setTimeout(() => {
-      setZoomLayerVisible(true);
-    }, 140);
+    // Wait two animation frames so the zoomed shell paints at scale(0.95) opacity(0) before easing in
+    window.requestAnimationFrame(() => {
+      window.requestAnimationFrame(() => {
+        setZoomLayerVisible(true);
+      });
+    });
 
     if (needsBoot) {
       bootTimerRef.current = window.setTimeout(() => {
@@ -321,7 +320,7 @@ export function RetroComputer({
     setZoomLayerVisible(false);
     zoomTimerRef.current = window.setTimeout(() => {
       setZoomed(false);
-    }, 340);
+    }, 280);
     if (typeof window !== "undefined") {
       const url = new URL(window.location.href);
       url.searchParams.delete("view");
@@ -408,9 +407,16 @@ export function RetroComputer({
                 {osd ? <Osd message={osd} /> : null}
 
                 <div className={`crt-tube-content ${powered ? "" : "is-off"}`}>
-                  <button
-                    type="button"
+                  <div
+                    role="button"
+                    tabIndex={0}
                     onClick={zoomIn}
+                    onKeyDown={(e) => {
+                      if (e.key === "Enter" || e.key === " ") {
+                        e.preventDefault();
+                        zoomIn();
+                      }
+                    }}
                     aria-label="Click screen to zoom in to NothingMoe"
                     className="crt-screen-idle-btn group"
                   >
@@ -423,16 +429,7 @@ export function RetroComputer({
                       <AsciiSkyCanvas theme={jstSkyTheme} />
                     </div>
 
-                    <div
-                      className={`relative z-[2] flex w-full items-center justify-between px-1 font-mono text-[8px] tracking-[0.16em] uppercase ${
-                        jstSkyTheme !== "dark"
-                          ? "text-black/60"
-                          : "text-white/45"
-                      }`}
-                    >
-                      <span aria-hidden="true" />
-                      <span className="text-[#22c55e]">● LIVE</span>
-                    </div>
+                    <div className="relative z-[2] h-3 w-full" aria-hidden="true" />
 
                     <div className="relative z-[2] flex w-full flex-1 items-center justify-center">
                       <div className="flex flex-col items-center gap-2 transition-transform duration-300 group-hover:scale-[1.04]">
@@ -453,6 +450,22 @@ export function RetroComputer({
                           >
                             NothingMoe.com
                           </span>
+                          <a
+                            href="https://x.com/anikuratv"
+                            target="_blank"
+                            rel="noreferrer noopener"
+                            onClick={(e) => e.stopPropagation()}
+                            style={{
+                              color: jstSkyTheme === "dark" ? "#ffffff" : "#09090b",
+                            }}
+                            className={`font-mono text-[8.5px] font-bold tracking-[0.16em] uppercase transition-opacity hover:opacity-75 ${
+                              jstSkyTheme === "dark"
+                                ? "drop-shadow-[0_0_5px_rgba(0,0,0,0.8)]"
+                                : "drop-shadow-[0_0_5px_rgba(255,255,255,0.85)]"
+                            }`}
+                          >
+                            PRESENTED BY @ANIKURATV ↗
+                          </a>
                         </div>
                     </div>
 
@@ -465,7 +478,7 @@ export function RetroComputer({
                     >
                       [ CLICK SCREEN TO ENTER ]
                     </div>
-                  </button>
+                  </div>
                 </div>
 
                 {!powered ? (
@@ -522,7 +535,11 @@ export function RetroComputer({
                 <button
                   type="button"
                   onClick={triggerPowerToggle}
-                  className="crt-eject-pill flex items-center justify-center font-mono text-[8px] text-black/40"
+                  className={`crt-eject-pill flex items-center justify-center font-mono text-[8px] transition-colors ${
+                    powered
+                      ? "text-black/45 hover:text-black/75"
+                      : "border-amber-500/50 text-amber-600"
+                  }`}
                   aria-label={powered ? "Power off CRT" : "Power on CRT"}
                 >
                   <PowerIcon on={powered} className="h-2.5 w-2.5" />
@@ -530,7 +547,12 @@ export function RetroComputer({
               </div>
 
               <div className="crt-jack-wrap">
-                <span className="font-mono text-[9px] text-black/35" aria-hidden="true">
+                <span
+                  className={`font-mono text-[9px] transition-colors ${
+                    headphonesIn ? "text-emerald-600" : "text-black/35"
+                  }`}
+                  aria-hidden="true"
+                >
                   ☊
                 </span>
                 <button
@@ -563,7 +585,8 @@ export function RetroComputer({
 
       {!zoomed ? (
         <p className="relative z-10 mt-7 text-center font-mono text-[9.5px] tracking-[0.2em] text-black/45 uppercase">
-          CLICK SCREEN OR PRESS ENTER
+          <span className="sm:hidden">TAP SCREEN TO ENTER</span>
+          <span className="hidden sm:inline">CLICK SCREEN OR PRESS ENTER</span>
         </p>
       ) : null}
 
@@ -573,7 +596,6 @@ export function RetroComputer({
           className={`crt-zoomed-layer ${zoomLayerVisible ? "is-visible" : ""}`}
           onClick={zoomOut}
         >
-          <RotatePrompt />
           <div
             className="crt-chassis crt-zoomed-shell"
             onClick={(e) => e.stopPropagation()}
@@ -596,7 +618,7 @@ export function RetroComputer({
                           Starting NothingMoe
                         </span>
                         <span className="text-[9px] tracking-[0.16em] text-white/30">
-                          © NothingMoe · click to skip
+                          PRESENTED BY @ANIKURATV · CLICK TO SKIP
                         </span>
                       </button>
                     ) : (

@@ -193,7 +193,6 @@ export function ModeratorAddSitePanel({
       name: payload.name,
       domain: payload.domain.replace(/^https?:\/\//, "").replace(/\/.*$/, "").toLowerCase(),
       href: payload.href,
-      discord: payload.discord || undefined,
       icon: payload.icon,
       category: "japanese",
       reason: payload.reason,

@@ -276,26 +276,6 @@ export function XpSiteWindow({
               >
                 [OPEN SITE ↗]
               </a>
-              {site.discord ? (
-                <a
-                  href={site.discord}
-                  target="_blank"
-                  rel="noreferrer noopener"
-                  className="ascii-btn ascii-btn-discord !py-1"
-                >
-                  [DISCORD ↗]
-                </a>
-              ) : null}
-              {site.telegram ? (
-                <a
-                  href={site.telegram}
-                  target="_blank"
-                  rel="noreferrer noopener"
-                  className="ascii-btn ascii-btn-telegram !py-1"
-                >
-                  [TELEGRAM ↗]
-                </a>
-              ) : null}
             </div>
           </div>
 

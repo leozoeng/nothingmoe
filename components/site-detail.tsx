@@ -130,28 +130,6 @@ export function SiteDetail({
 
             <div className="flex flex-wrap items-center gap-2 md:flex-col md:items-stretch">
               <ActionChip href={site.href} label="OPEN SITE" />
-              {site.discord ? (
-                <a
-                  href={site.discord}
-                  target="_blank"
-                  rel="noreferrer noopener"
-                  className="ascii-btn ascii-btn-discord"
-                  title={`Join ${site.name} Discord`}
-                >
-                  <span>[DISCORD ↗]</span>
-                </a>
-              ) : null}
-              {site.telegram ? (
-                <a
-                  href={site.telegram}
-                  target="_blank"
-                  rel="noreferrer noopener"
-                  className="ascii-btn ascii-btn-telegram"
-                  title={`Join ${site.name} Telegram`}
-                >
-                  <span>[TELEGRAM ↗]</span>
-                </a>
-              ) : null}
             </div>
           </div>
         </section>

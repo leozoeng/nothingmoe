@@ -174,6 +174,7 @@ function SiteWindowBody({
   const [preservedDeleted, setPreservedDeleted] = useState(0);
   const [shownComments, setShownComments] = useState(40);
   const [lightboxIdx, setLightboxIdx] = useState<number | null>(null);
+  const [copiedUrl, setCopiedUrl] = useState(false);
   const [livePing, setLivePing] = useState<SitePingResult | null>(() => {
     if (sitePingCache[site.href]) return sitePingCache[site.href];
     if (health) {
@@ -344,9 +345,22 @@ function SiteWindowBody({
       <div className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-b border-white/12 bg-[#0c0e14] px-3 py-1.5 text-[10px]">
         <div className="flex min-w-0 flex-1 items-center gap-2">
           <span className="shrink-0 text-white/40 uppercase">URL:</span>
-          <span className="truncate border border-white/12 bg-[#050609] px-2 py-0.5 text-white/80">
-            {site.href}
-          </span>
+          <button
+            type="button"
+            onClick={() => {
+              playSound("click");
+              navigator.clipboard?.writeText(site.href).catch(() => {});
+              setCopiedUrl(true);
+              window.setTimeout(() => setCopiedUrl(false), 1500);
+            }}
+            aria-label={`Copy ${site.href}`}
+            className="flex min-w-0 max-w-full cursor-pointer items-center gap-1.5 border border-white/12 bg-[#050609] px-2 py-0.5 text-left text-white/80 hover:border-white/35 hover:text-white"
+          >
+            <span className="truncate">{site.href}</span>
+            <span className="shrink-0 text-[8.5px] text-white/45 uppercase">
+              {copiedUrl ? "✓ COPIED" : "COPY"}
+            </span>
+          </button>
         </div>
         <div className="flex flex-wrap items-center gap-1.5">
           <a
@@ -363,28 +377,6 @@ function SiteWindowBody({
           >
             [OPEN SITE ↗]
           </a>
-          {site.discord ? (
-            <a
-              href={site.discord}
-              target="_blank"
-              onClick={() => playSound("navigate")}
-              rel="noreferrer noopener"
-              className="ascii-btn ascii-btn-discord !px-2 !py-0.5 !text-[9.5px]"
-            >
-              [DISCORD ↗]
-            </a>
-          ) : null}
-          {site.telegram ? (
-            <a
-              href={site.telegram}
-              target="_blank"
-              onClick={() => playSound("navigate")}
-              rel="noreferrer noopener"
-              className="ascii-btn ascii-btn-telegram !px-2 !py-0.5 !text-[9.5px]"
-            >
-              [TELEGRAM ↗]
-            </a>
-          ) : null}
         </div>
       </div>
 
@@ -769,7 +761,7 @@ function SectionDirectoryBody({
             onChange={(e) => setQuery(e.target.value)}
             placeholder={`> search ${meta.shortLabel.toLowerCase()}...`}
             aria-label={`Filter ${meta.label} sites`}
-            className="w-48 border border-white/15 bg-[#030406] px-2.5 py-1 font-mono text-[10.5px] text-white placeholder:text-white/30 focus:border-white/45 focus:outline-none"
+            className="w-full border border-white/15 bg-[#030406] px-2.5 py-1 font-mono text-[16px] text-white placeholder:text-white/30 focus:border-white/45 focus:outline-none sm:w-48 sm:text-[10.5px]"
           />
         </div>
       </div>
@@ -962,6 +954,14 @@ export function CrtDesktopOs({
   const topZRef = useRef(20);
   const startInputRef = useRef<HTMLInputElement | null>(null);
 
+  useEffect(() => {
+    if (typeof window !== "undefined" && window.innerWidth < 640) {
+      setWindows((prev) =>
+        prev.map((w) => (w.id === "sec-anime" ? { ...w, maximized: true } : w))
+      );
+    }
+  }, []);
+
   const timeInfo = useMemo(
     () =>
       nowDate
@@ -1008,6 +1008,15 @@ export function CrtDesktopOs({
     startY: number;
     origX: number;
     origY: number;
+    scale: number;
+  } | null>(null);
+
+  const resizeRef = useRef<{
+    id: string;
+    startX: number;
+    startY: number;
+    origW: number;
+    origH: number;
     scale: number;
   } | null>(null);
 
@@ -1069,28 +1078,46 @@ export function CrtDesktopOs({
     };
   }, [startOpen]);
 
-  // Global window drag listeners
+  // Global window drag & resize listeners
   useEffect(() => {
     const onMove = (e: PointerEvent) => {
       const drag = dragRef.current;
-      if (!drag) return;
-      const dx = (e.clientX - drag.startX) / drag.scale;
-      const dy = (e.clientY - drag.startY) / drag.scale;
-      setWindows((prev) =>
-        prev.map((w) =>
-          w.id === drag.id
-            ? {
-                ...w,
-                x: Math.max(-180, drag.origX + dx),
-                y: Math.max(4, drag.origY + dy),
-              }
-            : w
-        )
-      );
+      if (drag) {
+        const dx = (e.clientX - drag.startX) / drag.scale;
+        const dy = (e.clientY - drag.startY) / drag.scale;
+        setWindows((prev) =>
+          prev.map((w) =>
+            w.id === drag.id
+              ? {
+                  ...w,
+                  x: Math.max(-180, drag.origX + dx),
+                  y: Math.max(4, drag.origY + dy),
+                }
+              : w
+          )
+        );
+      }
+      const res = resizeRef.current;
+      if (res) {
+        const dx = (e.clientX - res.startX) / res.scale;
+        const dy = (e.clientY - res.startY) / res.scale;
+        setWindows((prev) =>
+          prev.map((w) =>
+            w.id === res.id
+              ? {
+                  ...w,
+                  w: Math.max(340, Math.round(res.origW + dx)),
+                  h: Math.max(260, Math.round(res.origH + dy)),
+                }
+              : w
+          )
+        );
+      }
     };
 
     const onUp = () => {
       dragRef.current = null;
+      resizeRef.current = null;
     };
 
     window.addEventListener("pointermove", onMove);
@@ -1394,6 +1421,7 @@ export function CrtDesktopOs({
 
   const isLightSky = skyTheme === "light" || skyTheme === "sunset";
 
+
   return (
     <div
       className="crt-desktop-root crt-cursor relative flex h-full w-full flex-col overflow-hidden font-mono text-white select-none"
@@ -1440,6 +1468,7 @@ export function CrtDesktopOs({
         {/* Draggable Retro Windows */}
         {windows.map((win) => {
           if (win.minimized) return null;
+          const isFocused = win.id === activeWindowId;
 
           const style: React.CSSProperties = win.maximized
             ? {
@@ -1457,7 +1486,9 @@ export function CrtDesktopOs({
                 height: `min(${win.h}px, calc(100% - 16px))`,
                 zIndex: win.z,
                 border: `2px solid ${win.theme.border}`,
-                boxShadow: `0 20px 55px rgba(0,0,0,0.72), 0 0 28px ${win.theme.softBg}`,
+                boxShadow: isFocused
+                  ? `0 20px 55px rgba(0,0,0,0.72), 0 0 28px ${win.theme.softBg}`
+                  : "0 10px 28px rgba(0,0,0,0.55)",
               };
 
           return (
@@ -1488,11 +1519,12 @@ export function CrtDesktopOs({
                   if ((e.target as HTMLElement).closest("button")) return;
                   toggleMaximize(win.id, win.maximized);
                 }}
-                className="win7-titlebar flex shrink-0 touch-none items-center justify-between gap-2 px-3 py-1.5 text-[10.5px] font-bold tracking-[0.03em]"
+                className="win7-titlebar flex shrink-0 touch-none items-center justify-between gap-2 px-3 py-1.5 text-[10.5px] font-bold tracking-[0.03em] transition-opacity"
                 style={{
                   background: `linear-gradient(180deg, ${win.theme.titleBarStart}e6 0%, ${win.theme.titleBarEnd}f0 100%)`,
                   color: win.theme.titleText,
                   borderBottom: "1px solid rgba(255,255,255,0.28)",
+                  opacity: isFocused ? 1 : 0.78,
                 }}
               >
                 <span className="relative z-[1] truncate drop-shadow">{win.title}</span>
@@ -1584,7 +1616,7 @@ export function CrtDesktopOs({
                           onChange={(e) => setGraveyardQuery(e.target.value)}
                           placeholder="> search graveyards..."
                           aria-label="Search dead sites in graveyards"
-                          className="w-48 border border-white/15 bg-[#030406] px-2.5 py-1 font-mono text-[10.5px] text-white placeholder:text-white/30 focus:border-white/45 focus:outline-none"
+                          className="w-full border border-white/15 bg-[#030406] px-2.5 py-1 font-mono text-[16px] text-white placeholder:text-white/30 focus:border-white/45 focus:outline-none sm:w-48 sm:text-[10.5px]"
                         />
                       </div>
                     </div>
@@ -1684,6 +1716,34 @@ export function CrtDesktopOs({
                   />
                 ) : null}
               </div>
+
+              {!win.maximized ? (
+                <div
+                  role="presentation"
+                  aria-hidden="true"
+                  onPointerDown={(e) => {
+                    e.stopPropagation();
+                    focusWindow(win.id);
+                    const winEl = e.currentTarget.parentElement;
+                    const scale = winEl
+                      ? winEl.getBoundingClientRect().width / winEl.offsetWidth || 1
+                      : 1;
+                    resizeRef.current = {
+                      id: win.id,
+                      startX: e.clientX,
+                      startY: e.clientY,
+                      origW: winEl?.offsetWidth ?? win.w,
+                      origH: winEl?.offsetHeight ?? win.h,
+                      scale,
+                    };
+                  }}
+                  className="hidden sm:block absolute bottom-0 right-0 z-20 h-3.5 w-3.5 cursor-nwse-resize"
+                  style={{
+                    background:
+                      "linear-gradient(135deg, transparent 45%, rgba(255,255,255,0.35) 50%, transparent 55%, transparent 72%, rgba(255,255,255,0.35) 77%, transparent 82%)",
+                  }}
+                />
+              ) : null}
             </div>
           );
         })}
@@ -1696,6 +1756,14 @@ export function CrtDesktopOs({
           >
             <div className="flex items-center justify-between border-b border-white/15 bg-gradient-to-r from-[#18181b] to-[#09090b] px-3.5 py-2.5 text-[11px] font-bold tracking-[0.06em] text-white">
               <span>NothingMoe 7</span>
+              <a
+                href="https://x.com/anikuratv"
+                target="_blank"
+                rel="noreferrer noopener"
+                className="text-[9px] font-normal tracking-[0.08em] text-white/45 transition-colors hover:text-white/85"
+              >
+                by @anikuratv ↗
+              </a>
             </div>
 
             {startQuery.trim() ? (
@@ -1785,7 +1853,7 @@ export function CrtDesktopOs({
                     }
                   }}
                   placeholder="Search all sites..."
-                  className="w-full bg-transparent text-[10px] text-white placeholder:text-white/35 focus:outline-none"
+                  className="w-full bg-transparent text-[16px] text-white placeholder:text-white/35 focus:outline-none sm:text-[10px]"
                 />
                 <span className="text-[10px] text-white/40" aria-hidden="true">
                   ⌕
@@ -2169,7 +2237,7 @@ export function CrtDesktopOs({
                 setActiveTray((t) => (t === "weather" ? null : "weather"));
               }}
               aria-label="Open Tokyo weather gadget"
-              className={`hidden h-6 items-center gap-1 rounded-[2px] border-0 px-1.5 text-[10px] font-medium text-white/90 hover:bg-white/15 sm:flex ${
+              className={`flex h-6 items-center gap-1 rounded-[2px] border-0 px-1.5 text-[10px] font-medium text-white/90 hover:bg-white/15 ${
                 activeTray === "weather" ? "bg-white/20 text-white" : "bg-transparent"
               }`}
             >

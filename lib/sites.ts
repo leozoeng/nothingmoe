@@ -12,8 +12,6 @@ export type Site = {
   name: string;
   domain: string;
   href: string;
-  discord?: string;
-  telegram?: string;
   icon: string;
   category: CategoryId;
   reason: string;
@@ -65,7 +63,6 @@ export const SEED_SITES: Site[] = [
     name: "ani.pm",
     domain: "ani.pm",
     href: "https://ani.pm",
-    discord: "https://discord.gg/anipm",
     icon: "/sites/anipm.png",
     category: "japanese",
     reason: "stream + tracking",
@@ -103,7 +100,6 @@ export const SEED_SITES: Site[] = [
     name: "AnimeX",
     domain: "animex.one",
     href: "https://animex.one",
-    discord: "https://discord.gg/animex",
     icon: "/sites/animex.png",
     category: "japanese",
     reason: "stream + discover",
@@ -141,7 +137,6 @@ export const SEED_SITES: Site[] = [
     name: "AniLight",
     domain: "anilight.live",
     href: "https://anilight.live",
-    discord: "https://discord.gg/RFN93sMwdW",
     icon: "/sites/anilight.png",
     category: "japanese",
     reason: "cinematic discovery",
@@ -179,8 +174,6 @@ export const SEED_SITES: Site[] = [
     name: "Anikura",
     domain: "anikura.club",
     href: "https://anikura.club",
-    discord: "https://discord.gg/cm72gXTASn",
-    telegram: "https://t.me/anikuraclub",
     icon: "/sites/anikura.png",
     category: "japanese",
     reason: "shelves + social",
@@ -219,7 +212,6 @@ export const SEED_SITES: Site[] = [
     name: "Nekomiru",
     domain: "nekomiru.com",
     href: "https://nekomiru.com",
-    discord: "https://discord.gg/ncY9WgFKWs",
     icon: "/sites/nekomiru.png",
     category: "japanese",
     reason: "immersion + learning",
@@ -257,7 +249,6 @@ export const SEED_SITES: Site[] = [
     name: "YumeZone",
     domain: "yumezone.live",
     href: "https://yumezone.live/home",
-    discord: "https://discord.gg/VPNSMcG6jM",
     icon: "/sites/yumezone.png",
     category: "japanese",
     reason: "anime + manga",
@@ -295,7 +286,6 @@ export const SEED_SITES: Site[] = [
     name: "NekoWatch",
     domain: "nekowatch.xyz",
     href: "https://nekowatch.xyz",
-    discord: "https://discord.gg/6yeG3G654x",
     icon: "/sites/nekowatch.png",
     category: "japanese",
     reason: "tracks your addiction",
@@ -333,7 +323,6 @@ export const SEED_SITES: Site[] = [
     name: "AniGato",
     domain: "anigato.lol",
     href: "https://anigato.lol",
-    discord: "https://discord.gg/J6hKw8SRYK",
     icon: "/sites/anigato.png",
     category: "japanese",
     reason: "fast + multi-server",
